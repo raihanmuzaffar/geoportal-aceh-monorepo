@@ -4,26 +4,34 @@ namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
 use App\Models\Location;
-use Illuminate\Http\Request;
 use Clickbar\Magellan\Data\Geometries\Point;
+use Illuminate\Http\JsonResponse;
+use Illuminate\Http\Request;
 
 class LocationController extends Controller
 {
-    public function index()
+    public function index(): JsonResponse
     {
-        return response()->json(['status' => 'success', 'data' => Location::latest()->get()]);
+        return response()->json([
+            'status' => 'success',
+            'message' => 'Data lokasi berhasil diambil.',
+            'data' => Location::latest()->get(),
+        ]);
     }
 
-    public function store(Request $request)
+    public function store(Request $request): JsonResponse
     {
         $validated = $request->validate([
-            'name' => 'required|string',
-            'description' => 'nullable|string',
-            'latitude' => 'required|numeric',
-            'longitude' => 'required|numeric',
+            'name' => ['required', 'string', 'max:255'],
+            'description' => ['nullable', 'string'],
+            'latitude' => ['required', 'numeric', 'between:-90,90'],
+            'longitude' => ['required', 'numeric', 'between:-180,180'],
         ]);
 
-        $point = Point::makeGeodetic($validated['latitude'], $validated['longitude']);
+        $point = Point::makeGeodetic(
+            (float) $validated['latitude'],
+            (float) $validated['longitude']
+        );
 
         $location = Location::create([
             'name' => $validated['name'],
@@ -31,8 +39,65 @@ class LocationController extends Controller
             'location' => $point,
         ]);
 
-        return response()->json(['status' => 'success', 'data' => $location], 201);
+        return response()->json([
+            'status' => 'success',
+            'message' => 'Data lokasi berhasil ditambahkan.',
+            'data' => $location,
+        ], 201);
     }
 
-    // (Fungsi show, update, destroy bisa ditambahkan nanti)
+    public function show(Location $location): JsonResponse
+    {
+        return response()->json([
+            'status' => 'success',
+            'message' => 'Detail lokasi berhasil diambil.',
+            'data' => $location,
+        ]);
+    }
+
+    public function update(Request $request, Location $location): JsonResponse
+    {
+        $validated = $request->validate([
+            'name' => ['sometimes', 'required', 'string', 'max:255'],
+            'description' => ['nullable', 'string'],
+            'latitude' => ['required_with:longitude', 'numeric', 'between:-90,90'],
+            'longitude' => ['required_with:latitude', 'numeric', 'between:-180,180'],
+        ]);
+
+        $payload = [];
+
+        if (array_key_exists('name', $validated)) {
+            $payload['name'] = $validated['name'];
+        }
+
+        if (array_key_exists('description', $validated)) {
+            $payload['description'] = $validated['description'];
+        }
+
+        if (isset($validated['latitude'], $validated['longitude'])) {
+            $payload['location'] = Point::makeGeodetic(
+                (float) $validated['latitude'],
+                (float) $validated['longitude']
+            );
+        }
+
+        $location->update($payload);
+
+        return response()->json([
+            'status' => 'success',
+            'message' => 'Data lokasi berhasil diperbarui.',
+            'data' => $location->fresh(),
+        ]);
+    }
+
+    public function destroy(Location $location): JsonResponse
+    {
+        $location->delete();
+
+        return response()->json([
+            'status' => 'success',
+            'message' => 'Data lokasi berhasil dihapus.',
+            'data' => null,
+        ]);
+    }
 }
