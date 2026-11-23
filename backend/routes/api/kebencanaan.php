@@ -27,7 +27,7 @@ Route::prefix('incidents')->name('incidents.')->group(function () {
 |--------------------------------------------------------------------------
 */
 
-Route::prefix('incidents')->name('incidents.')->middleware('role:admin,operator')->group(function () {
+Route::prefix('incidents')->name('incidents.')->middleware(['auth:sanctum', 'role:admin,operator'])->group(function () {
     Route::post('/', [DisasterIncidentController::class, 'store'])->name('store');
 
     Route::put('/{incident}', [DisasterIncidentController::class, 'update'])
@@ -45,7 +45,7 @@ Route::prefix('incidents')->name('incidents.')->middleware('role:admin,operator'
 |--------------------------------------------------------------------------
 */
 
-Route::prefix('incidents')->name('incidents.')->middleware('role:admin')->group(function () {
+Route::prefix('incidents')->name('incidents.')->middleware(['auth:sanctum', 'role:admin'])->group(function () {
     Route::patch('/{incident}/verification', [DisasterIncidentController::class, 'verify'])
         ->whereNumber('incident')
         ->name('verification');
@@ -75,7 +75,7 @@ Route::prefix('zones')->name('zones.')->group(function () {
 |--------------------------------------------------------------------------
 */
 
-Route::prefix('zones')->name('zones.')->middleware('role:admin,operator')->group(function () {
+Route::prefix('zones')->name('zones.')->middleware(['auth:sanctum', 'role:admin,operator'])->group(function () {
     Route::post('/', [DisasterZoneController::class, 'store'])->name('store');
 
     Route::put('/{zone}', [DisasterZoneController::class, 'update'])
@@ -93,7 +93,7 @@ Route::prefix('zones')->name('zones.')->middleware('role:admin,operator')->group
 |--------------------------------------------------------------------------
 */
 
-Route::prefix('zones')->name('zones.')->middleware('role:admin')->group(function () {
+Route::prefix('zones')->name('zones.')->middleware(['auth:sanctum', 'role:admin'])->group(function () {
     Route::delete('/{zone}', [DisasterZoneController::class, 'destroy'])
         ->whereNumber('zone')
         ->name('destroy');
@@ -133,4 +133,4 @@ Route::middleware('auth:sanctum')->group(function () {
 */
 
 Route::post('predict', [MlIntegrationController::class, 'predictDisaster'])
-    ->middleware('role:admin,operator');
+    ->middleware(['auth:sanctum', 'role:admin,operator']);
