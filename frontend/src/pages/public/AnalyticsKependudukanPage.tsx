@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowUp, ArrowUpDown } from 'lucide-react';
 import ClusterDistribution from '../../components/analytics/ClusterDistribution';
@@ -9,8 +9,8 @@ import { clusterMarkers } from '../../components/analytics/clusterPresentation';
 import ButtonLink from '../../components/ui/ButtonLink';
 import Reveal from '../../components/ui/Reveal';
 import StatusTag from '../../components/ui/StatusTag';
+import api from '../../api/axios';
 import {
-  kependudukanCluster2024,
   kependudukanMetadata,
   type KependudukanClusterId,
   type KependudukanClusterRow,
@@ -130,6 +130,9 @@ function SortHeader({
 }
 
 export default function AnalyticsKependudukanPage() {
+  const [rows, setRows] = useState<KependudukanClusterRow[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+  const [fetchError, setFetchError] = useState<string | null>(null);
   const [activeCluster, setActiveCluster] =
     useState<ClusterFilterValue>('all');
   const [sort, setSort] = useState<SortState>({
@@ -137,11 +140,60 @@ export default function AnalyticsKependudukanPage() {
     direction: 'asc',
   });
 
+  useEffect(() => {
+    let cancelled = false;
+
+    async function loadClusterResults() {
+      setIsLoading(true);
+      setFetchError(null);
+
+      try {
+        const response = await api.get('/kependudukan/population-clusters');
+        const payload = response.data?.data;
+
+        if (!Array.isArray(payload)) {
+          throw new Error('Respons hasil clustering kependudukan tidak valid.');
+        }
+
+        const liveRows: KependudukanClusterRow[] = payload.map((row) => ({
+          kode: String(row.kode_wilayah),
+          kabupatenKota: String(row.nama_wilayah),
+          jumlahPenduduk: Number(row.jumlah_penduduk),
+          kepadatanPerKm2: Number(row.kepadatan_penduduk_per_km2),
+          lajuPertumbuhan: Number(row.laju_pertumbuhan_penduduk_persen),
+          cluster: Number(row.cluster_id) as KependudukanClusterId,
+        }));
+
+        if (liveRows.length === 0) {
+          throw new Error('Hasil clustering kependudukan belum tersedia.');
+        }
+
+        if (!cancelled) setRows(liveRows);
+      } catch (error) {
+        if (!cancelled) {
+          setFetchError(
+            error instanceof Error
+              ? error.message
+              : 'Gagal memuat hasil clustering kependudukan.',
+          );
+        }
+      } finally {
+        if (!cancelled) setIsLoading(false);
+      }
+    }
+
+    void loadClusterResults();
+
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
   const filteredRows = useMemo(
     () =>
       activeCluster === 'all'
-        ? kependudukanCluster2024
-        : kependudukanCluster2024.filter(
+        ? rows
+        : rows.filter(
             (row) => row.cluster === activeCluster,
           ),
     [activeCluster],
@@ -162,6 +214,18 @@ export default function AnalyticsKependudukanPage() {
     });
   }, [filteredRows, sort]);
 
+  const highestDensity = useMemo(
+    () =>
+      rows.reduce<KependudukanClusterRow | null>(
+        (highest, row) =>
+          !highest || row.kepadatanPerKm2 > highest.kepadatanPerKm2
+            ? row
+            : highest,
+        null,
+      ),
+    [rows],
+  );
+
   function handleSort(key: SortKey) {
     setSort((current) => {
       if (current.key === key) {
@@ -180,12 +244,35 @@ export default function AnalyticsKependudukanPage() {
 
   const filterStatus =
     activeCluster === 'all'
-      ? `Menampilkan seluruh ${kependudukanCluster2024.length} wilayah.`
-      : `Filter Cluster ${activeCluster}: ${filteredRows.length} dari ${kependudukanCluster2024.length} wilayah. Grafik dan tabel memakai filter yang sama.`;
+      ? `Menampilkan seluruh ${rows.length} wilayah.`
+      : `Filter Cluster ${activeCluster}: ${filteredRows.length} dari ${rows.length} wilayah. Grafik dan tabel memakai filter yang sama.`;
 
   return (
     <article>
       <div className="container-content py-12 md:py-16 lg:py-24">
+        {isLoading && (
+          <div
+            role="status"
+            className="mb-8 border border-line bg-surface px-4 py-3 text-sm text-ink-2"
+          >
+            Memuat hasil clustering kependudukan...
+          </div>
+        )}
+        {fetchError && (
+          <div
+            role="alert"
+            className="mb-8 border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800"
+          >
+            <p>{fetchError}</p>
+            <button
+              type="button"
+              onClick={() => window.location.reload()}
+              className="mt-3 min-h-11 border border-red-300 bg-white px-4 font-semibold"
+            >
+              Muat ulang halaman
+            </button>
+          </div>
+        )}
         <nav aria-label="Breadcrumb" className="text-sm text-ink-2">
           <ol className="flex flex-wrap items-center gap-2">
             <li>
@@ -231,8 +318,8 @@ export default function AnalyticsKependudukanPage() {
             <p className="mt-5 max-w-prose text-lg text-ink-2">
               K-Means membagi 23 kabupaten/kota ke dalam 3 cluster berdasarkan
               jumlah penduduk (jiwa), kepadatan (jiwa/km²), dan laju pertumbuhan (%). Grafik dan tabel
-              di bawah memakai CSV hasil clustering yang tersimpan, bukan
-              pemanggilan model langsung.
+              di bawah dimuat langsung dari backend, tempat hasil keluaran ML
+              K-Means disimpan.
             </p>
           </div>
 
@@ -315,16 +402,17 @@ export default function AnalyticsKependudukanPage() {
                 Komposisi cluster
               </h2>
               <p className="mt-4 text-base text-ink-2">
-                Cluster 0 berisi 13 wilayah, Cluster 1 berisi 7 wilayah, dan
-                Cluster 2 berisi 3 wilayah. Komposisi ini mengikuti hasil
-                clustering dari dataset BPS tahun 2024.
+                  Cluster 0 berisi {rows.filter((row) => row.cluster === 0).length} wilayah,
+                  Cluster 1 berisi {rows.filter((row) => row.cluster === 1).length} wilayah,
+                  dan Cluster 2 berisi {rows.filter((row) => row.cluster === 2).length} wilayah.
+                  Komposisi ini berasal langsung dari hasil clustering backend.
               </p>
               <p className="mt-4 text-xs text-ink-3">
                 Angka 0, 1, dan 2 adalah label keluaran model, bukan peringkat.
               </p>
             </div>
             <div className="lg:col-span-8">
-              <ClusterDistribution rows={kependudukanCluster2024} />
+              <ClusterDistribution rows={rows} />
             </div>
           </Reveal>
         </div>
@@ -353,7 +441,7 @@ export default function AnalyticsKependudukanPage() {
 
             <div className="mt-6 border border-line bg-surface p-4 md:p-6">
               <ClusterScatter
-                rows={kependudukanCluster2024}
+                rows={rows}
                 activeCluster={activeCluster}
                 onClusterChange={setActiveCluster}
               />
@@ -384,11 +472,18 @@ export default function AnalyticsKependudukanPage() {
               <h3 className="text-sm font-semibold text-ink">
                 Kepadatan tertinggi
               </h3>
-              <p className="mt-2 text-sm text-ink-2">
-                Kota Banda Aceh memiliki kepadatan 4.319 jiwa/km² dan laju
-                pertumbuhan 1,16%. Bersama Kota Langsa dan Kota Lhokseumawe,
-                Banda Aceh termasuk Cluster 2.
-              </p>
+              {highestDensity ? (
+                <p className="mt-2 text-sm text-ink-2">
+                  {highestDensity.kabupatenKota} memiliki kepadatan{' '}
+                  {formatInteger(highestDensity.kepadatanPerKm2)} jiwa/km² dan
+                  laju pertumbuhan {formatDecimal(highestDensity.lajuPertumbuhan)}%.
+                  Wilayah ini berada pada Cluster {highestDensity.cluster}.
+                </p>
+              ) : (
+                <p className="mt-2 text-sm text-ink-2">
+                  Data kepadatan tertinggi belum tersedia.
+                </p>
+              )}
             </div>
 
             <div className="mt-6 border-l-2 border-line-strong pl-4">
@@ -407,7 +502,7 @@ export default function AnalyticsKependudukanPage() {
         className="border-y border-line bg-surface-soft"
       >
         <div className="container-content py-12 md:py-16 lg:py-24">
-          <Reveal>
+          <div>
             <div className="max-w-prose">
               <h2 id="tabel-heading" className="text-2xl text-ink md:text-3xl">
                 Hasil per kabupaten/kota
@@ -434,7 +529,10 @@ export default function AnalyticsKependudukanPage() {
             </div>
 
             <div className="mt-6 hidden border-y border-line md:block">
-              <table className="w-full border-collapse text-left text-sm">
+              <table
+                key={`table-${sortedRows.length}-${activeCluster}`}
+                className="w-full border-collapse text-left text-sm"
+              >
                 <caption className="sr-only">
                   Hasil clustering kependudukan 2024 untuk kabupaten/kota di
                   Aceh. Tabel dapat diurutkan berdasarkan kolom.
@@ -477,6 +575,27 @@ export default function AnalyticsKependudukanPage() {
                   </tr>
                 </thead>
                 <tbody>
+                  {isLoading && (
+                    <tr>
+                      <td colSpan={5} className="px-3 py-8 text-center text-sm text-ink-2">
+                        Memuat data hasil clustering...
+                      </td>
+                    </tr>
+                  )}
+                  {!isLoading && fetchError && (
+                    <tr>
+                      <td colSpan={5} className="px-3 py-8 text-center text-sm text-red-800">
+                        Hasil clustering belum dapat dimuat.
+                      </td>
+                    </tr>
+                  )}
+                  {!isLoading && !fetchError && sortedRows.length === 0 && (
+                    <tr>
+                      <td colSpan={5} className="px-3 py-8 text-center text-sm text-ink-2">
+                        Tidak ada wilayah pada filter cluster ini.
+                      </td>
+                    </tr>
+                  )}
                   {sortedRows.map((row) => (
                     <tr
                       key={row.kode}
@@ -567,7 +686,7 @@ export default function AnalyticsKependudukanPage() {
               Sumber data: {kependudukanMetadata.source}. Dataset: BPS 2024.
               Metadata model: {kependudukanMetadata.metadataSource}.
             </p>
-          </Reveal>
+          </div>
         </div>
       </section>
 

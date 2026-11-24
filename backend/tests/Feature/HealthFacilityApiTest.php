@@ -29,11 +29,17 @@ class HealthFacilityApiTest extends TestCase
         parent::tearDown();
     }
 
-    public function test_authenticated_user_can_create_read_update_and_delete_facility_point(): void
+    private function adminToken(string $name): string
     {
-        $token = User::factory()->create()
-            ->createToken('health-facility-test')
-            ->plainTextToken;
+        $user = User::factory()->create();
+        $user->forceFill(['role' => 'admin'])->save();
+
+        return $user->createToken($name)->plainTextToken;
+    }
+
+    public function test_admin_can_create_read_update_and_delete_facility_point(): void
+    {
+        $token = $this->adminToken('health-facility-test');
         $headers = ['Authorization' => "Bearer {$token}"];
         $location = ['type' => 'Point', 'coordinates' => [95, 5]];
 
@@ -83,9 +89,7 @@ class HealthFacilityApiTest extends TestCase
 
     public function test_facility_type_and_coordinate_ranges_are_validated(): void
     {
-        $token = User::factory()->create()
-            ->createToken('health-facility-validation-test')
-            ->plainTextToken;
+        $token = $this->adminToken('health-facility-validation-test');
         $headers = ['Authorization' => "Bearer {$token}"];
         $payload = [
             'name' => 'Fasilitas Uji',

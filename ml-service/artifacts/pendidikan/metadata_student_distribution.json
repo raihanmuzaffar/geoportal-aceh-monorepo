@@ -1,0 +1,22 @@
+{
+  "model_version": "4b2cce0c-25dd-42e8-a5dd-96e4ef9eba4e",
+  "sector": "pendidikan",
+  "target": "student_distribution_cluster",
+  "task_type": "clustering",
+  "tahun_data": 2024,
+  "jumlah_wilayah": 23,
+  "jumlah_cluster": 3,
+  "features": [
+    "jumlah_murid_sd",
+    "jumlah_murid_smp",
+    "jumlah_murid_sma"
+  ],
+  "metrics": {
+    "silhouette_score": 0.6145041450493143,
+    "davies_bouldin_index": 0.4059034364187882,
+    "calinski_harabasz_score": 42.155200388794455
+  },
+  "active": true,
+  "limitation": "Cluster menunjukan pola distribusi jumlah murid, bukan kualitas pendidikan atau tingkat kepatuhan.",
+  "trained_at_utc": "2026-11-22T12:46:45.964371+00:00"
+}

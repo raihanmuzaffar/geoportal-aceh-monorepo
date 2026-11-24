@@ -21,6 +21,15 @@ const ROLE_PERMISSIONS = {
     'manage_users',
     'settings',
   ],
+  admin_ml: [
+    'view',
+    'read',
+    'create',
+    'update',
+    'edit',
+    'verify',
+    'export',
+  ],
   operator: [
     'view',
     'read',
@@ -44,6 +53,7 @@ function normalizeRole(role) {
   if (!role) return 'user';
   const clean = role.trim().toLowerCase();
   if (clean === 'admin' || clean === 'administrator') return 'admin';
+  if (clean === 'admin_ml') return 'admin_ml';
   if (clean === 'operator' || clean === 'petugas') return 'operator';
   if (clean === 'analis' || clean === 'analyst') return 'analis';
   return 'user';
@@ -57,7 +67,7 @@ function hasPermission(role, action, resource) {
     return false;
   }
 
-  if (action === 'verify' && normRole !== 'admin') {
+  if (action === 'verify' && normRole !== 'admin' && normRole !== 'admin_ml') {
     return false;
   }
 
@@ -97,6 +107,17 @@ describe('RBAC Role Normalization', () => {
 });
 
 describe('RBAC Role Permission Matrix', () => {
+  describe('Admin ML Permissions', () => {
+    it('admin_ml has ML management actions but regular admin remains separate', () => {
+      assert.strictEqual(normalizeRole('admin_ml'), 'admin_ml');
+      assert.strictEqual(hasPermission('admin_ml', 'verify'), true);
+      assert.strictEqual(hasPermission('admin_ml', 'create'), true);
+      assert.strictEqual(hasPermission('admin_ml', 'delete'), false);
+      assert.strictEqual(hasPermission('admin_ml', 'manage_users'), false);
+      assert.strictEqual(hasPermission('admin', 'manage_users', 'users'), true);
+    });
+  });
+
   describe('Admin Permissions', () => {
     it('admin should have full access to all actions and resources', () => {
       assert.strictEqual(hasPermission('admin', 'view'), true);

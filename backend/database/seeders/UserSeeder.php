@@ -15,7 +15,20 @@ class UserSeeder extends Seeder
     public function run(): void
     {
         $this->seedUser('admin');
+        $this->seedOptionalUser('admin_ml');
         $this->seedUser('user');
+    }
+
+    private function seedOptionalUser(string $type): void
+    {
+        $attributes = config("seeding.{$type}");
+
+        if (blank($attributes['email'] ?? null)
+            || blank($attributes['password'] ?? null)) {
+            return;
+        }
+
+        $this->seedUser($type);
     }
 
     private function seedUser(string $type): void

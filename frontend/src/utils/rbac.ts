@@ -12,7 +12,7 @@
 import { useMemo } from 'react';
 import { useAuthStore } from '../store/authStore';
 
-export type UserRole = 'admin' | 'operator' | 'analis' | 'user';
+export type UserRole = 'admin' | 'admin_ml' | 'operator' | 'analis' | 'user';
 
 export type AppAction =
   | 'view'
@@ -61,6 +61,15 @@ export const ROLE_PERMISSIONS: Record<UserRole, AppAction[]> = {
     'export',
     // TIDAK diizinkan: 'delete', 'verify', 'manage_users', 'settings'
   ],
+  admin_ml: [
+    'view',
+    'read',
+    'create',
+    'update',
+    'edit',
+    'verify',
+    'export',
+  ],
   analis: [
     'view',
     'read',
@@ -81,6 +90,7 @@ export function normalizeRole(role?: string | null): UserRole {
   if (!role) return 'user';
   const clean = role.trim().toLowerCase();
   if (clean === 'admin' || clean === 'administrator') return 'admin';
+  if (clean === 'admin_ml') return 'admin_ml';
   if (clean === 'operator' || clean === 'petugas') return 'operator';
   if (clean === 'analis' || clean === 'analyst') return 'analis';
   return 'user';
@@ -104,7 +114,7 @@ export function hasPermission(
   }
 
   // 2. Aksi verifikasi kebencanaan hanya dapat dilakukan oleh admin
-  if (action === 'verify' && normRole !== 'admin') {
+  if (action === 'verify' && normRole !== 'admin' && normRole !== 'admin_ml') {
     return false;
   }
 
@@ -131,6 +141,12 @@ export function getRoleBadgeInfo(role?: string | null): {
         label: 'Administrator',
         badgeClass: 'bg-rose-100 text-rose-800 border-rose-200',
         description: 'Akses penuh ke semua modul, CRUD, verifikasi, dan konfigurasi',
+      };
+    case 'admin_ml':
+      return {
+        label: 'Admin ML',
+        badgeClass: 'bg-emerald-100 text-emerald-800 border-emerald-200',
+        description: 'Mengelola dataset, model, approval, training, dan prediksi ML',
       };
     case 'operator':
       return {
@@ -163,6 +179,7 @@ export function useRBAC() {
   const role = useMemo(() => normalizeRole(rawRole), [rawRole]);
 
   const isAdmin = role === 'admin';
+  const isAdminMl = role === 'admin_ml';
   const isOperator = role === 'operator';
   const isAnalis = role === 'analis';
   const isUser = role === 'user';
@@ -185,6 +202,7 @@ export function useRBAC() {
     user,
     role,
     isAdmin,
+    isAdminMl,
     isOperator,
     isAnalis,
     isUser,

@@ -13,6 +13,20 @@ on:
 jobs:
   laravel-tests:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgis/postgis:16-3.4
+        env:
+          POSTGRES_DB: geoportal
+          POSTGRES_USER: geoportal
+          POSTGRES_PASSWORD: secret
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U geoportal -d geoportal"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=5
     defaults:
       run:
         working-directory: ./backend
@@ -43,4 +57,11 @@ jobs:
       run: chmod -R 777 storage bootstrap/cache
 
     - name: Run Tests
+      env:
+        DB_CONNECTION: pgsql
+        DB_HOST: 127.0.0.1
+        DB_PORT: 5432
+        DB_DATABASE: geoportal
+        DB_USERNAME: geoportal
+        DB_PASSWORD: secret
       run: php artisan test

@@ -30,14 +30,16 @@ export interface PendudukItem {
   wilayah: string;
   kecamatan: string;
   total_penduduk: number;
-  laki_laki: number;
-  perempuan: number;
+  laki_laki: number | null;
+  perempuan: number | null;
   luas_km2: number;
   kepadatan: number; // jiwa/km2
   tahun: number;
 }
 
-export type CreatePendudukInput = Omit<PendudukItem, 'id' | 'kepadatan' | 'total_penduduk'> & {
+export type CreatePendudukInput = Omit<PendudukItem, 'id' | 'kepadatan' | 'total_penduduk' | 'laki_laki' | 'perempuan'> & {
+  laki_laki: number;
+  perempuan: number;
   total_penduduk?: number;
   kepadatan?: number;
 };

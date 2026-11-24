@@ -15,11 +15,20 @@ class Population extends Model
         'jumlah_penduduk',
         'tahun',
         'area',
+        'wilayah',
+        'laki_laki',
+        'perempuan',
+        'luas_km2',
+        'kepadatan',
     ];
 
     protected $casts = [
         'jumlah_penduduk' => 'integer',
         'tahun' => 'integer',
+        'laki_laki' => 'integer',
+        'perempuan' => 'integer',
+        'luas_km2' => 'float',
+        'kepadatan' => 'integer',
         'area' => MultiPolygon::class,
     ];
 }

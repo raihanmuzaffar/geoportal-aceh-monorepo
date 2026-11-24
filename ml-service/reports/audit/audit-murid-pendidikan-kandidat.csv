@@ -1,0 +1,760 @@
+﻿jenjang,kode_kabupaten_kota,kabupaten_kota,tahun,tahun_ajaran,semester,total_mentah,total_uji,gender_mentah,jumlah_gender_uji,selisih_uji,gender_kecil_tanpa_titik,status,jumlah_gender_kandidat,selisih_kandidat,koreksi_kandidat,status_kandidat
+SD,11.01,Kabupaten Aceh Selatan,2019,2019/2020,Ganjil,20.022,20022,Laki-laki:10.52 | Perempuan:9.502,20022,0,,cocok,20022,0,,cocok
+SD,11.01,Kabupaten Aceh Selatan,2019,2019/2020,Genap,20.004,20004,Laki-laki:10.504 | Perempuan:9.5,20004,0,,cocok,20004,0,,cocok
+SD,11.01,Kabupaten Aceh Selatan,2020,2020/2021,Ganjil,20.036,20036,Laki-laki:10.516 | Perempuan:9.52,20036,0,,cocok,20036,0,,cocok
+SD,11.01,Kabupaten Aceh Selatan,2020,2020/2021,Genap,16.677,16677,Laki-laki:8.761 | Perempuan:7.916,16677,0,,cocok,16677,0,,cocok
+SD,11.01,Kabupaten Aceh Selatan,2021,2021/2022,Ganjil,19.864,19864,Laki-laki:10.421 | Perempuan:9.443,19864,0,,cocok,19864,0,,cocok
+SD,11.01,Kabupaten Aceh Selatan,2021,2021/2022,Genap,19.927,19927,Laki-laki:10.447 | Perempuan:9.48,19927,0,,cocok,19927,0,,cocok
+SD,11.01,Kabupaten Aceh Selatan,2022,2022/2023,Ganjil,20.049,20049,Laki-laki:10.589 | Perempuan:9.46,20049,0,,cocok,20049,0,,cocok
+SD,11.01,Kabupaten Aceh Selatan,2022,2022/2023,Genap,20.041,20041,Laki-laki:10.561 | Perempuan:9.48,20041,0,,cocok,20041,0,,cocok
+SD,11.01,Kabupaten Aceh Selatan,2023,2023/2024,Ganjil,20.07,20070,Laki-laki:10.613 | Perempuan:9.457,20070,0,,cocok,20070,0,,cocok
+SD,11.01,Kabupaten Aceh Selatan,2023,2023/2024,Genap,20.059,20059,Laki-laki:10.601 | Perempuan:9.458,20059,0,,cocok,20059,0,,cocok
+SD,11.01,Kabupaten Aceh Selatan,2024,2024/2025,Ganjil,19.998,19998,Laki-laki:10.534 | Perempuan:9.464,19998,0,,cocok,19998,0,,cocok
+SD,11.02,Kabupaten Aceh Tenggara,2019,2019/2020,Ganjil,25.046,25046,Laki-laki:13.109 | Perempuan:11.937,25046,0,,cocok,25046,0,,cocok
+SD,11.02,Kabupaten Aceh Tenggara,2019,2019/2020,Genap,25.054,25054,Laki-laki:13.123 | Perempuan:11.931,25054,0,,cocok,25054,0,,cocok
+SD,11.02,Kabupaten Aceh Tenggara,2020,2020/2021,Ganjil,25.191,25191,Laki-laki:13.226 | Perempuan:11.965,25191,0,,cocok,25191,0,,cocok
+SD,11.02,Kabupaten Aceh Tenggara,2020,2020/2021,Genap,21.049,21049,Laki-laki:11.012 | Perempuan:10.037,21049,0,,cocok,21049,0,,cocok
+SD,11.02,Kabupaten Aceh Tenggara,2021,2021/2022,Ganjil,24.855,24855,Laki-laki:12.978 | Perempuan:11.877,24855,0,,cocok,24855,0,,cocok
+SD,11.02,Kabupaten Aceh Tenggara,2021,2021/2022,Genap,24.594,24594,Laki-laki:12.799 | Perempuan:11.795,24594,0,,cocok,24594,0,,cocok
+SD,11.02,Kabupaten Aceh Tenggara,2022,2022/2023,Ganjil,24.441,24441,Laki-laki:12.666 | Perempuan:11.775,24441,0,,cocok,24441,0,,cocok
+SD,11.02,Kabupaten Aceh Tenggara,2022,2022/2023,Genap,24.472,24472,Laki-laki:12.681 | Perempuan:11.791,24472,0,,cocok,24472,0,,cocok
+SD,11.02,Kabupaten Aceh Tenggara,2023,2023/2024,Ganjil,24.419,24419,Laki-laki:12.668 | Perempuan:11.751,24419,0,,cocok,24419,0,,cocok
+SD,11.02,Kabupaten Aceh Tenggara,2023,2023/2024,Genap,24.337,24337,Laki-laki:12.619 | Perempuan:11.718,24337,0,,cocok,24337,0,,cocok
+SD,11.02,Kabupaten Aceh Tenggara,2024,2024/2025,Ganjil,24.317,24317,Laki-laki:12.645 | Perempuan:11.672,24317,0,,cocok,24317,0,,cocok
+SD,11.03,Kabupaten Aceh Timur,2019,2019/2020,Ganjil,44.3,44300,Laki-laki:23.001 | Perempuan:21.299,44300,0,,cocok,44300,0,,cocok
+SD,11.03,Kabupaten Aceh Timur,2019,2019/2020,Genap,44.268,44268,Laki-laki:22.989 | Perempuan:21.279,44268,0,,cocok,44268,0,,cocok
+SD,11.03,Kabupaten Aceh Timur,2020,2020/2021,Ganjil,44.107,44107,Laki-laki:22.955 | Perempuan:21.152,44107,0,,cocok,44107,0,,cocok
+SD,11.03,Kabupaten Aceh Timur,2020,2020/2021,Genap,36.745,36745,Laki-laki:19.194 | Perempuan:17.551,36745,0,,cocok,36745,0,,cocok
+SD,11.03,Kabupaten Aceh Timur,2021,2021/2022,Ganjil,44.384,44384,Laki-laki:23.143 | Perempuan:21.241,44384,0,,cocok,44384,0,,cocok
+SD,11.03,Kabupaten Aceh Timur,2021,2021/2022,Genap,44.286,44286,Laki-laki:23.086 | Perempuan:21.2,44286,0,,cocok,44286,0,,cocok
+SD,11.03,Kabupaten Aceh Timur,2022,2022/2023,Ganjil,44.434,44434,Laki-laki:23.153 | Perempuan:21.281,44434,0,,cocok,44434,0,,cocok
+SD,11.03,Kabupaten Aceh Timur,2022,2022/2023,Genap,44.333,44333,Laki-laki:23.108 | Perempuan:21.225,44333,0,,cocok,44333,0,,cocok
+SD,11.03,Kabupaten Aceh Timur,2023,2023/2024,Ganjil,44.435,44435,Laki-laki:23.049 | Perempuan:21.386,44435,0,,cocok,44435,0,,cocok
+SD,11.03,Kabupaten Aceh Timur,2023,2023/2024,Genap,44.467,44467,Laki-laki:23.086 | Perempuan:21.381,44467,0,,cocok,44467,0,,cocok
+SD,11.03,Kabupaten Aceh Timur,2024,2024/2025,Ganjil,45.247,45247,Laki-laki:23.43 | Perempuan:21.817,45247,0,,cocok,45247,0,,cocok
+SD,11.04,Kabupaten Aceh Tengah,2019,2019/2020,Ganjil,19.607,19607,Laki-laki:10.073 | Perempuan:9.534,19607,0,,cocok,19607,0,,cocok
+SD,11.04,Kabupaten Aceh Tengah,2019,2019/2020,Genap,19.665,19665,Laki-laki:10.113 | Perempuan:9.552,19665,0,,cocok,19665,0,,cocok
+SD,11.04,Kabupaten Aceh Tengah,2020,2020/2021,Ganjil,19.633,19633,Laki-laki:10.12 | Perempuan:9.513,19633,0,,cocok,19633,0,,cocok
+SD,11.04,Kabupaten Aceh Tengah,2020,2020/2021,Genap,16.369,16369,Laki-laki:8.478 | Perempuan:7.891,16369,0,,cocok,16369,0,,cocok
+SD,11.04,Kabupaten Aceh Tengah,2021,2021/2022,Ganjil,19.606,19606,Laki-laki:10.157 | Perempuan:9.449,19606,0,,cocok,19606,0,,cocok
+SD,11.04,Kabupaten Aceh Tengah,2021,2021/2022,Genap,19.697,19697,Laki-laki:10.156 | Perempuan:9.541,19697,0,,cocok,19697,0,,cocok
+SD,11.04,Kabupaten Aceh Tengah,2022,2022/2023,Ganjil,19.841,19841,Laki-laki:10.276 | Perempuan:9.565,19841,0,,cocok,19841,0,,cocok
+SD,11.04,Kabupaten Aceh Tengah,2022,2022/2023,Genap,19.974,19974,Laki-laki:10.33 | Perempuan:9.644,19974,0,,cocok,19974,0,,cocok
+SD,11.04,Kabupaten Aceh Tengah,2023,2023/2024,Ganjil,20.129,20129,Laki-laki:10.439 | Perempuan:9.69,20129,0,,cocok,20129,0,,cocok
+SD,11.04,Kabupaten Aceh Tengah,2023,2023/2024,Genap,20.123,20123,Laki-laki:10.411 | Perempuan:9.712,20123,0,,cocok,20123,0,,cocok
+SD,11.04,Kabupaten Aceh Tengah,2024,2024/2025,Ganjil,20.328,20328,Laki-laki:10.557 | Perempuan:9.771,20328,0,,cocok,20328,0,,cocok
+SD,11.05,Kabupaten Aceh Barat,2019,2019/2020,Ganjil,15.793,15793,Laki-laki:8.289 | Perempuan:7.504,15793,0,,cocok,15793,0,,cocok
+SD,11.05,Kabupaten Aceh Barat,2019,2019/2020,Genap,15.863,15863,Laki-laki:8.334 | Perempuan:7.529,15863,0,,cocok,15863,0,,cocok
+SD,11.05,Kabupaten Aceh Barat,2020,2020/2021,Ganjil,15.711,15711,Laki-laki:8.308 | Perempuan:7.403,15711,0,,cocok,15711,0,,cocok
+SD,11.05,Kabupaten Aceh Barat,2020,2020/2021,Genap,13.364,13364,Laki-laki:7.066 | Perempuan:6.298,13364,0,,cocok,13364,0,,cocok
+SD,11.05,Kabupaten Aceh Barat,2021,2021/2022,Ganjil,15.836,15836,Laki-laki:8.375 | Perempuan:7.461,15836,0,,cocok,15836,0,,cocok
+SD,11.05,Kabupaten Aceh Barat,2021,2021/2022,Genap,15.879,15879,Laki-laki:8.376 | Perempuan:7.503,15879,0,,cocok,15879,0,,cocok
+SD,11.05,Kabupaten Aceh Barat,2022,2022/2023,Ganjil,15.853,15853,Laki-laki:8.399 | Perempuan:7.454,15853,0,,cocok,15853,0,,cocok
+SD,11.05,Kabupaten Aceh Barat,2022,2022/2023,Genap,15.852,15852,Laki-laki:8.399 | Perempuan:7.453,15852,0,,cocok,15852,0,,cocok
+SD,11.05,Kabupaten Aceh Barat,2023,2023/2024,Ganjil,15.748,15748,Laki-laki:8.318 | Perempuan:7.43,15748,0,,cocok,15748,0,,cocok
+SD,11.05,Kabupaten Aceh Barat,2023,2023/2024,Genap,15.765,15765,Laki-laki:8.334 | Perempuan:7.431,15765,0,,cocok,15765,0,,cocok
+SD,11.05,Kabupaten Aceh Barat,2024,2024/2025,Ganjil,15.651,15651,Laki-laki:8.24 | Perempuan:7.411,15651,0,,cocok,15651,0,,cocok
+SD,11.06,Kabupaten Aceh Besar,2019,2019/2020,Ganjil,30.606,30606,Laki-laki:16.171 | Perempuan:14.435,30606,0,,cocok,30606,0,,cocok
+SD,11.06,Kabupaten Aceh Besar,2019,2019/2020,Genap,30.678,30678,Laki-laki:16.223 | Perempuan:14.455,30678,0,,cocok,30678,0,,cocok
+SD,11.06,Kabupaten Aceh Besar,2020,2020/2021,Ganjil,30.369,30369,Laki-laki:16.011 | Perempuan:14.358,30369,0,,cocok,30369,0,,cocok
+SD,11.06,Kabupaten Aceh Besar,2020,2020/2021,Genap,25.315,25315,Laki-laki:13.216 | Perempuan:12.099,25315,0,,cocok,25315,0,,cocok
+SD,11.06,Kabupaten Aceh Besar,2021,2021/2022,Ganjil,30.282,30282,Laki-laki:15.894 | Perempuan:14.388,30282,0,,cocok,30282,0,,cocok
+SD,11.06,Kabupaten Aceh Besar,2021,2021/2022,Genap,30.324,30324,Laki-laki:15.891 | Perempuan:14.433,30324,0,,cocok,30324,0,,cocok
+SD,11.06,Kabupaten Aceh Besar,2022,2022/2023,Ganjil,30.669,30669,Laki-laki:16.031 | Perempuan:14.638,30669,0,,cocok,30669,0,,cocok
+SD,11.06,Kabupaten Aceh Besar,2022,2022/2023,Genap,30.63,30630,Laki-laki:15.976 | Perempuan:14.654,30630,0,,cocok,30630,0,,cocok
+SD,11.06,Kabupaten Aceh Besar,2023,2023/2024,Ganjil,30.696,30696,Laki-laki:15.981 | Perempuan:14.715,30696,0,,cocok,30696,0,,cocok
+SD,11.06,Kabupaten Aceh Besar,2023,2023/2024,Genap,30.648,30648,Laki-laki:15.953 | Perempuan:14.695,30648,0,,cocok,30648,0,,cocok
+SD,11.06,Kabupaten Aceh Besar,2024,2024/2025,Ganjil,30.787,30787,Laki-laki:16.041 | Perempuan:14.746,30787,0,,cocok,30787,0,,cocok
+SD,11.07,Kabupaten Pidie,2019,2019/2020,Ganjil,34.569,34569,Laki-laki:17.923 | Perempuan:16.646,34569,0,,cocok,34569,0,,cocok
+SD,11.07,Kabupaten Pidie,2019,2019/2020,Genap,34.563,34563,Laki-laki:17.913 | Perempuan:16.65,34563,0,,cocok,34563,0,,cocok
+SD,11.07,Kabupaten Pidie,2020,2020/2021,Ganjil,34.135,34135,Laki-laki:17.63 | Perempuan:16.505,34135,0,,cocok,34135,0,,cocok
+SD,11.07,Kabupaten Pidie,2020,2020/2021,Genap,28.36,28360,Laki-laki:14.67 | Perempuan:13.69,28360,0,,cocok,28360,0,,cocok
+SD,11.07,Kabupaten Pidie,2021,2021/2022,Ganjil,34.053,34053,Laki-laki:17.674 | Perempuan:16.379,34053,0,,cocok,34053,0,,cocok
+SD,11.07,Kabupaten Pidie,2021,2021/2022,Genap,34.078,34078,Laki-laki:17.671 | Perempuan:16.407,34078,0,,cocok,34078,0,,cocok
+SD,11.07,Kabupaten Pidie,2022,2022/2023,Ganjil,33.858,33858,Laki-laki:17.646 | Perempuan:16.212,33858,0,,cocok,33858,0,,cocok
+SD,11.07,Kabupaten Pidie,2022,2022/2023,Genap,33.728,33728,Laki-laki:17.584 | Perempuan:16.144,33728,0,,cocok,33728,0,,cocok
+SD,11.07,Kabupaten Pidie,2023,2023/2024,Ganjil,33.952,33952,Laki-laki:17.696 | Perempuan:16.256,33952,0,,cocok,33952,0,,cocok
+SD,11.07,Kabupaten Pidie,2023,2023/2024,Genap,33.959,33959,Laki-laki:17.688 | Perempuan:16.271,33959,0,,cocok,33959,0,,cocok
+SD,11.07,Kabupaten Pidie,2024,2024/2025,Ganjil,33.904,33904,Laki-laki:17.747 | Perempuan:16.157,33904,0,,cocok,33904,0,,cocok
+SD,11.08,Kabupaten Aceh Utara,2019,2019/2020,Ganjil,59.802,59802,Laki-laki:31.389 | Perempuan:28.413,59802,0,,cocok,59802,0,,cocok
+SD,11.08,Kabupaten Aceh Utara,2019,2019/2020,Genap,59.795,59795,Laki-laki:31.38 | Perempuan:28.415,59795,0,,cocok,59795,0,,cocok
+SD,11.08,Kabupaten Aceh Utara,2020,2020/2021,Ganjil,59.451,59451,Laki-laki:31.111 | Perempuan:28.34,59451,0,,cocok,59451,0,,cocok
+SD,11.08,Kabupaten Aceh Utara,2020,2020/2021,Genap,49.412,49412,Laki-laki:25.858 | Perempuan:23.554,49412,0,,cocok,49412,0,,cocok
+SD,11.08,Kabupaten Aceh Utara,2021,2021/2022,Ganjil,59.436,59436,Laki-laki:30.981 | Perempuan:28.455,59436,0,,cocok,59436,0,,cocok
+SD,11.08,Kabupaten Aceh Utara,2021,2021/2022,Genap,59.478,59478,Laki-laki:31.001 | Perempuan:28.477,59478,0,,cocok,59478,0,,cocok
+SD,11.08,Kabupaten Aceh Utara,2022,2022/2023,Ganjil,59.711,59711,Laki-laki:31.14 | Perempuan:28.571,59711,0,,cocok,59711,0,,cocok
+SD,11.08,Kabupaten Aceh Utara,2022,2022/2023,Genap,59.693,59693,Laki-laki:31.127 | Perempuan:28.566,59693,0,,cocok,59693,0,,cocok
+SD,11.08,Kabupaten Aceh Utara,2023,2023/2024,Ganjil,60.325,60325,Laki-laki:31.346 | Perempuan:28.979,60325,0,,cocok,60325,0,,cocok
+SD,11.08,Kabupaten Aceh Utara,2023,2023/2024,Genap,60.268,60268,Laki-laki:31.292 | Perempuan:28.976,60268,0,,cocok,60268,0,,cocok
+SD,11.08,Kabupaten Aceh Utara,2024,2024/2025,Ganjil,61.04,61040,Laki-laki:31.645 | Perempuan:29.395,61040,0,,cocok,61040,0,,cocok
+SD,11.09,Kabupaten Simeulue,2019,2019/2020,Ganjil,9.561,9561,Laki-laki:5.088 | Perempuan:4.473,9561,0,,cocok,9561,0,,cocok
+SD,11.09,Kabupaten Simeulue,2019,2019/2020,Genap,9.52,9520,Laki-laki:5.066 | Perempuan:4.454,9520,0,,cocok,9520,0,,cocok
+SD,11.09,Kabupaten Simeulue,2020,2020/2021,Ganjil,9.506,9506,Laki-laki:5.022 | Perempuan:4.484,9506,0,,cocok,9506,0,,cocok
+SD,11.09,Kabupaten Simeulue,2020,2020/2021,Genap,7.986,7986,Laki-laki:4.23 | Perempuan:3.756,7986,0,,cocok,7986,0,,cocok
+SD,11.09,Kabupaten Simeulue,2021,2021/2022,Ganjil,9.614,9614,Laki-laki:5.081 | Perempuan:4.533,9614,0,,cocok,9614,0,,cocok
+SD,11.09,Kabupaten Simeulue,2021,2021/2022,Genap,9.605,9605,Laki-laki:5.079 | Perempuan:4.526,9605,0,,cocok,9605,0,,cocok
+SD,11.09,Kabupaten Simeulue,2022,2022/2023,Ganjil,9.714,9714,Laki-laki:5.129 | Perempuan:4.585,9714,0,,cocok,9714,0,,cocok
+SD,11.09,Kabupaten Simeulue,2022,2022/2023,Genap,9.71,9710,Laki-laki:5.127 | Perempuan:4.583,9710,0,,cocok,9710,0,,cocok
+SD,11.09,Kabupaten Simeulue,2023,2023/2024,Ganjil,9.683,9683,Laki-laki:5.103 | Perempuan:4.58,9683,0,,cocok,9683,0,,cocok
+SD,11.09,Kabupaten Simeulue,2023,2023/2024,Genap,9.693,9693,Laki-laki:5.099 | Perempuan:4.594,9693,0,,cocok,9693,0,,cocok
+SD,11.09,Kabupaten Simeulue,2024,2024/2025,Ganjil,9.563,9563,Laki-laki:5.054 | Perempuan:4.509,9563,0,,cocok,9563,0,,cocok
+SD,11.1,Kabupaten Aceh Singkil,2019,2019/2020,Ganjil,16.809,16809,Laki-laki:8.704 | Perempuan:8.105,16809,0,,cocok,16809,0,,cocok
+SD,11.1,Kabupaten Aceh Singkil,2019,2019/2020,Genap,16.856,16856,Laki-laki:8.719 | Perempuan:8.137,16856,0,,cocok,16856,0,,cocok
+SD,11.1,Kabupaten Aceh Singkil,2020,2020/2021,Ganjil,16.903,16903,Laki-laki:8.752 | Perempuan:8.151,16903,0,,cocok,16903,0,,cocok
+SD,11.1,Kabupaten Aceh Singkil,2020,2020/2021,Genap,14.032,14032,Laki-laki:7.247 | Perempuan:6.785,14032,0,,cocok,14032,0,,cocok
+SD,11.1,Kabupaten Aceh Singkil,2021,2021/2022,Ganjil,16.981,16981,Laki-laki:8.753 | Perempuan:8.228,16981,0,,cocok,16981,0,,cocok
+SD,11.1,Kabupaten Aceh Singkil,2021,2021/2022,Genap,16.956,16956,Laki-laki:8.739 | Perempuan:8.217,16956,0,,cocok,16956,0,,cocok
+SD,11.1,Kabupaten Aceh Singkil,2022,2022/2023,Ganjil,16.876,16876,Laki-laki:8.723 | Perempuan:8.153,16876,0,,cocok,16876,0,,cocok
+SD,11.1,Kabupaten Aceh Singkil,2022,2022/2023,Genap,16.883,16883,Laki-laki:8.714 | Perempuan:8.169,16883,0,,cocok,16883,0,,cocok
+SD,11.1,Kabupaten Aceh Singkil,2023,2023/2024,Ganjil,16.917,16917,Laki-laki:8.814 | Perempuan:8.103,16917,0,,cocok,16917,0,,cocok
+SD,11.1,Kabupaten Aceh Singkil,2023,2023/2024,Genap,16.856,16856,Laki-laki:8.796 | Perempuan:8.06,16856,0,,cocok,16856,0,,cocok
+SD,11.1,Kabupaten Aceh Singkil,2024,2024/2025,Ganjil,17.005,17005,Laki-laki:8.813 | Perempuan:8.192,17005,0,,cocok,17005,0,,cocok
+SD,11.11,Kabupaten Bireuen,2019,2019/2020,Ganjil,33.065,33065,Laki-laki:17.312 | Perempuan:15.753,33065,0,,cocok,33065,0,,cocok
+SD,11.11,Kabupaten Bireuen,2019,2019/2020,Genap,33.162,33162,Laki-laki:17.374 | Perempuan:15.788,33162,0,,cocok,33162,0,,cocok
+SD,11.11,Kabupaten Bireuen,2020,2020/2021,Ganjil,33.112,33112,Laki-laki:17.317 | Perempuan:15.795,33112,0,,cocok,33112,0,,cocok
+SD,11.11,Kabupaten Bireuen,2020,2020/2021,Genap,27.595,27595,Laki-laki:14.467 | Perempuan:13.128,27595,0,,cocok,27595,0,,cocok
+SD,11.11,Kabupaten Bireuen,2021,2021/2022,Ganjil,33.148,33148,Laki-laki:17.357 | Perempuan:15.791,33148,0,,cocok,33148,0,,cocok
+SD,11.11,Kabupaten Bireuen,2021,2021/2022,Genap,33.205,33205,Laki-laki:17.366 | Perempuan:15.839,33205,0,,cocok,33205,0,,cocok
+SD,11.11,Kabupaten Bireuen,2022,2022/2023,Ganjil,33.436,33436,Laki-laki:17.5 | Perempuan:15.936,33436,0,,cocok,33436,0,,cocok
+SD,11.11,Kabupaten Bireuen,2022,2022/2023,Genap,33.434,33434,Laki-laki:17.488 | Perempuan:15.946,33434,0,,cocok,33434,0,,cocok
+SD,11.11,Kabupaten Bireuen,2023,2023/2024,Ganjil,33.672,33672,Laki-laki:17.525 | Perempuan:16.147,33672,0,,cocok,33672,0,,cocok
+SD,11.11,Kabupaten Bireuen,2023,2023/2024,Genap,33.687,33687,Laki-laki:17.539 | Perempuan:16.148,33687,0,,cocok,33687,0,,cocok
+SD,11.11,Kabupaten Bireuen,2024,2024/2025,Ganjil,34.018,34018,Laki-laki:17.641 | Perempuan:16.377,34018,0,,cocok,34018,0,,cocok
+SD,11.12,Kabupaten Aceh Barat Daya,2019,2019/2020,Ganjil,11.926,11926,Laki-laki:6.322 | Perempuan:5.604,11926,0,,cocok,11926,0,,cocok
+SD,11.12,Kabupaten Aceh Barat Daya,2019,2019/2020,Genap,11.976,11976,Laki-laki:6.352 | Perempuan:5.624,11976,0,,cocok,11976,0,,cocok
+SD,11.12,Kabupaten Aceh Barat Daya,2020,2020/2021,Ganjil,11.876,11876,Laki-laki:6.253 | Perempuan:5.623,11876,0,,cocok,11876,0,,cocok
+SD,11.12,Kabupaten Aceh Barat Daya,2020,2020/2021,Genap,10.077,10077,Laki-laki:5.304 | Perempuan:4.773,10077,0,,cocok,10077,0,,cocok
+SD,11.12,Kabupaten Aceh Barat Daya,2021,2021/2022,Ganjil,12.079,12079,Laki-laki:6.36 | Perempuan:5.719,12079,0,,cocok,12079,0,,cocok
+SD,11.12,Kabupaten Aceh Barat Daya,2021,2021/2022,Genap,12.137,12137,Laki-laki:6.386 | Perempuan:5.751,12137,0,,cocok,12137,0,,cocok
+SD,11.12,Kabupaten Aceh Barat Daya,2022,2022/2023,Ganjil,12.432,12432,Laki-laki:6.492 | Perempuan:5.94,12432,0,,cocok,12432,0,,cocok
+SD,11.12,Kabupaten Aceh Barat Daya,2022,2022/2023,Genap,12.482,12482,Laki-laki:6.52 | Perempuan:5.962,12482,0,,cocok,12482,0,,cocok
+SD,11.12,Kabupaten Aceh Barat Daya,2023,2023/2024,Ganjil,12.671,12671,Laki-laki:6.659 | Perempuan:6.012,12671,0,,cocok,12671,0,,cocok
+SD,11.12,Kabupaten Aceh Barat Daya,2023,2023/2024,Genap,12.68,12680,Laki-laki:6.667 | Perempuan:6.013,12680,0,,cocok,12680,0,,cocok
+SD,11.12,Kabupaten Aceh Barat Daya,2024,2024/2025,Ganjil,12.736,12736,Laki-laki:6.664 | Perempuan:6.072,12736,0,,cocok,12736,0,,cocok
+SD,11.13,Kabupaten Gayo Lues,2019,2019/2020,Ganjil,10.695,10695,Laki-laki:5.531 | Perempuan:5.164,10695,0,,cocok,10695,0,,cocok
+SD,11.13,Kabupaten Gayo Lues,2019,2019/2020,Genap,10.706,10706,Laki-laki:5.52 | Perempuan:5.186,10706,0,,cocok,10706,0,,cocok
+SD,11.13,Kabupaten Gayo Lues,2020,2020/2021,Ganjil,11.017,11017,Laki-laki:5.681 | Perempuan:5.336,11017,0,,cocok,11017,0,,cocok
+SD,11.13,Kabupaten Gayo Lues,2020,2020/2021,Genap,9.276,9276,Laki-laki:4.781 | Perempuan:4.495,9276,0,,cocok,9276,0,,cocok
+SD,11.13,Kabupaten Gayo Lues,2021,2021/2022,Ganjil,11.268,11268,Laki-laki:5.834 | Perempuan:5.434,11268,0,,cocok,11268,0,,cocok
+SD,11.13,Kabupaten Gayo Lues,2021,2021/2022,Genap,11.19,11190,Laki-laki:5.795 | Perempuan:5.395,11190,0,,cocok,11190,0,,cocok
+SD,11.13,Kabupaten Gayo Lues,2022,2022/2023,Ganjil,11.204,11204,Laki-laki:5.808 | Perempuan:5.396,11204,0,,cocok,11204,0,,cocok
+SD,11.13,Kabupaten Gayo Lues,2022,2022/2023,Genap,11.169,11169,Laki-laki:5.792 | Perempuan:5.377,11169,0,,cocok,11169,0,,cocok
+SD,11.13,Kabupaten Gayo Lues,2023,2023/2024,Ganjil,11.304,11304,Laki-laki:5.783 | Perempuan:5.521,11304,0,,cocok,11304,0,,cocok
+SD,11.13,Kabupaten Gayo Lues,2023,2023/2024,Genap,11.262,11262,Laki-laki:5.75 | Perempuan:5.512,11262,0,,cocok,11262,0,,cocok
+SD,11.13,Kabupaten Gayo Lues,2024,2024/2025,Ganjil,11.376,11376,Laki-laki:5.818 | Perempuan:5.558,11376,0,,cocok,11376,0,,cocok
+SD,11.14,Kabupaten Aceh Jaya,2019,2019/2020,Ganjil,9.217,9217,Laki-laki:4.734 | Perempuan:4.483,9217,0,,cocok,9217,0,,cocok
+SD,11.14,Kabupaten Aceh Jaya,2019,2019/2020,Genap,9.211,9211,Laki-laki:4.721 | Perempuan:4.49,9211,0,,cocok,9211,0,,cocok
+SD,11.14,Kabupaten Aceh Jaya,2020,2020/2021,Ganjil,9.069,9069,Laki-laki:4.671 | Perempuan:4.398,9069,0,,cocok,9069,0,,cocok
+SD,11.14,Kabupaten Aceh Jaya,2020,2020/2021,Genap,7.536,7536,Laki-laki:3.897 | Perempuan:3.639,7536,0,,cocok,7536,0,,cocok
+SD,11.14,Kabupaten Aceh Jaya,2021,2021/2022,Ganjil,8.975,8975,Laki-laki:4.669 | Perempuan:4.306,8975,0,,cocok,8975,0,,cocok
+SD,11.14,Kabupaten Aceh Jaya,2021,2021/2022,Genap,8.971,8971,Laki-laki:4.659 | Perempuan:4.312,8971,0,,cocok,8971,0,,cocok
+SD,11.14,Kabupaten Aceh Jaya,2022,2022/2023,Ganjil,9.002,9002,Laki-laki:4.663 | Perempuan:4.339,9002,0,,cocok,9002,0,,cocok
+SD,11.14,Kabupaten Aceh Jaya,2022,2022/2023,Genap,9.002,9002,Laki-laki:4.678 | Perempuan:4.324,9002,0,,cocok,9002,0,,cocok
+SD,11.14,Kabupaten Aceh Jaya,2023,2023/2024,Ganjil,8.937,8937,Laki-laki:4.649 | Perempuan:4.288,8937,0,,cocok,8937,0,,cocok
+SD,11.14,Kabupaten Aceh Jaya,2023,2023/2024,Genap,8.912,8912,Laki-laki:4.645 | Perempuan:4.267,8912,0,,cocok,8912,0,,cocok
+SD,11.14,Kabupaten Aceh Jaya,2024,2024/2025,Ganjil,8.861,8861,Laki-laki:4.591 | Perempuan:4.27,8861,0,,cocok,8861,0,,cocok
+SD,11.15,Kabupaten Nagan Raya,2019,2019/2020,Ganjil,14.727,14727,Laki-laki:7.675 | Perempuan:7.052,14727,0,,cocok,14727,0,,cocok
+SD,11.15,Kabupaten Nagan Raya,2019,2019/2020,Genap,14.693,14693,Laki-laki:7.655 | Perempuan:7.038,14693,0,,cocok,14693,0,,cocok
+SD,11.15,Kabupaten Nagan Raya,2020,2020/2021,Ganjil,14.674,14674,Laki-laki:7.606 | Perempuan:7.068,14674,0,,cocok,14674,0,,cocok
+SD,11.15,Kabupaten Nagan Raya,2020,2020/2021,Genap,12.524,12524,Laki-laki:6.465 | Perempuan:6.059,12524,0,,cocok,12524,0,,cocok
+SD,11.15,Kabupaten Nagan Raya,2021,2021/2022,Ganjil,15.092,15092,Laki-laki:7.777 | Perempuan:7.315,15092,0,,cocok,15092,0,,cocok
+SD,11.15,Kabupaten Nagan Raya,2021,2021/2022,Genap,15.127,15127,Laki-laki:7.801 | Perempuan:7.326,15127,0,,cocok,15127,0,,cocok
+SD,11.15,Kabupaten Nagan Raya,2022,2022/2023,Ganjil,15.425,15425,Laki-laki:7.962 | Perempuan:7.463,15425,0,,cocok,15425,0,,cocok
+SD,11.15,Kabupaten Nagan Raya,2022,2022/2023,Genap,15.214,15214,Laki-laki:7.85 | Perempuan:7.364,15214,0,,cocok,15214,0,,cocok
+SD,11.15,Kabupaten Nagan Raya,2023,2023/2024,Ganjil,15.593,15593,Laki-laki:8.035 | Perempuan:7.558,15593,0,,cocok,15593,0,,cocok
+SD,11.15,Kabupaten Nagan Raya,2023,2023/2024,Genap,15.616,15616,Laki-laki:8.051 | Perempuan:7.565,15616,0,,cocok,15616,0,,cocok
+SD,11.15,Kabupaten Nagan Raya,2024,2024/2025,Ganjil,15.842,15842,Laki-laki:8.193 | Perempuan:7.649,15842,0,,cocok,15842,0,,cocok
+SD,11.16,Kabupaten Aceh Tamiang,2019,2019/2020,Ganjil,30.091,30091,Laki-laki:15.586 | Perempuan:14.505,30091,0,,cocok,30091,0,,cocok
+SD,11.16,Kabupaten Aceh Tamiang,2019,2019/2020,Genap,30.129,30129,Laki-laki:15.594 | Perempuan:14.535,30129,0,,cocok,30129,0,,cocok
+SD,11.16,Kabupaten Aceh Tamiang,2020,2020/2021,Ganjil,29.691,29691,Laki-laki:15.37 | Perempuan:14.321,29691,0,,cocok,29691,0,,cocok
+SD,11.16,Kabupaten Aceh Tamiang,2020,2020/2021,Genap,24.417,24417,Laki-laki:12.664 | Perempuan:11.753,24417,0,,cocok,24417,0,,cocok
+SD,11.16,Kabupaten Aceh Tamiang,2021,2021/2022,Ganjil,29.012,29012,Laki-laki:14.99 | Perempuan:14.022,29012,0,,cocok,29012,0,,cocok
+SD,11.16,Kabupaten Aceh Tamiang,2021,2021/2022,Genap,28.952,28952,Laki-laki:14.955 | Perempuan:13.997,28952,0,,cocok,28952,0,,cocok
+SD,11.16,Kabupaten Aceh Tamiang,2022,2022/2023,Ganjil,28.706,28706,Laki-laki:14.902 | Perempuan:13.804,28706,0,,cocok,28706,0,,cocok
+SD,11.16,Kabupaten Aceh Tamiang,2022,2022/2023,Genap,28.659,28659,Laki-laki:14.888 | Perempuan:13.771,28659,0,,cocok,28659,0,,cocok
+SD,11.16,Kabupaten Aceh Tamiang,2023,2023/2024,Ganjil,28.138,28138,Laki-laki:14.657 | Perempuan:13.481,28138,0,,cocok,28138,0,,cocok
+SD,11.16,Kabupaten Aceh Tamiang,2023,2023/2024,Genap,28.113,28113,Laki-laki:14.644 | Perempuan:13.469,28113,0,,cocok,28113,0,,cocok
+SD,11.16,Kabupaten Aceh Tamiang,2024,2024/2025,Ganjil,27.937,27937,Laki-laki:14.532 | Perempuan:13.405,27937,0,,cocok,27937,0,,cocok
+SD,11.17,Kabupaten Bener Meriah,2019,2019/2020,Ganjil,16.021,16021,Laki-laki:8.369 | Perempuan:7.652,16021,0,,cocok,16021,0,,cocok
+SD,11.17,Kabupaten Bener Meriah,2019,2019/2020,Genap,16.082,16082,Laki-laki:8.399 | Perempuan:7.683,16082,0,,cocok,16082,0,,cocok
+SD,11.17,Kabupaten Bener Meriah,2020,2020/2021,Ganjil,16.379,16379,Laki-laki:8.571 | Perempuan:7.808,16379,0,,cocok,16379,0,,cocok
+SD,11.17,Kabupaten Bener Meriah,2020,2020/2021,Genap,13.701,13701,Laki-laki:7.187 | Perempuan:6.514,13701,0,,cocok,13701,0,,cocok
+SD,11.17,Kabupaten Bener Meriah,2021,2021/2022,Ganjil,16.646,16646,Laki-laki:8.763 | Perempuan:7.883,16646,0,,cocok,16646,0,,cocok
+SD,11.17,Kabupaten Bener Meriah,2021,2021/2022,Genap,16.716,16716,Laki-laki:8.793 | Perempuan:7.923,16716,0,,cocok,16716,0,,cocok
+SD,11.17,Kabupaten Bener Meriah,2022,2022/2023,Ganjil,16.995,16995,Laki-laki:8.878 | Perempuan:8.117,16995,0,,cocok,16995,0,,cocok
+SD,11.17,Kabupaten Bener Meriah,2022,2022/2023,Genap,17.068,17068,Laki-laki:8.907 | Perempuan:8.161,17068,0,,cocok,17068,0,,cocok
+SD,11.17,Kabupaten Bener Meriah,2023,2023/2024,Ganjil,17.324,17324,Laki-laki:8.972 | Perempuan:8.352,17324,0,,cocok,17324,0,,cocok
+SD,11.17,Kabupaten Bener Meriah,2023,2023/2024,Genap,17.464,17464,Laki-laki:9.045 | Perempuan:8.419,17464,0,,cocok,17464,0,,cocok
+SD,11.17,Kabupaten Bener Meriah,2024,2024/2025,Ganjil,17.898,17898,Laki-laki:9.301 | Perempuan:8.597,17898,0,,cocok,17898,0,,cocok
+SD,11.18,Kabupaten Pidie Jaya,2019,2019/2020,Ganjil,12.012,12012,Laki-laki:6.259 | Perempuan:5.753,12012,0,,cocok,12012,0,,cocok
+SD,11.18,Kabupaten Pidie Jaya,2019,2019/2020,Genap,12.021,12021,Laki-laki:6.263 | Perempuan:5.758,12021,0,,cocok,12021,0,,cocok
+SD,11.18,Kabupaten Pidie Jaya,2020,2020/2021,Ganjil,12.142,12142,Laki-laki:6.306 | Perempuan:5.836,12142,0,,cocok,12142,0,,cocok
+SD,11.18,Kabupaten Pidie Jaya,2020,2020/2021,Genap,10.105,10105,Laki-laki:5.232 | Perempuan:4.873,10105,0,,cocok,10105,0,,cocok
+SD,11.18,Kabupaten Pidie Jaya,2021,2021/2022,Ganjil,12.136,12136,Laki-laki:6.272 | Perempuan:5.864,12136,0,,cocok,12136,0,,cocok
+SD,11.18,Kabupaten Pidie Jaya,2021,2021/2022,Genap,12.141,12141,Laki-laki:6.269 | Perempuan:5.872,12141,0,,cocok,12141,0,,cocok
+SD,11.18,Kabupaten Pidie Jaya,2022,2022/2023,Ganjil,12.267,12267,Laki-laki:6.31 | Perempuan:5.957,12267,0,,cocok,12267,0,,cocok
+SD,11.18,Kabupaten Pidie Jaya,2022,2022/2023,Genap,12.281,12281,Laki-laki:6.319 | Perempuan:5.962,12281,0,,cocok,12281,0,,cocok
+SD,11.18,Kabupaten Pidie Jaya,2023,2023/2024,Ganjil,12.286,12286,Laki-laki:6.308 | Perempuan:5.978,12286,0,,cocok,12286,0,,cocok
+SD,11.18,Kabupaten Pidie Jaya,2023,2023/2024,Genap,12.297,12297,Laki-laki:6.305 | Perempuan:5.992,12297,0,,cocok,12297,0,,cocok
+SD,11.18,Kabupaten Pidie Jaya,2024,2024/2025,Ganjil,12.388,12388,Laki-laki:6.348 | Perempuan:6.04,12388,0,,cocok,12388,0,,cocok
+SD,11.71,Kota Banda Aceh,2019,2019/2020,Ganjil,23.967,23967,Laki-laki:12.497 | Perempuan:11.47,23967,0,,cocok,23967,0,,cocok
+SD,11.71,Kota Banda Aceh,2019,2019/2020,Genap,23.856,23856,Laki-laki:12.456 | Perempuan:11.4,23856,0,,cocok,23856,0,,cocok
+SD,11.71,Kota Banda Aceh,2020,2020/2021,Ganjil,23.96,23960,Laki-laki:12.549 | Perempuan:11.411,23960,0,,cocok,23960,0,,cocok
+SD,11.71,Kota Banda Aceh,2020,2020/2021,Genap,19.98,19980,Laki-laki:10.476 | Perempuan:9.504,19980,0,,cocok,19980,0,,cocok
+SD,11.71,Kota Banda Aceh,2021,2021/2022,Ganjil,23.973,23973,Laki-laki:12.543 | Perempuan:11.43,23973,0,,cocok,23973,0,,cocok
+SD,11.71,Kota Banda Aceh,2021,2021/2022,Genap,23.954,23954,Laki-laki:12.516 | Perempuan:11.438,23954,0,,cocok,23954,0,,cocok
+SD,11.71,Kota Banda Aceh,2022,2022/2023,Ganjil,24.251,24251,Laki-laki:12.715 | Perempuan:11.536,24251,0,,cocok,24251,0,,cocok
+SD,11.71,Kota Banda Aceh,2022,2022/2023,Genap,24.178,24178,Laki-laki:12.674 | Perempuan:11.504,24178,0,,cocok,24178,0,,cocok
+SD,11.71,Kota Banda Aceh,2023,2023/2024,Ganjil,24.471,24471,Laki-laki:12.772 | Perempuan:11.699,24471,0,,cocok,24471,0,,cocok
+SD,11.71,Kota Banda Aceh,2023,2023/2024,Genap,24.444,24444,Laki-laki:12.755 | Perempuan:11.689,24444,0,,cocok,24444,0,,cocok
+SD,11.71,Kota Banda Aceh,2024,2024/2025,Ganjil,25.017,25017,Laki-laki:13.006 | Perempuan:12.011,25017,0,,cocok,25017,0,,cocok
+SD,11.72,Kota Sabang,2019,2019/2020,Ganjil,3.871,3871,Laki-laki:2.099 | Perempuan:1.772,3871,0,,cocok,3871,0,,cocok
+SD,11.72,Kota Sabang,2019,2019/2020,Genap,3.87,3870,Laki-laki:2.091 | Perempuan:1.779,3870,0,,cocok,3870,0,,cocok
+SD,11.72,Kota Sabang,2020,2020/2021,Ganjil,3.88,3880,Laki-laki:2.06 | Perempuan:1.82,3880,0,,cocok,3880,0,,cocok
+SD,11.72,Kota Sabang,2020,2020/2021,Genap,3.186,3186,Laki-laki:1.7 | Perempuan:1.486,3186,0,,cocok,3186,0,,cocok
+SD,11.72,Kota Sabang,2021,2021/2022,Ganjil,3.817,3817,Laki-laki:2.021 | Perempuan:1.796,3817,0,,cocok,3817,0,,cocok
+SD,11.72,Kota Sabang,2021,2021/2022,Genap,3.787,3787,Laki-laki:2.001 | Perempuan:1.786,3787,0,,cocok,3787,0,,cocok
+SD,11.72,Kota Sabang,2022,2022/2023,Ganjil,3.849,3849,Laki-laki:2.023 | Perempuan:1.826,3849,0,,cocok,3849,0,,cocok
+SD,11.72,Kota Sabang,2022,2022/2023,Genap,3.814,3814,Laki-laki:2.001 | Perempuan:1.813,3814,0,,cocok,3814,0,,cocok
+SD,11.72,Kota Sabang,2023,2023/2024,Ganjil,3.739,3739,Laki-laki:1.925 | Perempuan:1.814,3739,0,,cocok,3739,0,,cocok
+SD,11.72,Kota Sabang,2023,2023/2024,Genap,3.717,3717,Laki-laki:1.912 | Perempuan:1.805,3717,0,,cocok,3717,0,,cocok
+SD,11.72,Kota Sabang,2024,2024/2025,Ganjil,3.644,3644,Laki-laki:1.885 | Perempuan:1.759,3644,0,,cocok,3644,0,,cocok
+SD,11.73,Kota Lhokseumawe,2019,2019/2020,Ganjil,17.818,17818,Laki-laki:9.231 | Perempuan:8.587,17818,0,,cocok,17818,0,,cocok
+SD,11.73,Kota Lhokseumawe,2019,2019/2020,Genap,17.813,17813,Laki-laki:9.228 | Perempuan:8.585,17813,0,,cocok,17813,0,,cocok
+SD,11.73,Kota Lhokseumawe,2020,2020/2021,Ganjil,17.83,17830,Laki-laki:9.269 | Perempuan:8.561,17830,0,,cocok,17830,0,,cocok
+SD,11.73,Kota Lhokseumawe,2020,2020/2021,Genap,14.683,14683,Laki-laki:7.688 | Perempuan:6.995,14683,0,,cocok,14683,0,,cocok
+SD,11.73,Kota Lhokseumawe,2021,2021/2022,Ganjil,17.699,17699,Laki-laki:9.226 | Perempuan:8.473,17699,0,,cocok,17699,0,,cocok
+SD,11.73,Kota Lhokseumawe,2021,2021/2022,Genap,17.666,17666,Laki-laki:9.192 | Perempuan:8.474,17666,0,,cocok,17666,0,,cocok
+SD,11.73,Kota Lhokseumawe,2022,2022/2023,Ganjil,18.054,18054,Laki-laki:9.353 | Perempuan:8.701,18054,0,,cocok,18054,0,,cocok
+SD,11.73,Kota Lhokseumawe,2022,2022/2023,Genap,17.978,17978,Laki-laki:9.294 | Perempuan:8.684,17978,0,,cocok,17978,0,,cocok
+SD,11.73,Kota Lhokseumawe,2023,2023/2024,Ganjil,18.378,18378,Laki-laki:9.469 | Perempuan:8.909,18378,0,,cocok,18378,0,,cocok
+SD,11.73,Kota Lhokseumawe,2023,2023/2024,Genap,18.346,18346,Laki-laki:9.445 | Perempuan:8.901,18346,0,,cocok,18346,0,,cocok
+SD,11.73,Kota Lhokseumawe,2024,2024/2025,Ganjil,18.593,18593,Laki-laki:9.558 | Perempuan:9.035,18593,0,,cocok,18593,0,,cocok
+SD,11.74,Kota Langsa,2019,2019/2020,Ganjil,14.769,14769,Laki-laki:7.7 | Perempuan:7.069,14769,0,,cocok,14769,0,,cocok
+SD,11.74,Kota Langsa,2019,2019/2020,Genap,14.743,14743,Laki-laki:7.68 | Perempuan:7.063,14743,0,,cocok,14743,0,,cocok
+SD,11.74,Kota Langsa,2020,2020/2021,Ganjil,14.354,14354,Laki-laki:7.471 | Perempuan:6.883,14354,0,,cocok,14354,0,,cocok
+SD,11.74,Kota Langsa,2020,2020/2021,Genap,11.758,11758,Laki-laki:6.107 | Perempuan:5.651,11758,0,,cocok,11758,0,,cocok
+SD,11.74,Kota Langsa,2021,2021/2022,Ganjil,14.174,14174,Laki-laki:7.38 | Perempuan:6.794,14174,0,,cocok,14174,0,,cocok
+SD,11.74,Kota Langsa,2021,2021/2022,Genap,14.072,14072,Laki-laki:7.343 | Perempuan:6.729,14072,0,,cocok,14072,0,,cocok
+SD,11.74,Kota Langsa,2022,2022/2023,Ganjil,13.811,13811,Laki-laki:7.193 | Perempuan:6.618,13811,0,,cocok,13811,0,,cocok
+SD,11.74,Kota Langsa,2022,2022/2023,Genap,13.814,13814,Laki-laki:7.182 | Perempuan:6.632,13814,0,,cocok,13814,0,,cocok
+SD,11.74,Kota Langsa,2023,2023/2024,Ganjil,13.727,13727,Laki-laki:7.157 | Perempuan:6.57,13727,0,,cocok,13727,0,,cocok
+SD,11.74,Kota Langsa,2023,2023/2024,Genap,13.787,13787,Laki-laki:7.19 | Perempuan:6.597,13787,0,,cocok,13787,0,,cocok
+SD,11.74,Kota Langsa,2024,2024/2025,Ganjil,13.46,13460,Laki-laki:6.988 | Perempuan:6.472,13460,0,,cocok,13460,0,,cocok
+SD,11.75,Kota Subulussalam,2019,2019/2020,Ganjil,11.812,11812,Laki-laki:6.128 | Perempuan:5.684,11812,0,,cocok,11812,0,,cocok
+SD,11.75,Kota Subulussalam,2019,2019/2020,Genap,11.843,11843,Laki-laki:6.148 | Perempuan:5.695,11843,0,,cocok,11843,0,,cocok
+SD,11.75,Kota Subulussalam,2020,2020/2021,Ganjil,11.962,11962,Laki-laki:6.214 | Perempuan:5.748,11962,0,,cocok,11962,0,,cocok
+SD,11.75,Kota Subulussalam,2020,2020/2021,Genap,9.931,9931,Laki-laki:5.183 | Perempuan:4.748,9931,0,,cocok,9931,0,,cocok
+SD,11.75,Kota Subulussalam,2021,2021/2022,Ganjil,12.228,12228,Laki-laki:6.412 | Perempuan:5.816,12228,0,,cocok,12228,0,,cocok
+SD,11.75,Kota Subulussalam,2021,2021/2022,Genap,12.259,12259,Laki-laki:6.413 | Perempuan:5.846,12259,0,,cocok,12259,0,,cocok
+SD,11.75,Kota Subulussalam,2022,2022/2023,Ganjil,12.524,12524,Laki-laki:6.498 | Perempuan:6.026,12524,0,,cocok,12524,0,,cocok
+SD,11.75,Kota Subulussalam,2022,2022/2023,Genap,12.521,12521,Laki-laki:6.494 | Perempuan:6.027,12521,0,,cocok,12521,0,,cocok
+SD,11.75,Kota Subulussalam,2023,2023/2024,Ganjil,12.845,12845,Laki-laki:6.663 | Perempuan:6.182,12845,0,,cocok,12845,0,,cocok
+SD,11.75,Kota Subulussalam,2023,2023/2024,Genap,12.829,12829,Laki-laki:6.652 | Perempuan:6.177,12829,0,,cocok,12829,0,,cocok
+SD,11.75,Kota Subulussalam,2024,2024/2025,Ganjil,12.981,12981,Laki-laki:6.724 | Perempuan:6.257,12981,0,,cocok,12981,0,,cocok
+SMP,11.01,Kabupaten Aceh Selatan,2019,2019/2020,Ganjil,8.216,8216,Laki-laki:4.337 | Perempuan:3.879,8216,0,,cocok,8216,0,,cocok
+SMP,11.01,Kabupaten Aceh Selatan,2019,2019/2020,Genap,8.198,8198,Laki-laki:4.33 | Perempuan:3.868,8198,0,,cocok,8198,0,,cocok
+SMP,11.01,Kabupaten Aceh Selatan,2020,2020/2021,Ganjil,8.376,8376,Laki-laki:4.53 | Perempuan:3.846,8376,0,,cocok,8376,0,,cocok
+SMP,11.01,Kabupaten Aceh Selatan,2020,2020/2021,Genap,5.635,5635,Laki-laki:3.068 | Perempuan:2.567,5635,0,,cocok,5635,0,,cocok
+SMP,11.01,Kabupaten Aceh Selatan,2021,2021/2022,Ganjil,8.448,8448,Laki-laki:4.586 | Perempuan:3.862,8448,0,,cocok,8448,0,,cocok
+SMP,11.01,Kabupaten Aceh Selatan,2021,2021/2022,Genap,8.445,8445,Laki-laki:4.57 | Perempuan:3.875,8445,0,,cocok,8445,0,,cocok
+SMP,11.01,Kabupaten Aceh Selatan,2022,2022/2023,Ganjil,8.601,8601,Laki-laki:4.583 | Perempuan:4.018,8601,0,,cocok,8601,0,,cocok
+SMP,11.01,Kabupaten Aceh Selatan,2022,2022/2023,Genap,8.598,8598,Laki-laki:4.55 | Perempuan:4.048,8598,0,,cocok,8598,0,,cocok
+SMP,11.01,Kabupaten Aceh Selatan,2023,2023/2024,Ganjil,8.751,8751,Laki-laki:4.565 | Perempuan:4.186,8751,0,,cocok,8751,0,,cocok
+SMP,11.01,Kabupaten Aceh Selatan,2023,2023/2024,Genap,8.715,8715,Laki-laki:4.546 | Perempuan:4.169,8715,0,,cocok,8715,0,,cocok
+SMP,11.01,Kabupaten Aceh Selatan,2024,2024/2025,Ganjil,9.038,9038,Laki-laki:4.667 | Perempuan:4.371,9038,0,,cocok,9038,0,,cocok
+SMP,11.02,Kabupaten Aceh Tenggara,2019,2019/2020,Ganjil,9.77,9770,Laki-laki:5.036 | Perempuan:4.734,9770,0,,cocok,9770,0,,cocok
+SMP,11.02,Kabupaten Aceh Tenggara,2019,2019/2020,Genap,9.776,9776,Laki-laki:5.04 | Perempuan:4.736,9776,0,,cocok,9776,0,,cocok
+SMP,11.02,Kabupaten Aceh Tenggara,2020,2020/2021,Ganjil,10.178,10178,Laki-laki:5.238 | Perempuan:4.94,10178,0,,cocok,10178,0,,cocok
+SMP,11.02,Kabupaten Aceh Tenggara,2020,2020/2021,Genap,6.82,6820,Laki-laki:3.535 | Perempuan:3.285,6820,0,,cocok,6820,0,,cocok
+SMP,11.02,Kabupaten Aceh Tenggara,2021,2021/2022,Ganjil,10.325,10325,Laki-laki:5.353 | Perempuan:4.972,10325,0,,cocok,10325,0,,cocok
+SMP,11.02,Kabupaten Aceh Tenggara,2021,2021/2022,Genap,10.288,10288,Laki-laki:5.333 | Perempuan:4.955,10288,0,,cocok,10288,0,,cocok
+SMP,11.02,Kabupaten Aceh Tenggara,2022,2022/2023,Ganjil,10.605,10605,Laki-laki:5.483 | Perempuan:5.122,10605,0,,cocok,10605,0,,cocok
+SMP,11.02,Kabupaten Aceh Tenggara,2022,2022/2023,Genap,10.615,10615,Laki-laki:5.482 | Perempuan:5.133,10615,0,,cocok,10615,0,,cocok
+SMP,11.02,Kabupaten Aceh Tenggara,2023,2023/2024,Ganjil,10.888,10888,Laki-laki:5.648 | Perempuan:5.24,10888,0,,cocok,10888,0,,cocok
+SMP,11.02,Kabupaten Aceh Tenggara,2023,2023/2024,Genap,10.857,10857,Laki-laki:5.617 | Perempuan:5.24,10857,0,,cocok,10857,0,,cocok
+SMP,11.02,Kabupaten Aceh Tenggara,2024,2024/2025,Ganjil,11.258,11258,Laki-laki:5.729 | Perempuan:5.529,11258,0,,cocok,11258,0,,cocok
+SMP,11.03,Kabupaten Aceh Timur,2019,2019/2020,Ganjil,14.466,14466,Laki-laki:7.491 | Perempuan:6.975,14466,0,,cocok,14466,0,,cocok
+SMP,11.03,Kabupaten Aceh Timur,2019,2019/2020,Genap,14.431,14431,Laki-laki:7.48 | Perempuan:6.951,14431,0,,cocok,14431,0,,cocok
+SMP,11.03,Kabupaten Aceh Timur,2020,2020/2021,Ganjil,15.223,15223,Laki-laki:7.858 | Perempuan:7.365,15223,0,,cocok,15223,0,,cocok
+SMP,11.03,Kabupaten Aceh Timur,2020,2020/2021,Genap,10.388,10388,Laki-laki:5.296 | Perempuan:5.092,10388,0,,cocok,10388,0,,cocok
+SMP,11.03,Kabupaten Aceh Timur,2021,2021/2022,Ganjil,15.135,15135,Laki-laki:7.612 | Perempuan:7.523,15135,0,,cocok,15135,0,,cocok
+SMP,11.03,Kabupaten Aceh Timur,2021,2021/2022,Genap,15.115,15115,Laki-laki:7.598 | Perempuan:7.517,15115,0,,cocok,15115,0,,cocok
+SMP,11.03,Kabupaten Aceh Timur,2022,2022/2023,Ganjil,15.116,15116,Laki-laki:7.577 | Perempuan:7.539,15116,0,,cocok,15116,0,,cocok
+SMP,11.03,Kabupaten Aceh Timur,2022,2022/2023,Genap,15.094,15094,Laki-laki:7.536 | Perempuan:7.558,15094,0,,cocok,15094,0,,cocok
+SMP,11.03,Kabupaten Aceh Timur,2023,2023/2024,Ganjil,15.181,15181,Laki-laki:7.725 | Perempuan:7.456,15181,0,,cocok,15181,0,,cocok
+SMP,11.03,Kabupaten Aceh Timur,2023,2023/2024,Genap,15.109,15109,Laki-laki:7.666 | Perempuan:7.443,15109,0,,cocok,15109,0,,cocok
+SMP,11.03,Kabupaten Aceh Timur,2024,2024/2025,Ganjil,15.343,15343,Laki-laki:7.825 | Perempuan:7.518,15343,0,,cocok,15343,0,,cocok
+SMP,11.04,Kabupaten Aceh Tengah,2019,2019/2020,Ganjil,5.881,5881,Laki-laki:3.123 | Perempuan:2.758,5881,0,,cocok,5881,0,,cocok
+SMP,11.04,Kabupaten Aceh Tengah,2019,2019/2020,Genap,5.846,5846,Laki-laki:3.107 | Perempuan:2.739,5846,0,,cocok,5846,0,,cocok
+SMP,11.04,Kabupaten Aceh Tengah,2020,2020/2021,Ganjil,5.927,5927,Laki-laki:3.118 | Perempuan:2.809,5927,0,,cocok,5927,0,,cocok
+SMP,11.04,Kabupaten Aceh Tengah,2020,2020/2021,Genap,4.06,4060,Laki-laki:2.111 | Perempuan:1.949,4060,0,,cocok,4060,0,,cocok
+SMP,11.04,Kabupaten Aceh Tengah,2021,2021/2022,Ganjil,6.076,6076,Laki-laki:3.142 | Perempuan:2.934,6076,0,,cocok,6076,0,,cocok
+SMP,11.04,Kabupaten Aceh Tengah,2021,2021/2022,Genap,6.106,6106,Laki-laki:3.184 | Perempuan:2.922,6106,0,,cocok,6106,0,,cocok
+SMP,11.04,Kabupaten Aceh Tengah,2022,2022/2023,Ganjil,6.269,6269,Laki-laki:3.303 | Perempuan:2.966,6269,0,,cocok,6269,0,,cocok
+SMP,11.04,Kabupaten Aceh Tengah,2022,2022/2023,Genap,6.338,6338,Laki-laki:3.37 | Perempuan:2.968,6338,0,,cocok,6338,0,,cocok
+SMP,11.04,Kabupaten Aceh Tengah,2023,2023/2024,Ganjil,6.479,6479,Laki-laki:3.439 | Perempuan:3.04,6479,0,,cocok,6479,0,,cocok
+SMP,11.04,Kabupaten Aceh Tengah,2023,2023/2024,Genap,6.535,6535,Laki-laki:3.473 | Perempuan:3.062,6535,0,,cocok,6535,0,,cocok
+SMP,11.04,Kabupaten Aceh Tengah,2024,2024/2025,Ganjil,6.698,6698,Laki-laki:3.524 | Perempuan:3.174,6698,0,,cocok,6698,0,,cocok
+SMP,11.05,Kabupaten Aceh Barat,2019,2019/2020,Ganjil,6.388,6388,Laki-laki:3.322 | Perempuan:3.066,6388,0,,cocok,6388,0,,cocok
+SMP,11.05,Kabupaten Aceh Barat,2019,2019/2020,Genap,6.399,6399,Laki-laki:3.331 | Perempuan:3.068,6399,0,,cocok,6399,0,,cocok
+SMP,11.05,Kabupaten Aceh Barat,2020,2020/2021,Ganjil,6.661,6661,Laki-laki:3.5 | Perempuan:3.161,6661,0,,cocok,6661,0,,cocok
+SMP,11.05,Kabupaten Aceh Barat,2020,2020/2021,Genap,4.426,4426,Laki-laki:2.31 | Perempuan:2.116,4426,0,,cocok,4426,0,,cocok
+SMP,11.05,Kabupaten Aceh Barat,2021,2021/2022,Ganjil,6.213,6213,Laki-laki:3.245 | Perempuan:2.968,6213,0,,cocok,6213,0,,cocok
+SMP,11.05,Kabupaten Aceh Barat,2021,2021/2022,Genap,6.245,6245,Laki-laki:3.255 | Perempuan:2.99,6245,0,,cocok,6245,0,,cocok
+SMP,11.05,Kabupaten Aceh Barat,2022,2022/2023,Ganjil,6.146,6146,Laki-laki:3.264 | Perempuan:2.882,6146,0,,cocok,6146,0,,cocok
+SMP,11.05,Kabupaten Aceh Barat,2022,2022/2023,Genap,6.13,6130,Laki-laki:3.239 | Perempuan:2.891,6130,0,,cocok,6130,0,,cocok
+SMP,11.05,Kabupaten Aceh Barat,2023,2023/2024,Ganjil,6.186,6186,Laki-laki:3.291 | Perempuan:2.895,6186,0,,cocok,6186,0,,cocok
+SMP,11.05,Kabupaten Aceh Barat,2023,2023/2024,Genap,6.176,6176,Laki-laki:3.301 | Perempuan:2.875,6176,0,,cocok,6176,0,,cocok
+SMP,11.05,Kabupaten Aceh Barat,2024,2024/2025,Ganjil,6.586,6586,Laki-laki:3.524 | Perempuan:3.062,6586,0,,cocok,6586,0,,cocok
+SMP,11.06,Kabupaten Aceh Besar,2019,2019/2020,Ganjil,13.694,13694,Laki-laki:7.672 | Perempuan:6.022,13694,0,,cocok,13694,0,,cocok
+SMP,11.06,Kabupaten Aceh Besar,2019,2019/2020,Genap,13.564,13564,Laki-laki:7.528 | Perempuan:6.036,13564,0,,cocok,13564,0,,cocok
+SMP,11.06,Kabupaten Aceh Besar,2020,2020/2021,Ganjil,15.015,15015,Laki-laki:8.247 | Perempuan:6.768,15015,0,,cocok,15015,0,,cocok
+SMP,11.06,Kabupaten Aceh Besar,2020,2020/2021,Genap,10.291,10291,Laki-laki:5.624 | Perempuan:4.667,10291,0,,cocok,10291,0,,cocok
+SMP,11.06,Kabupaten Aceh Besar,2021,2021/2022,Ganjil,15.144,15144,Laki-laki:8.338 | Perempuan:6.806,15144,0,,cocok,15144,0,,cocok
+SMP,11.06,Kabupaten Aceh Besar,2021,2021/2022,Genap,15.053,15053,Laki-laki:8.257 | Perempuan:6.796,15053,0,,cocok,15053,0,,cocok
+SMP,11.06,Kabupaten Aceh Besar,2022,2022/2023,Ganjil,14.668,14668,Laki-laki:8.042 | Perempuan:6.626,14668,0,,cocok,14668,0,,cocok
+SMP,11.06,Kabupaten Aceh Besar,2022,2022/2023,Genap,14.511,14511,Laki-laki:7.919 | Perempuan:6.592,14511,0,,cocok,14511,0,,cocok
+SMP,11.06,Kabupaten Aceh Besar,2023,2023/2024,Ganjil,14.236,14236,Laki-laki:7.83 | Perempuan:6.406,14236,0,,cocok,14236,0,,cocok
+SMP,11.06,Kabupaten Aceh Besar,2023,2023/2024,Genap,14.214,14214,Laki-laki:7.82 | Perempuan:6.394,14214,0,,cocok,14214,0,,cocok
+SMP,11.06,Kabupaten Aceh Besar,2024,2024/2025,Ganjil,14.186,14186,Laki-laki:7.697 | Perempuan:6.489,14186,0,,cocok,14186,0,,cocok
+SMP,11.07,Kabupaten Pidie,2019,2019/2020,Ganjil,14.081,14081,Laki-laki:7.475 | Perempuan:6.606,14081,0,,cocok,14081,0,,cocok
+SMP,11.07,Kabupaten Pidie,2019,2019/2020,Genap,14.113,14113,Laki-laki:7.491 | Perempuan:6.622,14113,0,,cocok,14113,0,,cocok
+SMP,11.07,Kabupaten Pidie,2020,2020/2021,Ganjil,14.764,14764,Laki-laki:7.809 | Perempuan:6.955,14764,0,,cocok,14764,0,,cocok
+SMP,11.07,Kabupaten Pidie,2020,2020/2021,Genap,10.083,10083,Laki-laki:5.348 | Perempuan:4.735,10083,0,,cocok,10083,0,,cocok
+SMP,11.07,Kabupaten Pidie,2021,2021/2022,Ganjil,14.568,14568,Laki-laki:7.694 | Perempuan:6.874,14568,0,,cocok,14568,0,,cocok
+SMP,11.07,Kabupaten Pidie,2021,2021/2022,Genap,14.562,14562,Laki-laki:7.682 | Perempuan:6.88,14562,0,,cocok,14562,0,,cocok
+SMP,11.07,Kabupaten Pidie,2022,2022/2023,Ganjil,13.92,13920,Laki-laki:7.3 | Perempuan:6.62,13920,0,,cocok,13920,0,,cocok
+SMP,11.07,Kabupaten Pidie,2022,2022/2023,Genap,13.899,13899,Laki-laki:7.269 | Perempuan:6.63,13899,0,,cocok,13899,0,,cocok
+SMP,11.07,Kabupaten Pidie,2023,2023/2024,Ganjil,13.53,13530,Laki-laki:7.094 | Perempuan:6.436,13530,0,,cocok,13530,0,,cocok
+SMP,11.07,Kabupaten Pidie,2023,2023/2024,Genap,13.529,13529,Laki-laki:7.079 | Perempuan:6.45,13529,0,,cocok,13529,0,,cocok
+SMP,11.07,Kabupaten Pidie,2024,2024/2025,Ganjil,13.546,13546,Laki-laki:7.155 | Perempuan:6.391,13546,0,,cocok,13546,0,,cocok
+SMP,11.08,Kabupaten Aceh Utara,2019,2019/2020,Ganjil,24.157,24157,Laki-laki:12.615 | Perempuan:11.542,24157,0,,cocok,24157,0,,cocok
+SMP,11.08,Kabupaten Aceh Utara,2019,2019/2020,Genap,24.1,24100,Laki-laki:12.587 | Perempuan:11.513,24100,0,,cocok,24100,0,,cocok
+SMP,11.08,Kabupaten Aceh Utara,2020,2020/2021,Ganjil,25.013,25013,Laki-laki:13.16 | Perempuan:11.853,25013,0,,cocok,25013,0,,cocok
+SMP,11.08,Kabupaten Aceh Utara,2020,2020/2021,Genap,16.889,16889,Laki-laki:8.863 | Perempuan:8.026,16889,0,,cocok,16889,0,,cocok
+SMP,11.08,Kabupaten Aceh Utara,2021,2021/2022,Ganjil,24.825,24825,Laki-laki:12.987 | Perempuan:11.838,24825,0,,cocok,24825,0,,cocok
+SMP,11.08,Kabupaten Aceh Utara,2021,2021/2022,Genap,24.766,24766,Laki-laki:12.917 | Perempuan:11.849,24766,0,,cocok,24766,0,,cocok
+SMP,11.08,Kabupaten Aceh Utara,2022,2022/2023,Ganjil,24.518,24518,Laki-laki:12.78 | Perempuan:11.738,24518,0,,cocok,24518,0,,cocok
+SMP,11.08,Kabupaten Aceh Utara,2022,2022/2023,Genap,24.304,24304,Laki-laki:12.635 | Perempuan:11.669,24304,0,,cocok,24304,0,,cocok
+SMP,11.08,Kabupaten Aceh Utara,2023,2023/2024,Ganjil,24.232,24232,Laki-laki:12.474 | Perempuan:11.758,24232,0,,cocok,24232,0,,cocok
+SMP,11.08,Kabupaten Aceh Utara,2023,2023/2024,Genap,24.069,24069,Laki-laki:12.364 | Perempuan:11.705,24069,0,,cocok,24069,0,,cocok
+SMP,11.08,Kabupaten Aceh Utara,2024,2024/2025,Ganjil,24.843,24843,Laki-laki:12.814 | Perempuan:12.029,24843,0,,cocok,24843,0,,cocok
+SMP,11.09,Kabupaten Simeulue,2019,2019/2020,Ganjil,4.474,4474,Laki-laki:2.326 | Perempuan:2.148,4474,0,,cocok,4474,0,,cocok
+SMP,11.09,Kabupaten Simeulue,2019,2019/2020,Genap,4.485,4485,Laki-laki:2.333 | Perempuan:2.152,4485,0,,cocok,4485,0,,cocok
+SMP,11.09,Kabupaten Simeulue,2020,2020/2021,Ganjil,4.348,4348,Laki-laki:2.259 | Perempuan:2.089,4348,0,,cocok,4348,0,,cocok
+SMP,11.09,Kabupaten Simeulue,2020,2020/2021,Genap,2.822,2822,Laki-laki:1.493 | Perempuan:1.329,2822,0,,cocok,2822,0,,cocok
+SMP,11.09,Kabupaten Simeulue,2021,2021/2022,Ganjil,3.997,3997,Laki-laki:2.11 | Perempuan:1.887,3997,0,,cocok,3997,0,,cocok
+SMP,11.09,Kabupaten Simeulue,2021,2021/2022,Genap,4.005,4005,Laki-laki:2.11 | Perempuan:1.895,4005,0,,cocok,4005,0,,cocok
+SMP,11.09,Kabupaten Simeulue,2022,2022/2023,Ganjil,3.782,3782,Laki-laki:2.035 | Perempuan:1.747,3782,0,,cocok,3782,0,,cocok
+SMP,11.09,Kabupaten Simeulue,2022,2022/2023,Genap,3.762,3762,Laki-laki:2.027 | Perempuan:1.735,3762,0,,cocok,3762,0,,cocok
+SMP,11.09,Kabupaten Simeulue,2023,2023/2024,Ganjil,3.81,3810,Laki-laki:1.996 | Perempuan:1.814,3810,0,,cocok,3810,0,,cocok
+SMP,11.09,Kabupaten Simeulue,2023,2023/2024,Genap,3.821,3821,Laki-laki:2 | Perempuan:1.821,1823,-1998,Laki-laki:2,ketidakcocokan,3821,0,Laki-laki: 2 -> 2000,cocok_dengan_kandidat_belum_terverifikasi
+SMP,11.09,Kabupaten Simeulue,2024,2024/2025,Ganjil,3.995,3995,Laki-laki:2.098 | Perempuan:1.897,3995,0,,cocok,3995,0,,cocok
+SMP,11.1,Kabupaten Aceh Singkil,2019,2019/2020,Ganjil,5.728,5728,Laki-laki:2.923 | Perempuan:2.805,5728,0,,cocok,5728,0,,cocok
+SMP,11.1,Kabupaten Aceh Singkil,2019,2019/2020,Genap,5.725,5725,Laki-laki:2.926 | Perempuan:2.799,5725,0,,cocok,5725,0,,cocok
+SMP,11.1,Kabupaten Aceh Singkil,2020,2020/2021,Ganjil,5.657,5657,Laki-laki:2.942 | Perempuan:2.715,5657,0,,cocok,5657,0,,cocok
+SMP,11.1,Kabupaten Aceh Singkil,2020,2020/2021,Genap,3.914,3914,Laki-laki:2.03 | Perempuan:1.884,3914,0,,cocok,3914,0,,cocok
+SMP,11.1,Kabupaten Aceh Singkil,2021,2021/2022,Ganjil,5.907,5907,Laki-laki:3.073 | Perempuan:2.834,5907,0,,cocok,5907,0,,cocok
+SMP,11.1,Kabupaten Aceh Singkil,2021,2021/2022,Genap,5.912,5912,Laki-laki:3.064 | Perempuan:2.848,5912,0,,cocok,5912,0,,cocok
+SMP,11.1,Kabupaten Aceh Singkil,2022,2022/2023,Ganjil,6.178,6178,Laki-laki:3.169 | Perempuan:3.009,6178,0,,cocok,6178,0,,cocok
+SMP,11.1,Kabupaten Aceh Singkil,2022,2022/2023,Genap,6.217,6217,Laki-laki:3.194 | Perempuan:3.023,6217,0,,cocok,6217,0,,cocok
+SMP,11.1,Kabupaten Aceh Singkil,2023,2023/2024,Ganjil,6.694,6694,Laki-laki:3.398 | Perempuan:3.296,6694,0,,cocok,6694,0,,cocok
+SMP,11.1,Kabupaten Aceh Singkil,2023,2023/2024,Genap,6.692,6692,Laki-laki:3.392 | Perempuan:3.3,6692,0,,cocok,6692,0,,cocok
+SMP,11.1,Kabupaten Aceh Singkil,2024,2024/2025,Ganjil,7.063,7063,Laki-laki:3.597 | Perempuan:3.466,7063,0,,cocok,7063,0,,cocok
+SMP,11.11,Kabupaten Bireuen,2019,2019/2020,Ganjil,17.312,17312,Laki-laki:9.138 | Perempuan:8.174,17312,0,,cocok,17312,0,,cocok
+SMP,11.11,Kabupaten Bireuen,2019,2019/2020,Genap,17.42,17420,Laki-laki:9.224 | Perempuan:8.196,17420,0,,cocok,17420,0,,cocok
+SMP,11.11,Kabupaten Bireuen,2020,2020/2021,Ganjil,18.727,18727,Laki-laki:10.076 | Perempuan:8.651,18727,0,,cocok,18727,0,,cocok
+SMP,11.11,Kabupaten Bireuen,2020,2020/2021,Genap,13.055,13055,Laki-laki:7.055 | Perempuan:6,7061,-5994,Perempuan:6,ketidakcocokan,13055,0,Perempuan: 6 -> 6000,cocok_dengan_kandidat_belum_terverifikasi
+SMP,11.11,Kabupaten Bireuen,2021,2021/2022,Ganjil,19.326,19326,Laki-laki:10.28 | Perempuan:9.046,19326,0,,cocok,19326,0,,cocok
+SMP,11.11,Kabupaten Bireuen,2021,2021/2022,Genap,19.154,19154,Laki-laki:10.131 | Perempuan:9.023,19154,0,,cocok,19154,0,,cocok
+SMP,11.11,Kabupaten Bireuen,2022,2022/2023,Ganjil,19.26,19260,Laki-laki:10.195 | Perempuan:9.065,19260,0,,cocok,19260,0,,cocok
+SMP,11.11,Kabupaten Bireuen,2022,2022/2023,Genap,19.177,19177,Laki-laki:10.144 | Perempuan:9.033,19177,0,,cocok,19177,0,,cocok
+SMP,11.11,Kabupaten Bireuen,2023,2023/2024,Ganjil,19.169,19169,Laki-laki:9.954 | Perempuan:9.215,19169,0,,cocok,19169,0,,cocok
+SMP,11.11,Kabupaten Bireuen,2023,2023/2024,Genap,19.053,19053,Laki-laki:9.893 | Perempuan:9.16,19053,0,,cocok,19053,0,,cocok
+SMP,11.11,Kabupaten Bireuen,2024,2024/2025,Ganjil,19.403,19403,Laki-laki:10.199 | Perempuan:9.204,19403,0,,cocok,19403,0,,cocok
+SMP,11.12,Kabupaten Aceh Barat Daya,2019,2019/2020,Ganjil,5.277,5277,Laki-laki:2.766 | Perempuan:2.511,5277,0,,cocok,5277,0,,cocok
+SMP,11.12,Kabupaten Aceh Barat Daya,2019,2019/2020,Genap,5.276,5276,Laki-laki:2.77 | Perempuan:2.506,5276,0,,cocok,5276,0,,cocok
+SMP,11.12,Kabupaten Aceh Barat Daya,2020,2020/2021,Ganjil,5.356,5356,Laki-laki:2.827 | Perempuan:2.529,5356,0,,cocok,5356,0,,cocok
+SMP,11.12,Kabupaten Aceh Barat Daya,2020,2020/2021,Genap,3.712,3712,Laki-laki:1.982 | Perempuan:1.73,3712,0,,cocok,3712,0,,cocok
+SMP,11.12,Kabupaten Aceh Barat Daya,2021,2021/2022,Ganjil,5.42,5420,Laki-laki:2.898 | Perempuan:2.522,5420,0,,cocok,5420,0,,cocok
+SMP,11.12,Kabupaten Aceh Barat Daya,2021,2021/2022,Genap,5.379,5379,Laki-laki:2.864 | Perempuan:2.515,5379,0,,cocok,5379,0,,cocok
+SMP,11.12,Kabupaten Aceh Barat Daya,2022,2022/2023,Ganjil,5.389,5389,Laki-laki:2.916 | Perempuan:2.473,5389,0,,cocok,5389,0,,cocok
+SMP,11.12,Kabupaten Aceh Barat Daya,2022,2022/2023,Genap,5.353,5353,Laki-laki:2.882 | Perempuan:2.471,5353,0,,cocok,5353,0,,cocok
+SMP,11.12,Kabupaten Aceh Barat Daya,2023,2023/2024,Ganjil,5.408,5408,Laki-laki:2.858 | Perempuan:2.55,5408,0,,cocok,5408,0,,cocok
+SMP,11.12,Kabupaten Aceh Barat Daya,2023,2023/2024,Genap,5.389,5389,Laki-laki:2.843 | Perempuan:2.546,5389,0,,cocok,5389,0,,cocok
+SMP,11.12,Kabupaten Aceh Barat Daya,2024,2024/2025,Ganjil,5.756,5756,Laki-laki:3.005 | Perempuan:2.751,5756,0,,cocok,5756,0,,cocok
+SMP,11.13,Kabupaten Gayo Lues,2019,2019/2020,Ganjil,3.96,3960,Laki-laki:2.026 | Perempuan:1.934,3960,0,,cocok,3960,0,,cocok
+SMP,11.13,Kabupaten Gayo Lues,2019,2019/2020,Genap,4.005,4005,Laki-laki:2.038 | Perempuan:1.967,4005,0,,cocok,4005,0,,cocok
+SMP,11.13,Kabupaten Gayo Lues,2020,2020/2021,Ganjil,3.74,3740,Laki-laki:1.874 | Perempuan:1.866,3740,0,,cocok,3740,0,,cocok
+SMP,11.13,Kabupaten Gayo Lues,2020,2020/2021,Genap,2.377,2377,Laki-laki:1.187 | Perempuan:1.19,2377,0,,cocok,2377,0,,cocok
+SMP,11.13,Kabupaten Gayo Lues,2021,2021/2022,Ganjil,3.481,3481,Laki-laki:1.748 | Perempuan:1.733,3481,0,,cocok,3481,0,,cocok
+SMP,11.13,Kabupaten Gayo Lues,2021,2021/2022,Genap,3.573,3573,Laki-laki:1.796 | Perempuan:1.777,3573,0,,cocok,3573,0,,cocok
+SMP,11.13,Kabupaten Gayo Lues,2022,2022/2023,Ganjil,3.641,3641,Laki-laki:1.848 | Perempuan:1.793,3641,0,,cocok,3641,0,,cocok
+SMP,11.13,Kabupaten Gayo Lues,2022,2022/2023,Genap,3.647,3647,Laki-laki:1.846 | Perempuan:1.801,3647,0,,cocok,3647,0,,cocok
+SMP,11.13,Kabupaten Gayo Lues,2023,2023/2024,Ganjil,3.745,3745,Laki-laki:1.943 | Perempuan:1.802,3745,0,,cocok,3745,0,,cocok
+SMP,11.13,Kabupaten Gayo Lues,2023,2023/2024,Genap,3.779,3779,Laki-laki:1.958 | Perempuan:1.821,3779,0,,cocok,3779,0,,cocok
+SMP,11.13,Kabupaten Gayo Lues,2024,2024/2025,Ganjil,3.835,3835,Laki-laki:2.003 | Perempuan:1.832,3835,0,,cocok,3835,0,,cocok
+SMP,11.14,Kabupaten Aceh Jaya,2019,2019/2020,Ganjil,3.408,3408,Laki-laki:1.799 | Perempuan:1.609,3408,0,,cocok,3408,0,,cocok
+SMP,11.14,Kabupaten Aceh Jaya,2019,2019/2020,Genap,3.397,3397,Laki-laki:1.79 | Perempuan:1.607,3397,0,,cocok,3397,0,,cocok
+SMP,11.14,Kabupaten Aceh Jaya,2020,2020/2021,Ganjil,3.801,3801,Laki-laki:2.012 | Perempuan:1.789,3801,0,,cocok,3801,0,,cocok
+SMP,11.14,Kabupaten Aceh Jaya,2020,2020/2021,Genap,2.673,2673,Laki-laki:1.403 | Perempuan:1.27,2673,0,,cocok,2673,0,,cocok
+SMP,11.14,Kabupaten Aceh Jaya,2021,2021/2022,Ganjil,3.835,3835,Laki-laki:2.01 | Perempuan:1.825,3835,0,,cocok,3835,0,,cocok
+SMP,11.14,Kabupaten Aceh Jaya,2021,2021/2022,Genap,3.806,3806,Laki-laki:1.967 | Perempuan:1.839,3806,0,,cocok,3806,0,,cocok
+SMP,11.14,Kabupaten Aceh Jaya,2022,2022/2023,Ganjil,3.659,3659,Laki-laki:1.89 | Perempuan:1.769,3659,0,,cocok,3659,0,,cocok
+SMP,11.14,Kabupaten Aceh Jaya,2022,2022/2023,Genap,3.66,3660,Laki-laki:1.879 | Perempuan:1.781,3660,0,,cocok,3660,0,,cocok
+SMP,11.14,Kabupaten Aceh Jaya,2023,2023/2024,Ganjil,3.645,3645,Laki-laki:1.904 | Perempuan:1.741,3645,0,,cocok,3645,0,,cocok
+SMP,11.14,Kabupaten Aceh Jaya,2023,2023/2024,Genap,3.643,3643,Laki-laki:1.894 | Perempuan:1.749,3643,0,,cocok,3643,0,,cocok
+SMP,11.14,Kabupaten Aceh Jaya,2024,2024/2025,Ganjil,3.761,3761,Laki-laki:1.982 | Perempuan:1.779,3761,0,,cocok,3761,0,,cocok
+SMP,11.15,Kabupaten Nagan Raya,2019,2019/2020,Ganjil,5.597,5597,Laki-laki:2.975 | Perempuan:2.622,5597,0,,cocok,5597,0,,cocok
+SMP,11.15,Kabupaten Nagan Raya,2019,2019/2020,Genap,5.584,5584,Laki-laki:2.961 | Perempuan:2.623,5584,0,,cocok,5584,0,,cocok
+SMP,11.15,Kabupaten Nagan Raya,2020,2020/2021,Ganjil,5.812,5812,Laki-laki:3.095 | Perempuan:2.717,5812,0,,cocok,5812,0,,cocok
+SMP,11.15,Kabupaten Nagan Raya,2020,2020/2021,Genap,3.907,3907,Laki-laki:2.107 | Perempuan:1.8,3907,0,,cocok,3907,0,,cocok
+SMP,11.15,Kabupaten Nagan Raya,2021,2021/2022,Ganjil,5.648,5648,Laki-laki:3.018 | Perempuan:2.63,5648,0,,cocok,5648,0,,cocok
+SMP,11.15,Kabupaten Nagan Raya,2021,2021/2022,Genap,5.631,5631,Laki-laki:3.012 | Perempuan:2.619,5631,0,,cocok,5631,0,,cocok
+SMP,11.15,Kabupaten Nagan Raya,2022,2022/2023,Ganjil,5.708,5708,Laki-laki:2.985 | Perempuan:2.723,5708,0,,cocok,5708,0,,cocok
+SMP,11.15,Kabupaten Nagan Raya,2022,2022/2023,Genap,5.718,5718,Laki-laki:2.989 | Perempuan:2.729,5718,0,,cocok,5718,0,,cocok
+SMP,11.15,Kabupaten Nagan Raya,2023,2023/2024,Ganjil,6.071,6071,Laki-laki:3.121 | Perempuan:2.95,6071,0,,cocok,6071,0,,cocok
+SMP,11.15,Kabupaten Nagan Raya,2023,2023/2024,Genap,5.921,5921,Laki-laki:3.06 | Perempuan:2.861,5921,0,,cocok,5921,0,,cocok
+SMP,11.15,Kabupaten Nagan Raya,2024,2024/2025,Ganjil,6.662,6662,Laki-laki:3.394 | Perempuan:3.268,6662,0,,cocok,6662,0,,cocok
+SMP,11.16,Kabupaten Aceh Tamiang,2019,2019/2020,Ganjil,11.993,11993,Laki-laki:6.139 | Perempuan:5.854,11993,0,,cocok,11993,0,,cocok
+SMP,11.16,Kabupaten Aceh Tamiang,2019,2019/2020,Genap,12.026,12026,Laki-laki:6.149 | Perempuan:5.877,12026,0,,cocok,12026,0,,cocok
+SMP,11.16,Kabupaten Aceh Tamiang,2020,2020/2021,Ganjil,12.576,12576,Laki-laki:6.408 | Perempuan:6.168,12576,0,,cocok,12576,0,,cocok
+SMP,11.16,Kabupaten Aceh Tamiang,2020,2020/2021,Genap,8.541,8541,Laki-laki:4.312 | Perempuan:4.229,8541,0,,cocok,8541,0,,cocok
+SMP,11.16,Kabupaten Aceh Tamiang,2021,2021/2022,Ganjil,12.829,12829,Laki-laki:6.491 | Perempuan:6.338,12829,0,,cocok,12829,0,,cocok
+SMP,11.16,Kabupaten Aceh Tamiang,2021,2021/2022,Genap,12.726,12726,Laki-laki:6.426 | Perempuan:6.3,12726,0,,cocok,12726,0,,cocok
+SMP,11.16,Kabupaten Aceh Tamiang,2022,2022/2023,Ganjil,12.547,12547,Laki-laki:6.274 | Perempuan:6.273,12547,0,,cocok,12547,0,,cocok
+SMP,11.16,Kabupaten Aceh Tamiang,2022,2022/2023,Genap,12.485,12485,Laki-laki:6.223 | Perempuan:6.262,12485,0,,cocok,12485,0,,cocok
+SMP,11.16,Kabupaten Aceh Tamiang,2023,2023/2024,Ganjil,12.289,12289,Laki-laki:6.205 | Perempuan:6.084,12289,0,,cocok,12289,0,,cocok
+SMP,11.16,Kabupaten Aceh Tamiang,2023,2023/2024,Genap,12.264,12264,Laki-laki:6.177 | Perempuan:6.087,12264,0,,cocok,12264,0,,cocok
+SMP,11.16,Kabupaten Aceh Tamiang,2024,2024/2025,Ganjil,12.018,12018,Laki-laki:6.079 | Perempuan:5.939,12018,0,,cocok,12018,0,,cocok
+SMP,11.17,Kabupaten Bener Meriah,2019,2019/2020,Ganjil,4.825,4825,Laki-laki:2.426 | Perempuan:2.399,4825,0,,cocok,4825,0,,cocok
+SMP,11.17,Kabupaten Bener Meriah,2019,2019/2020,Genap,4.852,4852,Laki-laki:2.445 | Perempuan:2.407,4852,0,,cocok,4852,0,,cocok
+SMP,11.17,Kabupaten Bener Meriah,2020,2020/2021,Ganjil,5.004,5004,Laki-laki:2.506 | Perempuan:2.498,5004,0,,cocok,5004,0,,cocok
+SMP,11.17,Kabupaten Bener Meriah,2020,2020/2021,Genap,3.294,3294,Laki-laki:1.644 | Perempuan:1.65,3294,0,,cocok,3294,0,,cocok
+SMP,11.17,Kabupaten Bener Meriah,2021,2021/2022,Ganjil,5.158,5158,Laki-laki:2.59 | Perempuan:2.568,5158,0,,cocok,5158,0,,cocok
+SMP,11.17,Kabupaten Bener Meriah,2021,2021/2022,Genap,5.15,5150,Laki-laki:2.589 | Perempuan:2.561,5150,0,,cocok,5150,0,,cocok
+SMP,11.17,Kabupaten Bener Meriah,2022,2022/2023,Ganjil,5.158,5158,Laki-laki:2.542 | Perempuan:2.616,5158,0,,cocok,5158,0,,cocok
+SMP,11.17,Kabupaten Bener Meriah,2022,2022/2023,Genap,5.219,5219,Laki-laki:2.579 | Perempuan:2.64,5219,0,,cocok,5219,0,,cocok
+SMP,11.17,Kabupaten Bener Meriah,2023,2023/2024,Ganjil,5.773,5773,Laki-laki:2.905 | Perempuan:2.868,5773,0,,cocok,5773,0,,cocok
+SMP,11.17,Kabupaten Bener Meriah,2023,2023/2024,Genap,5.814,5814,Laki-laki:2.907 | Perempuan:2.907,5814,0,,cocok,5814,0,,cocok
+SMP,11.17,Kabupaten Bener Meriah,2024,2024/2025,Ganjil,5.947,5947,Laki-laki:2.935 | Perempuan:3.012,5947,0,,cocok,5947,0,,cocok
+SMP,11.18,Kabupaten Pidie Jaya,2019,2019/2020,Ganjil,5.098,5098,Laki-laki:2.712 | Perempuan:2.386,5098,0,,cocok,5098,0,,cocok
+SMP,11.18,Kabupaten Pidie Jaya,2019,2019/2020,Genap,5.083,5083,Laki-laki:2.703 | Perempuan:2.38,5083,0,,cocok,5083,0,,cocok
+SMP,11.18,Kabupaten Pidie Jaya,2020,2020/2021,Ganjil,5.297,5297,Laki-laki:2.858 | Perempuan:2.439,5297,0,,cocok,5297,0,,cocok
+SMP,11.18,Kabupaten Pidie Jaya,2020,2020/2021,Genap,3.625,3625,Laki-laki:1.977 | Perempuan:1.648,3625,0,,cocok,3625,0,,cocok
+SMP,11.18,Kabupaten Pidie Jaya,2021,2021/2022,Ganjil,5.263,5263,Laki-laki:2.822 | Perempuan:2.441,5263,0,,cocok,5263,0,,cocok
+SMP,11.18,Kabupaten Pidie Jaya,2021,2021/2022,Genap,5.254,5254,Laki-laki:2.796 | Perempuan:2.458,5254,0,,cocok,5254,0,,cocok
+SMP,11.18,Kabupaten Pidie Jaya,2022,2022/2023,Ganjil,5.107,5107,Laki-laki:2.647 | Perempuan:2.46,5107,0,,cocok,5107,0,,cocok
+SMP,11.18,Kabupaten Pidie Jaya,2022,2022/2023,Genap,5.089,5089,Laki-laki:2.637 | Perempuan:2.452,5089,0,,cocok,5089,0,,cocok
+SMP,11.18,Kabupaten Pidie Jaya,2023,2023/2024,Ganjil,5.004,5004,Laki-laki:2.589 | Perempuan:2.415,5004,0,,cocok,5004,0,,cocok
+SMP,11.18,Kabupaten Pidie Jaya,2023,2023/2024,Genap,5.013,5013,Laki-laki:2.593 | Perempuan:2.42,5013,0,,cocok,5013,0,,cocok
+SMP,11.18,Kabupaten Pidie Jaya,2024,2024/2025,Ganjil,5.046,5046,Laki-laki:2.616 | Perempuan:2.43,5046,0,,cocok,5046,0,,cocok
+SMP,11.71,Kota Banda Aceh,2019,2019/2020,Ganjil,10.295,10295,Laki-laki:5.301 | Perempuan:4.994,10295,0,,cocok,10295,0,,cocok
+SMP,11.71,Kota Banda Aceh,2019,2019/2020,Genap,10.261,10261,Laki-laki:5.326 | Perempuan:4.935,10261,0,,cocok,10261,0,,cocok
+SMP,11.71,Kota Banda Aceh,2020,2020/2021,Ganjil,11.125,11125,Laki-laki:5.732 | Perempuan:5.393,11125,0,,cocok,11125,0,,cocok
+SMP,11.71,Kota Banda Aceh,2020,2020/2021,Genap,7.456,7456,Laki-laki:3.85 | Perempuan:3.606,7456,0,,cocok,7456,0,,cocok
+SMP,11.71,Kota Banda Aceh,2021,2021/2022,Ganjil,10.879,10879,Laki-laki:5.591 | Perempuan:5.288,10879,0,,cocok,10879,0,,cocok
+SMP,11.71,Kota Banda Aceh,2021,2021/2022,Genap,10.919,10919,Laki-laki:5.586 | Perempuan:5.333,10919,0,,cocok,10919,0,,cocok
+SMP,11.71,Kota Banda Aceh,2022,2022/2023,Ganjil,10.712,10712,Laki-laki:5.473 | Perempuan:5.239,10712,0,,cocok,10712,0,,cocok
+SMP,11.71,Kota Banda Aceh,2022,2022/2023,Genap,10.639,10639,Laki-laki:5.395 | Perempuan:5.244,10639,0,,cocok,10639,0,,cocok
+SMP,11.71,Kota Banda Aceh,2023,2023/2024,Ganjil,10.858,10858,Laki-laki:5.534 | Perempuan:5.324,10858,0,,cocok,10858,0,,cocok
+SMP,11.71,Kota Banda Aceh,2023,2023/2024,Genap,10.892,10892,Laki-laki:5.54 | Perempuan:5.352,10892,0,,cocok,10892,0,,cocok
+SMP,11.71,Kota Banda Aceh,2024,2024/2025,Ganjil,11.413,11413,Laki-laki:5.84 | Perempuan:5.573,11413,0,,cocok,11413,0,,cocok
+SMP,11.72,Kota Sabang,2019,2019/2020,Ganjil,1.566,1566,Laki-laki:807 | Perempuan:759,1566,0,,cocok,1566,0,,cocok
+SMP,11.72,Kota Sabang,2019,2019/2020,Genap,1.542,1542,Laki-laki:792 | Perempuan:750,1542,0,,cocok,1542,0,,cocok
+SMP,11.72,Kota Sabang,2020,2020/2021,Ganjil,1.532,1532,Laki-laki:806 | Perempuan:726,1532,0,,cocok,1532,0,,cocok
+SMP,11.72,Kota Sabang,2020,2020/2021,Genap,1.012,1012,Laki-laki:525 | Perempuan:487,1012,0,,cocok,1012,0,,cocok
+SMP,11.72,Kota Sabang,2021,2021/2022,Ganjil,1.578,1578,Laki-laki:810 | Perempuan:768,1578,0,,cocok,1578,0,,cocok
+SMP,11.72,Kota Sabang,2021,2021/2022,Genap,1.588,1588,Laki-laki:819 | Perempuan:769,1588,0,,cocok,1588,0,,cocok
+SMP,11.72,Kota Sabang,2022,2022/2023,Ganjil,1.587,1587,Laki-laki:849 | Perempuan:738,1587,0,,cocok,1587,0,,cocok
+SMP,11.72,Kota Sabang,2022,2022/2023,Genap,1.567,1567,Laki-laki:832 | Perempuan:735,1567,0,,cocok,1567,0,,cocok
+SMP,11.72,Kota Sabang,2023,2023/2024,Ganjil,1.598,1598,Laki-laki:814 | Perempuan:784,1598,0,,cocok,1598,0,,cocok
+SMP,11.72,Kota Sabang,2023,2023/2024,Genap,1.602,1602,Laki-laki:814 | Perempuan:788,1602,0,,cocok,1602,0,,cocok
+SMP,11.72,Kota Sabang,2024,2024/2025,Ganjil,1.582,1582,Laki-laki:795 | Perempuan:787,1582,0,,cocok,1582,0,,cocok
+SMP,11.73,Kota Lhokseumawe,2019,2019/2020,Ganjil,7.529,7529,Laki-laki:3.841 | Perempuan:3.688,7529,0,,cocok,7529,0,,cocok
+SMP,11.73,Kota Lhokseumawe,2019,2019/2020,Genap,7.545,7545,Laki-laki:3.851 | Perempuan:3.694,7545,0,,cocok,7545,0,,cocok
+SMP,11.73,Kota Lhokseumawe,2020,2020/2021,Ganjil,7.682,7682,Laki-laki:3.923 | Perempuan:3.759,7682,0,,cocok,7682,0,,cocok
+SMP,11.73,Kota Lhokseumawe,2020,2020/2021,Genap,5.148,5148,Laki-laki:2.614 | Perempuan:2.534,5148,0,,cocok,5148,0,,cocok
+SMP,11.73,Kota Lhokseumawe,2021,2021/2022,Ganjil,7.641,7641,Laki-laki:3.837 | Perempuan:3.804,7641,0,,cocok,7641,0,,cocok
+SMP,11.73,Kota Lhokseumawe,2021,2021/2022,Genap,7.653,7653,Laki-laki:3.842 | Perempuan:3.811,7653,0,,cocok,7653,0,,cocok
+SMP,11.73,Kota Lhokseumawe,2022,2022/2023,Ganjil,7.587,7587,Laki-laki:3.857 | Perempuan:3.73,7587,0,,cocok,7587,0,,cocok
+SMP,11.73,Kota Lhokseumawe,2022,2022/2023,Genap,7.581,7581,Laki-laki:3.845 | Perempuan:3.736,7581,0,,cocok,7581,0,,cocok
+SMP,11.73,Kota Lhokseumawe,2023,2023/2024,Ganjil,7.72,7720,Laki-laki:3.911 | Perempuan:3.809,7720,0,,cocok,7720,0,,cocok
+SMP,11.73,Kota Lhokseumawe,2023,2023/2024,Genap,7.671,7671,Laki-laki:3.875 | Perempuan:3.796,7671,0,,cocok,7671,0,,cocok
+SMP,11.73,Kota Lhokseumawe,2024,2024/2025,Ganjil,7.806,7806,Laki-laki:4.029 | Perempuan:3.777,7806,0,,cocok,7806,0,,cocok
+SMP,11.74,Kota Langsa,2019,2019/2020,Ganjil,6.463,6463,Laki-laki:3.401 | Perempuan:3.062,6463,0,,cocok,6463,0,,cocok
+SMP,11.74,Kota Langsa,2019,2019/2020,Genap,6.475,6475,Laki-laki:3.409 | Perempuan:3.066,6475,0,,cocok,6475,0,,cocok
+SMP,11.74,Kota Langsa,2020,2020/2021,Ganjil,6.634,6634,Laki-laki:3.453 | Perempuan:3.181,6634,0,,cocok,6634,0,,cocok
+SMP,11.74,Kota Langsa,2020,2020/2021,Genap,4.411,4411,Laki-laki:2.304 | Perempuan:2.107,4411,0,,cocok,4411,0,,cocok
+SMP,11.74,Kota Langsa,2021,2021/2022,Ganjil,6.518,6518,Laki-laki:3.426 | Perempuan:3.092,6518,0,,cocok,6518,0,,cocok
+SMP,11.74,Kota Langsa,2021,2021/2022,Genap,6.531,6531,Laki-laki:3.429 | Perempuan:3.102,6531,0,,cocok,6531,0,,cocok
+SMP,11.74,Kota Langsa,2022,2022/2023,Ganjil,6.462,6462,Laki-laki:3.353 | Perempuan:3.109,6462,0,,cocok,6462,0,,cocok
+SMP,11.74,Kota Langsa,2022,2022/2023,Genap,6.491,6491,Laki-laki:3.359 | Perempuan:3.132,6491,0,,cocok,6491,0,,cocok
+SMP,11.74,Kota Langsa,2023,2023/2024,Ganjil,6.503,6503,Laki-laki:3.328 | Perempuan:3.175,6503,0,,cocok,6503,0,,cocok
+SMP,11.74,Kota Langsa,2023,2023/2024,Genap,6.519,6519,Laki-laki:3.341 | Perempuan:3.178,6519,0,,cocok,6519,0,,cocok
+SMP,11.74,Kota Langsa,2024,2024/2025,Ganjil,6.895,6895,Laki-laki:3.58 | Perempuan:3.315,6895,0,,cocok,6895,0,,cocok
+SMP,11.75,Kota Subulussalam,2019,2019/2020,Ganjil,4.336,4336,Laki-laki:2.252 | Perempuan:2.084,4336,0,,cocok,4336,0,,cocok
+SMP,11.75,Kota Subulussalam,2019,2019/2020,Genap,4.302,4302,Laki-laki:2.234 | Perempuan:2.068,4302,0,,cocok,4302,0,,cocok
+SMP,11.75,Kota Subulussalam,2020,2020/2021,Ganjil,4.475,4475,Laki-laki:2.299 | Perempuan:2.176,4475,0,,cocok,4475,0,,cocok
+SMP,11.75,Kota Subulussalam,2020,2020/2021,Genap,3.15,3150,Laki-laki:1.63 | Perempuan:1.52,3150,0,,cocok,3150,0,,cocok
+SMP,11.75,Kota Subulussalam,2021,2021/2022,Ganjil,4.714,4714,Laki-laki:2.39 | Perempuan:2.324,4714,0,,cocok,4714,0,,cocok
+SMP,11.75,Kota Subulussalam,2021,2021/2022,Genap,4.714,4714,Laki-laki:2.373 | Perempuan:2.341,4714,0,,cocok,4714,0,,cocok
+SMP,11.75,Kota Subulussalam,2022,2022/2023,Ganjil,4.575,4575,Laki-laki:2.334 | Perempuan:2.241,4575,0,,cocok,4575,0,,cocok
+SMP,11.75,Kota Subulussalam,2022,2022/2023,Genap,4.665,4665,Laki-laki:2.386 | Perempuan:2.279,4665,0,,cocok,4665,0,,cocok
+SMP,11.75,Kota Subulussalam,2023,2023/2024,Ganjil,4.647,4647,Laki-laki:2.408 | Perempuan:2.239,4647,0,,cocok,4647,0,,cocok
+SMP,11.75,Kota Subulussalam,2023,2023/2024,Genap,4.625,4625,Laki-laki:2.391 | Perempuan:2.234,4625,0,,cocok,4625,0,,cocok
+SMP,11.75,Kota Subulussalam,2024,2024/2025,Ganjil,4.726,4726,Laki-laki:2.439 | Perempuan:2.287,4726,0,,cocok,4726,0,,cocok
+SMA,11.01,Kabupaten Aceh Selatan,2019,2019/2020,Ganjil,6.904,6904,Laki-laki:3.298 | Perempuan:3.606,6904,0,,cocok,6904,0,,cocok
+SMA,11.01,Kabupaten Aceh Selatan,2019,2019/2020,Genap,6.921,6921,Laki-laki:3.305 | Perempuan:3.616,6921,0,,cocok,6921,0,,cocok
+SMA,11.01,Kabupaten Aceh Selatan,2020,2020/2021,Ganjil,6.744,6744,Laki-laki:3.235 | Perempuan:3.509,6744,0,,cocok,6744,0,,cocok
+SMA,11.01,Kabupaten Aceh Selatan,2020,2020/2021,Genap,4.455,4455,Laki-laki:2.151 | Perempuan:2.304,4455,0,,cocok,4455,0,,cocok
+SMA,11.01,Kabupaten Aceh Selatan,2021,2021/2022,Ganjil,6.444,6444,Laki-laki:3.083 | Perempuan:3.361,6444,0,,cocok,6444,0,,cocok
+SMA,11.01,Kabupaten Aceh Selatan,2021,2021/2022,Genap,6.382,6382,Laki-laki:3.05 | Perempuan:3.332,6382,0,,cocok,6382,0,,cocok
+SMA,11.01,Kabupaten Aceh Selatan,2022,2022/2023,Ganjil,6.387,6387,Laki-laki:3.008 | Perempuan:3.379,6387,0,,cocok,6387,0,,cocok
+SMA,11.01,Kabupaten Aceh Selatan,2022,2022/2023,Genap,6.357,6357,Laki-laki:2.97 | Perempuan:3.387,6357,0,,cocok,6357,0,,cocok
+SMA,11.01,Kabupaten Aceh Selatan,2023,2023/2024,Ganjil,6.549,6549,Laki-laki:3.085 | Perempuan:3.464,6549,0,,cocok,6549,0,,cocok
+SMA,11.01,Kabupaten Aceh Selatan,2023,2023/2024,Genap,6.564,6564,Laki-laki:3.093 | Perempuan:3.471,6564,0,,cocok,6564,0,,cocok
+SMA,11.01,Kabupaten Aceh Selatan,2024,2024/2025,Ganjil,6.83,6830,Laki-laki:3.199 | Perempuan:3.631,6830,0,,cocok,6830,0,,cocok
+SMA,11.02,Kabupaten Aceh Tenggara,2019,2019/2020,Ganjil,6.511,6511,Laki-laki:3.186 | Perempuan:3.325,6511,0,,cocok,6511,0,,cocok
+SMA,11.02,Kabupaten Aceh Tenggara,2019,2019/2020,Genap,6.559,6559,Laki-laki:3.218 | Perempuan:3.341,6559,0,,cocok,6559,0,,cocok
+SMA,11.02,Kabupaten Aceh Tenggara,2020,2020/2021,Ganjil,6.559,6559,Laki-laki:3.259 | Perempuan:3.3,6559,0,,cocok,6559,0,,cocok
+SMA,11.02,Kabupaten Aceh Tenggara,2020,2020/2021,Genap,4.443,4443,Laki-laki:2.204 | Perempuan:2.239,4443,0,,cocok,4443,0,,cocok
+SMA,11.02,Kabupaten Aceh Tenggara,2021,2021/2022,Ganjil,6.455,6455,Laki-laki:3.204 | Perempuan:3.251,6455,0,,cocok,6455,0,,cocok
+SMA,11.02,Kabupaten Aceh Tenggara,2021,2021/2022,Genap,6.451,6451,Laki-laki:3.2 | Perempuan:3.251,6451,0,,cocok,6451,0,,cocok
+SMA,11.02,Kabupaten Aceh Tenggara,2022,2022/2023,Ganjil,6.65,6650,Laki-laki:3.317 | Perempuan:3.333,6650,0,,cocok,6650,0,,cocok
+SMA,11.02,Kabupaten Aceh Tenggara,2022,2022/2023,Genap,6.561,6561,Laki-laki:3.263 | Perempuan:3.298,6561,0,,cocok,6561,0,,cocok
+SMA,11.02,Kabupaten Aceh Tenggara,2023,2023/2024,Ganjil,6.496,6496,Laki-laki:3.174 | Perempuan:3.322,6496,0,,cocok,6496,0,,cocok
+SMA,11.02,Kabupaten Aceh Tenggara,2023,2023/2024,Genap,6.529,6529,Laki-laki:3.174 | Perempuan:3.355,6529,0,,cocok,6529,0,,cocok
+SMA,11.02,Kabupaten Aceh Tenggara,2024,2024/2025,Ganjil,6.701,6701,Laki-laki:3.289 | Perempuan:3.412,6701,0,,cocok,6701,0,,cocok
+SMA,11.03,Kabupaten Aceh Timur,2019,2019/2020,Ganjil,8.226,8226,Laki-laki:3.822 | Perempuan:4.404,8226,0,,cocok,8226,0,,cocok
+SMA,11.03,Kabupaten Aceh Timur,2019,2019/2020,Genap,8.232,8232,Laki-laki:3.827 | Perempuan:4.405,8232,0,,cocok,8232,0,,cocok
+SMA,11.03,Kabupaten Aceh Timur,2020,2020/2021,Ganjil,8.133,8133,Laki-laki:3.837 | Perempuan:4.296,8133,0,,cocok,8133,0,,cocok
+SMA,11.03,Kabupaten Aceh Timur,2020,2020/2021,Genap,5.406,5406,Laki-laki:2.543 | Perempuan:2.863,5406,0,,cocok,5406,0,,cocok
+SMA,11.03,Kabupaten Aceh Timur,2021,2021/2022,Ganjil,7.848,7848,Laki-laki:3.696 | Perempuan:4.152,7848,0,,cocok,7848,0,,cocok
+SMA,11.03,Kabupaten Aceh Timur,2021,2021/2022,Genap,7.724,7724,Laki-laki:3.612 | Perempuan:4.112,7724,0,,cocok,7724,0,,cocok
+SMA,11.03,Kabupaten Aceh Timur,2022,2022/2023,Ganjil,7.662,7662,Laki-laki:3.528 | Perempuan:4.134,7662,0,,cocok,7662,0,,cocok
+SMA,11.03,Kabupaten Aceh Timur,2022,2022/2023,Genap,7.617,7617,Laki-laki:3.498 | Perempuan:4.119,7617,0,,cocok,7617,0,,cocok
+SMA,11.03,Kabupaten Aceh Timur,2023,2023/2024,Ganjil,7.838,7838,Laki-laki:3.438 | Perempuan:4.4,7838,0,,cocok,7838,0,,cocok
+SMA,11.03,Kabupaten Aceh Timur,2023,2023/2024,Genap,7.786,7786,Laki-laki:3.398 | Perempuan:4.388,7786,0,,cocok,7786,0,,cocok
+SMA,11.03,Kabupaten Aceh Timur,2024,2024/2025,Ganjil,8.262,8262,Laki-laki:3.576 | Perempuan:4.686,8262,0,,cocok,8262,0,,cocok
+SMA,11.04,Kabupaten Aceh Tengah,2019,2019/2020,Ganjil,4.142,4142,Laki-laki:1.927 | Perempuan:2.215,4142,0,,cocok,4142,0,,cocok
+SMA,11.04,Kabupaten Aceh Tengah,2019,2019/2020,Genap,4.174,4174,Laki-laki:1.944 | Perempuan:2.23,4174,0,,cocok,4174,0,,cocok
+SMA,11.04,Kabupaten Aceh Tengah,2020,2020/2021,Ganjil,4.128,4128,Laki-laki:1.95 | Perempuan:2.178,4128,0,,cocok,4128,0,,cocok
+SMA,11.04,Kabupaten Aceh Tengah,2020,2020/2021,Genap,2.724,2724,Laki-laki:1.299 | Perempuan:1.425,2724,0,,cocok,2724,0,,cocok
+SMA,11.04,Kabupaten Aceh Tengah,2021,2021/2022,Ganjil,4.082,4082,Laki-laki:1.919 | Perempuan:2.163,4082,0,,cocok,4082,0,,cocok
+SMA,11.04,Kabupaten Aceh Tengah,2021,2021/2022,Genap,4.105,4105,Laki-laki:1.936 | Perempuan:2.169,4105,0,,cocok,4105,0,,cocok
+SMA,11.04,Kabupaten Aceh Tengah,2022,2022/2023,Ganjil,4.304,4304,Laki-laki:2.03 | Perempuan:2.274,4304,0,,cocok,4304,0,,cocok
+SMA,11.04,Kabupaten Aceh Tengah,2022,2022/2023,Genap,4.389,4389,Laki-laki:2.071 | Perempuan:2.318,4389,0,,cocok,4389,0,,cocok
+SMA,11.04,Kabupaten Aceh Tengah,2023,2023/2024,Ganjil,4.598,4598,Laki-laki:2.156 | Perempuan:2.442,4598,0,,cocok,4598,0,,cocok
+SMA,11.04,Kabupaten Aceh Tengah,2023,2023/2024,Genap,4.638,4638,Laki-laki:2.179 | Perempuan:2.459,4638,0,,cocok,4638,0,,cocok
+SMA,11.04,Kabupaten Aceh Tengah,2024,2024/2025,Ganjil,4.844,4844,Laki-laki:2.264 | Perempuan:2.58,4844,0,,cocok,4844,0,,cocok
+SMA,11.05,Kabupaten Aceh Barat,2019,2019/2020,Ganjil,4.667,4667,Laki-laki:2.156 | Perempuan:2.511,4667,0,,cocok,4667,0,,cocok
+SMA,11.05,Kabupaten Aceh Barat,2019,2019/2020,Genap,4.676,4676,Laki-laki:2.164 | Perempuan:2.512,4676,0,,cocok,4676,0,,cocok
+SMA,11.05,Kabupaten Aceh Barat,2020,2020/2021,Ganjil,4.617,4617,Laki-laki:2.199 | Perempuan:2.418,4617,0,,cocok,4617,0,,cocok
+SMA,11.05,Kabupaten Aceh Barat,2020,2020/2021,Genap,3.04,3040,Laki-laki:1.429 | Perempuan:1.611,3040,0,,cocok,3040,0,,cocok
+SMA,11.05,Kabupaten Aceh Barat,2021,2021/2022,Ganjil,4.574,4574,Laki-laki:2.111 | Perempuan:2.463,4574,0,,cocok,4574,0,,cocok
+SMA,11.05,Kabupaten Aceh Barat,2021,2021/2022,Genap,4.592,4592,Laki-laki:2.094 | Perempuan:2.498,4592,0,,cocok,4592,0,,cocok
+SMA,11.05,Kabupaten Aceh Barat,2022,2022/2023,Ganjil,4.794,4794,Laki-laki:2.138 | Perempuan:2.656,4794,0,,cocok,4794,0,,cocok
+SMA,11.05,Kabupaten Aceh Barat,2022,2022/2023,Genap,4.753,4753,Laki-laki:2.12 | Perempuan:2.633,4753,0,,cocok,4753,0,,cocok
+SMA,11.05,Kabupaten Aceh Barat,2023,2023/2024,Ganjil,4.929,4929,Laki-laki:2.212 | Perempuan:2.717,4929,0,,cocok,4929,0,,cocok
+SMA,11.05,Kabupaten Aceh Barat,2023,2023/2024,Genap,4.896,4896,Laki-laki:2.184 | Perempuan:2.712,4896,0,,cocok,4896,0,,cocok
+SMA,11.05,Kabupaten Aceh Barat,2024,2024/2025,Ganjil,4.577,4577,Laki-laki:2.041 | Perempuan:2.536,4577,0,,cocok,4577,0,,cocok
+SMA,11.06,Kabupaten Aceh Besar,2019,2019/2020,Ganjil,7.33,7330,Laki-laki:3.785 | Perempuan:3.545,7330,0,,cocok,7330,0,,cocok
+SMA,11.06,Kabupaten Aceh Besar,2019,2019/2020,Genap,7.394,7394,Laki-laki:3.822 | Perempuan:3.572,7394,0,,cocok,7394,0,,cocok
+SMA,11.06,Kabupaten Aceh Besar,2020,2020/2021,Ganjil,7.405,7405,Laki-laki:3.803 | Perempuan:3.602,7405,0,,cocok,7405,0,,cocok
+SMA,11.06,Kabupaten Aceh Besar,2020,2020/2021,Genap,5.034,5034,Laki-laki:2.641 | Perempuan:2.393,5034,0,,cocok,5034,0,,cocok
+SMA,11.06,Kabupaten Aceh Besar,2021,2021/2022,Ganjil,8.123,8123,Laki-laki:4.277 | Perempuan:3.846,8123,0,,cocok,8123,0,,cocok
+SMA,11.06,Kabupaten Aceh Besar,2021,2021/2022,Genap,8.117,8117,Laki-laki:4.26 | Perempuan:3.857,8117,0,,cocok,8117,0,,cocok
+SMA,11.06,Kabupaten Aceh Besar,2022,2022/2023,Ganjil,9.074,9074,Laki-laki:4.702 | Perempuan:4.372,9074,0,,cocok,9074,0,,cocok
+SMA,11.06,Kabupaten Aceh Besar,2022,2022/2023,Genap,9.05,9050,Laki-laki:4.679 | Perempuan:4.371,9050,0,,cocok,9050,0,,cocok
+SMA,11.06,Kabupaten Aceh Besar,2023,2023/2024,Ganjil,9.878,9878,Laki-laki:4.971 | Perempuan:4.907,9878,0,,cocok,9878,0,,cocok
+SMA,11.06,Kabupaten Aceh Besar,2023,2023/2024,Genap,9.861,9861,Laki-laki:4.948 | Perempuan:4.913,9861,0,,cocok,9861,0,,cocok
+SMA,11.06,Kabupaten Aceh Besar,2024,2024/2025,Ganjil,10.212,10212,Laki-laki:5.137 | Perempuan:5.075,10212,0,,cocok,10212,0,,cocok
+SMA,11.07,Kabupaten Pidie,2019,2019/2020,Ganjil,9.358,9358,Laki-laki:4.237 | Perempuan:5.121,9358,0,,cocok,9358,0,,cocok
+SMA,11.07,Kabupaten Pidie,2019,2019/2020,Genap,9.356,9356,Laki-laki:4.215 | Perempuan:5.141,9356,0,,cocok,9356,0,,cocok
+SMA,11.07,Kabupaten Pidie,2020,2020/2021,Ganjil,9.184,9184,Laki-laki:4.267 | Perempuan:4.917,9184,0,,cocok,9184,0,,cocok
+SMA,11.07,Kabupaten Pidie,2020,2020/2021,Genap,6.149,6149,Laki-laki:2.889 | Perempuan:3.26,6149,0,,cocok,6149,0,,cocok
+SMA,11.07,Kabupaten Pidie,2021,2021/2022,Ganjil,9.353,9353,Laki-laki:4.402 | Perempuan:4.951,9353,0,,cocok,9353,0,,cocok
+SMA,11.07,Kabupaten Pidie,2021,2021/2022,Genap,9.33,9330,Laki-laki:4.387 | Perempuan:4.943,9330,0,,cocok,9330,0,,cocok
+SMA,11.07,Kabupaten Pidie,2022,2022/2023,Ganjil,9.91,9910,Laki-laki:4.7 | Perempuan:5.21,9910,0,,cocok,9910,0,,cocok
+SMA,11.07,Kabupaten Pidie,2022,2022/2023,Genap,9.884,9884,Laki-laki:4.666 | Perempuan:5.218,9884,0,,cocok,9884,0,,cocok
+SMA,11.07,Kabupaten Pidie,2023,2023/2024,Ganjil,10.426,10426,Laki-laki:4.907 | Perempuan:5.519,10426,0,,cocok,10426,0,,cocok
+SMA,11.07,Kabupaten Pidie,2023,2023/2024,Genap,10.4,10400,Laki-laki:4.861 | Perempuan:5.539,10400,0,,cocok,10400,0,,cocok
+SMA,11.07,Kabupaten Pidie,2024,2024/2025,Ganjil,10.684,10684,Laki-laki:4.986 | Perempuan:5.698,10684,0,,cocok,10684,0,,cocok
+SMA,11.08,Kabupaten Aceh Utara,2019,2019/2020,Ganjil,14.603,14603,Laki-laki:6.359 | Perempuan:8.244,14603,0,,cocok,14603,0,,cocok
+SMA,11.08,Kabupaten Aceh Utara,2019,2019/2020,Genap,14.67,14670,Laki-laki:6.389 | Perempuan:8.281,14670,0,,cocok,14670,0,,cocok
+SMA,11.08,Kabupaten Aceh Utara,2020,2020/2021,Ganjil,14.66,14660,Laki-laki:6.496 | Perempuan:8.164,14660,0,,cocok,14660,0,,cocok
+SMA,11.08,Kabupaten Aceh Utara,2020,2020/2021,Genap,9.671,9671,Laki-laki:4.355 | Perempuan:5.316,9671,0,,cocok,9671,0,,cocok
+SMA,11.08,Kabupaten Aceh Utara,2021,2021/2022,Ganjil,13.841,13841,Laki-laki:6.24 | Perempuan:7.601,13841,0,,cocok,13841,0,,cocok
+SMA,11.08,Kabupaten Aceh Utara,2021,2021/2022,Genap,13.804,13804,Laki-laki:6.181 | Perempuan:7.623,13804,0,,cocok,13804,0,,cocok
+SMA,11.08,Kabupaten Aceh Utara,2022,2022/2023,Ganjil,13.283,13283,Laki-laki:5.936 | Perempuan:7.347,13283,0,,cocok,13283,0,,cocok
+SMA,11.08,Kabupaten Aceh Utara,2022,2022/2023,Genap,13.205,13205,Laki-laki:5.874 | Perempuan:7.331,13205,0,,cocok,13205,0,,cocok
+SMA,11.08,Kabupaten Aceh Utara,2023,2023/2024,Ganjil,13.729,13729,Laki-laki:6.034 | Perempuan:7.695,13729,0,,cocok,13729,0,,cocok
+SMA,11.08,Kabupaten Aceh Utara,2023,2023/2024,Genap,13.749,13749,Laki-laki:6.034 | Perempuan:7.715,13749,0,,cocok,13749,0,,cocok
+SMA,11.08,Kabupaten Aceh Utara,2024,2024/2025,Ganjil,14.429,14429,Laki-laki:6.351 | Perempuan:8.078,14429,0,,cocok,14429,0,,cocok
+SMA,11.09,Kabupaten Simeulue,2019,2019/2020,Ganjil,3.441,3441,Laki-laki:1.711 | Perempuan:1.73,3441,0,,cocok,3441,0,,cocok
+SMA,11.09,Kabupaten Simeulue,2019,2019/2020,Genap,3.464,3464,Laki-laki:1.732 | Perempuan:1.732,3464,0,,cocok,3464,0,,cocok
+SMA,11.09,Kabupaten Simeulue,2020,2020/2021,Ganjil,3.578,3578,Laki-laki:1.821 | Perempuan:1.757,3578,0,,cocok,3578,0,,cocok
+SMA,11.09,Kabupaten Simeulue,2020,2020/2021,Genap,2.443,2443,Laki-laki:1.272 | Perempuan:1.171,2443,0,,cocok,2443,0,,cocok
+SMA,11.09,Kabupaten Simeulue,2021,2021/2022,Ganjil,3.779,3779,Laki-laki:1.93 | Perempuan:1.849,3779,0,,cocok,3779,0,,cocok
+SMA,11.09,Kabupaten Simeulue,2021,2021/2022,Genap,3.779,3779,Laki-laki:1.922 | Perempuan:1.857,3779,0,,cocok,3779,0,,cocok
+SMA,11.09,Kabupaten Simeulue,2022,2022/2023,Ganjil,3.891,3891,Laki-laki:1.95 | Perempuan:1.941,3891,0,,cocok,3891,0,,cocok
+SMA,11.09,Kabupaten Simeulue,2022,2022/2023,Genap,3.891,3891,Laki-laki:1.951 | Perempuan:1.94,3891,0,,cocok,3891,0,,cocok
+SMA,11.09,Kabupaten Simeulue,2023,2023/2024,Ganjil,3.97,3970,Laki-laki:1.976 | Perempuan:1.994,3970,0,,cocok,3970,0,,cocok
+SMA,11.09,Kabupaten Simeulue,2023,2023/2024,Genap,3.998,3998,Laki-laki:1.976 | Perempuan:2.022,3998,0,,cocok,3998,0,,cocok
+SMA,11.09,Kabupaten Simeulue,2024,2024/2025,Ganjil,3.808,3808,Laki-laki:1.906 | Perempuan:1.902,3808,0,,cocok,3808,0,,cocok
+SMA,11.1,Kabupaten Aceh Singkil,2019,2019/2020,Ganjil,3.718,3718,Laki-laki:1.72 | Perempuan:1.998,3718,0,,cocok,3718,0,,cocok
+SMA,11.1,Kabupaten Aceh Singkil,2019,2019/2020,Genap,3.677,3677,Laki-laki:1.671 | Perempuan:2.006,3677,0,,cocok,3677,0,,cocok
+SMA,11.1,Kabupaten Aceh Singkil,2020,2020/2021,Ganjil,3.885,3885,Laki-laki:1.783 | Perempuan:2.102,3885,0,,cocok,3885,0,,cocok
+SMA,11.1,Kabupaten Aceh Singkil,2020,2020/2021,Genap,2.596,2596,Laki-laki:1.178 | Perempuan:1.418,2596,0,,cocok,2596,0,,cocok
+SMA,11.1,Kabupaten Aceh Singkil,2021,2021/2022,Ganjil,3.644,3644,Laki-laki:1.683 | Perempuan:1.961,3644,0,,cocok,3644,0,,cocok
+SMA,11.1,Kabupaten Aceh Singkil,2021,2021/2022,Genap,3.62,3620,Laki-laki:1.663 | Perempuan:1.957,3620,0,,cocok,3620,0,,cocok
+SMA,11.1,Kabupaten Aceh Singkil,2022,2022/2023,Ganjil,3.44,3440,Laki-laki:1.616 | Perempuan:1.824,3440,0,,cocok,3440,0,,cocok
+SMA,11.1,Kabupaten Aceh Singkil,2022,2022/2023,Genap,3.409,3409,Laki-laki:1.581 | Perempuan:1.828,3409,0,,cocok,3409,0,,cocok
+SMA,11.1,Kabupaten Aceh Singkil,2023,2023/2024,Ganjil,3.398,3398,Laki-laki:1.638 | Perempuan:1.76,3398,0,,cocok,3398,0,,cocok
+SMA,11.1,Kabupaten Aceh Singkil,2023,2023/2024,Genap,3.43,3430,Laki-laki:1.654 | Perempuan:1.776,3430,0,,cocok,3430,0,,cocok
+SMA,11.1,Kabupaten Aceh Singkil,2024,2024/2025,Ganjil,3.756,3756,Laki-laki:1.858 | Perempuan:1.898,3756,0,,cocok,3756,0,,cocok
+SMA,11.11,Kabupaten Bireuen,2019,2019/2020,Ganjil,10.24,10240,Laki-laki:4.252 | Perempuan:5.988,10240,0,,cocok,10240,0,,cocok
+SMA,11.11,Kabupaten Bireuen,2019,2019/2020,Genap,10.224,10224,Laki-laki:4.243 | Perempuan:5.981,10224,0,,cocok,10224,0,,cocok
+SMA,11.11,Kabupaten Bireuen,2020,2020/2021,Ganjil,10.194,10194,Laki-laki:4.364 | Perempuan:5.83,10194,0,,cocok,10194,0,,cocok
+SMA,11.11,Kabupaten Bireuen,2020,2020/2021,Genap,6.711,6711,Laki-laki:2.95 | Perempuan:3.761,6711,0,,cocok,6711,0,,cocok
+SMA,11.11,Kabupaten Bireuen,2021,2021/2022,Ganjil,9.95,9950,Laki-laki:4.313 | Perempuan:5.637,9950,0,,cocok,9950,0,,cocok
+SMA,11.11,Kabupaten Bireuen,2021,2021/2022,Genap,9.774,9774,Laki-laki:4.19 | Perempuan:5.584,9774,0,,cocok,9774,0,,cocok
+SMA,11.11,Kabupaten Bireuen,2022,2022/2023,Ganjil,10.115,10115,Laki-laki:4.331 | Perempuan:5.784,10115,0,,cocok,10115,0,,cocok
+SMA,11.11,Kabupaten Bireuen,2022,2022/2023,Genap,10.043,10043,Laki-laki:4.278 | Perempuan:5.765,10043,0,,cocok,10043,0,,cocok
+SMA,11.11,Kabupaten Bireuen,2023,2023/2024,Ganjil,10.569,10569,Laki-laki:4.604 | Perempuan:5.965,10569,0,,cocok,10569,0,,cocok
+SMA,11.11,Kabupaten Bireuen,2023,2023/2024,Genap,10.59,10590,Laki-laki:4.59 | Perempuan:6,4596,-5994,Perempuan:6,ketidakcocokan,10590,0,Perempuan: 6 -> 6000,cocok_dengan_kandidat_belum_terverifikasi
+SMA,11.11,Kabupaten Bireuen,2024,2024/2025,Ganjil,10.978,10978,Laki-laki:4.804 | Perempuan:6.174,10978,0,,cocok,10978,0,,cocok
+SMA,11.12,Kabupaten Aceh Barat Daya,2019,2019/2020,Ganjil,4.563,4563,Laki-laki:2.069 | Perempuan:2.494,4563,0,,cocok,4563,0,,cocok
+SMA,11.12,Kabupaten Aceh Barat Daya,2019,2019/2020,Genap,4.566,4566,Laki-laki:2.073 | Perempuan:2.493,4566,0,,cocok,4566,0,,cocok
+SMA,11.12,Kabupaten Aceh Barat Daya,2020,2020/2021,Ganjil,4.449,4449,Laki-laki:2.076 | Perempuan:2.373,4449,0,,cocok,4449,0,,cocok
+SMA,11.12,Kabupaten Aceh Barat Daya,2020,2020/2021,Genap,2.904,2904,Laki-laki:1.384 | Perempuan:1.52,2904,0,,cocok,2904,0,,cocok
+SMA,11.12,Kabupaten Aceh Barat Daya,2021,2021/2022,Ganjil,4.38,4380,Laki-laki:2.025 | Perempuan:2.355,4380,0,,cocok,4380,0,,cocok
+SMA,11.12,Kabupaten Aceh Barat Daya,2021,2021/2022,Genap,4.35,4350,Laki-laki:1.998 | Perempuan:2.352,4350,0,,cocok,4350,0,,cocok
+SMA,11.12,Kabupaten Aceh Barat Daya,2022,2022/2023,Ganjil,4.502,4502,Laki-laki:2.035 | Perempuan:2.467,4502,0,,cocok,4502,0,,cocok
+SMA,11.12,Kabupaten Aceh Barat Daya,2022,2022/2023,Genap,4.48,4480,Laki-laki:2.016 | Perempuan:2.464,4480,0,,cocok,4480,0,,cocok
+SMA,11.12,Kabupaten Aceh Barat Daya,2023,2023/2024,Ganjil,4.581,4581,Laki-laki:2.124 | Perempuan:2.457,4581,0,,cocok,4581,0,,cocok
+SMA,11.12,Kabupaten Aceh Barat Daya,2023,2023/2024,Genap,4.616,4616,Laki-laki:2.122 | Perempuan:2.494,4616,0,,cocok,4616,0,,cocok
+SMA,11.12,Kabupaten Aceh Barat Daya,2024,2024/2025,Ganjil,4.588,4588,Laki-laki:2.123 | Perempuan:2.465,4588,0,,cocok,4588,0,,cocok
+SMA,11.13,Kabupaten Gayo Lues,2019,2019/2020,Ganjil,2.669,2669,Laki-laki:1.258 | Perempuan:1.411,2669,0,,cocok,2669,0,,cocok
+SMA,11.13,Kabupaten Gayo Lues,2019,2019/2020,Genap,2.667,2667,Laki-laki:1.261 | Perempuan:1.406,2667,0,,cocok,2667,0,,cocok
+SMA,11.13,Kabupaten Gayo Lues,2020,2020/2021,Ganjil,2.787,2787,Laki-laki:1.341 | Perempuan:1.446,2787,0,,cocok,2787,0,,cocok
+SMA,11.13,Kabupaten Gayo Lues,2020,2020/2021,Genap,1.914,1914,Laki-laki:908 | Perempuan:1.006,1914,0,,cocok,1914,0,,cocok
+SMA,11.13,Kabupaten Gayo Lues,2021,2021/2022,Ganjil,2.744,2744,Laki-laki:1.314 | Perempuan:1.43,2744,0,,cocok,2744,0,,cocok
+SMA,11.13,Kabupaten Gayo Lues,2021,2021/2022,Genap,2.72,2720,Laki-laki:1.298 | Perempuan:1.422,2720,0,,cocok,2720,0,,cocok
+SMA,11.13,Kabupaten Gayo Lues,2022,2022/2023,Ganjil,2.7,2700,Laki-laki:1.276 | Perempuan:1.424,2700,0,,cocok,2700,0,,cocok
+SMA,11.13,Kabupaten Gayo Lues,2022,2022/2023,Genap,2.662,2662,Laki-laki:1.259 | Perempuan:1.403,2662,0,,cocok,2662,0,,cocok
+SMA,11.13,Kabupaten Gayo Lues,2023,2023/2024,Ganjil,2.634,2634,Laki-laki:1.223 | Perempuan:1.411,2634,0,,cocok,2634,0,,cocok
+SMA,11.13,Kabupaten Gayo Lues,2023,2023/2024,Genap,2.637,2637,Laki-laki:1.223 | Perempuan:1.414,2637,0,,cocok,2637,0,,cocok
+SMA,11.13,Kabupaten Gayo Lues,2024,2024/2025,Ganjil,2.678,2678,Laki-laki:1.24 | Perempuan:1.438,2678,0,,cocok,2678,0,,cocok
+SMA,11.14,Kabupaten Aceh Jaya,2019,2019/2020,Ganjil,2.154,2154,Laki-laki:961 | Perempuan:1.193,2154,0,,cocok,2154,0,,cocok
+SMA,11.14,Kabupaten Aceh Jaya,2019,2019/2020,Genap,2.162,2162,Laki-laki:965 | Perempuan:1.197,2162,0,,cocok,2162,0,,cocok
+SMA,11.14,Kabupaten Aceh Jaya,2020,2020/2021,Ganjil,2.07,2070,Laki-laki:939 | Perempuan:1.131,2070,0,,cocok,2070,0,,cocok
+SMA,11.14,Kabupaten Aceh Jaya,2020,2020/2021,Genap,1.359,1359,Laki-laki:616 | Perempuan:743,1359,0,,cocok,1359,0,,cocok
+SMA,11.14,Kabupaten Aceh Jaya,2021,2021/2022,Ganjil,2.201,2201,Laki-laki:983 | Perempuan:1.218,2201,0,,cocok,2201,0,,cocok
+SMA,11.14,Kabupaten Aceh Jaya,2021,2021/2022,Genap,2.194,2194,Laki-laki:971 | Perempuan:1.223,2194,0,,cocok,2194,0,,cocok
+SMA,11.14,Kabupaten Aceh Jaya,2022,2022/2023,Ganjil,2.515,2515,Laki-laki:1.088 | Perempuan:1.427,2515,0,,cocok,2515,0,,cocok
+SMA,11.14,Kabupaten Aceh Jaya,2022,2022/2023,Genap,2.482,2482,Laki-laki:1.071 | Perempuan:1.411,2482,0,,cocok,2482,0,,cocok
+SMA,11.14,Kabupaten Aceh Jaya,2023,2023/2024,Ganjil,2.66,2660,Laki-laki:1.11 | Perempuan:1.55,2660,0,,cocok,2660,0,,cocok
+SMA,11.14,Kabupaten Aceh Jaya,2023,2023/2024,Genap,2.635,2635,Laki-laki:1.086 | Perempuan:1.549,2635,0,,cocok,2635,0,,cocok
+SMA,11.14,Kabupaten Aceh Jaya,2024,2024/2025,Ganjil,2.732,2732,Laki-laki:1.136 | Perempuan:1.596,2732,0,,cocok,2732,0,,cocok
+SMA,11.15,Kabupaten Nagan Raya,2019,2019/2020,Ganjil,3.992,3992,Laki-laki:1.88 | Perempuan:2.112,3992,0,,cocok,3992,0,,cocok
+SMA,11.15,Kabupaten Nagan Raya,2019,2019/2020,Genap,3.996,3996,Laki-laki:1.886 | Perempuan:2.11,3996,0,,cocok,3996,0,,cocok
+SMA,11.15,Kabupaten Nagan Raya,2020,2020/2021,Ganjil,3.874,3874,Laki-laki:1.826 | Perempuan:2.048,3874,0,,cocok,3874,0,,cocok
+SMA,11.15,Kabupaten Nagan Raya,2020,2020/2021,Genap,2.567,2567,Laki-laki:1.238 | Perempuan:1.329,2567,0,,cocok,2567,0,,cocok
+SMA,11.15,Kabupaten Nagan Raya,2021,2021/2022,Ganjil,3.838,3838,Laki-laki:1.826 | Perempuan:2.012,3838,0,,cocok,3838,0,,cocok
+SMA,11.15,Kabupaten Nagan Raya,2021,2021/2022,Genap,3.834,3834,Laki-laki:1.824 | Perempuan:2.01,3834,0,,cocok,3834,0,,cocok
+SMA,11.15,Kabupaten Nagan Raya,2022,2022/2023,Ganjil,4.135,4135,Laki-laki:1.934 | Perempuan:2.201,4135,0,,cocok,4135,0,,cocok
+SMA,11.15,Kabupaten Nagan Raya,2022,2022/2023,Genap,4.148,4148,Laki-laki:1.94 | Perempuan:2.208,4148,0,,cocok,4148,0,,cocok
+SMA,11.15,Kabupaten Nagan Raya,2023,2023/2024,Ganjil,4.426,4426,Laki-laki:2.115 | Perempuan:2.311,4426,0,,cocok,4426,0,,cocok
+SMA,11.15,Kabupaten Nagan Raya,2023,2023/2024,Genap,4.434,4434,Laki-laki:2.12 | Perempuan:2.314,4434,0,,cocok,4434,0,,cocok
+SMA,11.15,Kabupaten Nagan Raya,2024,2024/2025,Ganjil,4.424,4424,Laki-laki:2.098 | Perempuan:2.326,4424,0,,cocok,4424,0,,cocok
+SMA,11.16,Kabupaten Aceh Tamiang,2019,2019/2020,Ganjil,8.431,8431,Laki-laki:3.978 | Perempuan:4.453,8431,0,,cocok,8431,0,,cocok
+SMA,11.16,Kabupaten Aceh Tamiang,2019,2019/2020,Genap,8.408,8408,Laki-laki:3.958 | Perempuan:4.45,8408,0,,cocok,8408,0,,cocok
+SMA,11.16,Kabupaten Aceh Tamiang,2020,2020/2021,Ganjil,8.844,8844,Laki-laki:4.209 | Perempuan:4.635,8844,0,,cocok,8844,0,,cocok
+SMA,11.16,Kabupaten Aceh Tamiang,2020,2020/2021,Genap,5.998,5998,Laki-laki:2.84 | Perempuan:3.158,5998,0,,cocok,5998,0,,cocok
+SMA,11.16,Kabupaten Aceh Tamiang,2021,2021/2022,Ganjil,8.965,8965,Laki-laki:4.22 | Perempuan:4.745,8965,0,,cocok,8965,0,,cocok
+SMA,11.16,Kabupaten Aceh Tamiang,2021,2021/2022,Genap,8.898,8898,Laki-laki:4.186 | Perempuan:4.712,8898,0,,cocok,8898,0,,cocok
+SMA,11.16,Kabupaten Aceh Tamiang,2022,2022/2023,Ganjil,9.043,9043,Laki-laki:4.171 | Perempuan:4.872,9043,0,,cocok,9043,0,,cocok
+SMA,11.16,Kabupaten Aceh Tamiang,2022,2022/2023,Genap,8.947,8947,Laki-laki:4.113 | Perempuan:4.834,8947,0,,cocok,8947,0,,cocok
+SMA,11.16,Kabupaten Aceh Tamiang,2023,2023/2024,Ganjil,9.33,9330,Laki-laki:4.238 | Perempuan:5.092,9330,0,,cocok,9330,0,,cocok
+SMA,11.16,Kabupaten Aceh Tamiang,2023,2023/2024,Genap,9.135,9135,Laki-laki:4.119 | Perempuan:5.016,9135,0,,cocok,9135,0,,cocok
+SMA,11.16,Kabupaten Aceh Tamiang,2024,2024/2025,Ganjil,9.383,9383,Laki-laki:4.23 | Perempuan:5.153,9383,0,,cocok,9383,0,,cocok
+SMA,11.17,Kabupaten Bener Meriah,2019,2019/2020,Ganjil,3.17,3170,Laki-laki:1.299 | Perempuan:1.871,3170,0,,cocok,3170,0,,cocok
+SMA,11.17,Kabupaten Bener Meriah,2019,2019/2020,Genap,3.182,3182,Laki-laki:1.31 | Perempuan:1.872,3182,0,,cocok,3182,0,,cocok
+SMA,11.17,Kabupaten Bener Meriah,2020,2020/2021,Ganjil,3.052,3052,Laki-laki:1.293 | Perempuan:1.759,3052,0,,cocok,3052,0,,cocok
+SMA,11.17,Kabupaten Bener Meriah,2020,2020/2021,Genap,1.883,1883,Laki-laki:782 | Perempuan:1.101,1883,0,,cocok,1883,0,,cocok
+SMA,11.17,Kabupaten Bener Meriah,2021,2021/2022,Ganjil,3.011,3011,Laki-laki:1.261 | Perempuan:1.75,3011,0,,cocok,3011,0,,cocok
+SMA,11.17,Kabupaten Bener Meriah,2021,2021/2022,Genap,3.02,3020,Laki-laki:1.263 | Perempuan:1.757,3020,0,,cocok,3020,0,,cocok
+SMA,11.17,Kabupaten Bener Meriah,2022,2022/2023,Ganjil,3.376,3376,Laki-laki:1.466 | Perempuan:1.91,3376,0,,cocok,3376,0,,cocok
+SMA,11.17,Kabupaten Bener Meriah,2022,2022/2023,Genap,3.358,3358,Laki-laki:1.474 | Perempuan:1.884,3358,0,,cocok,3358,0,,cocok
+SMA,11.17,Kabupaten Bener Meriah,2023,2023/2024,Ganjil,3.756,3756,Laki-laki:1.715 | Perempuan:2.041,3756,0,,cocok,3756,0,,cocok
+SMA,11.17,Kabupaten Bener Meriah,2023,2023/2024,Genap,3.786,3786,Laki-laki:1.717 | Perempuan:2.069,3786,0,,cocok,3786,0,,cocok
+SMA,11.17,Kabupaten Bener Meriah,2024,2024/2025,Ganjil,4.235,4235,Laki-laki:1.913 | Perempuan:2.322,4235,0,,cocok,4235,0,,cocok
+SMA,11.18,Kabupaten Pidie Jaya,2019,2019/2020,Ganjil,3.315,3315,Laki-laki:1.458 | Perempuan:1.857,3315,0,,cocok,3315,0,,cocok
+SMA,11.18,Kabupaten Pidie Jaya,2019,2019/2020,Genap,3.309,3309,Laki-laki:1.453 | Perempuan:1.856,3309,0,,cocok,3309,0,,cocok
+SMA,11.18,Kabupaten Pidie Jaya,2020,2020/2021,Ganjil,3.43,3430,Laki-laki:1.562 | Perempuan:1.868,3430,0,,cocok,3430,0,,cocok
+SMA,11.18,Kabupaten Pidie Jaya,2020,2020/2021,Genap,2.39,2390,Laki-laki:1.111 | Perempuan:1.279,2390,0,,cocok,2390,0,,cocok
+SMA,11.18,Kabupaten Pidie Jaya,2021,2021/2022,Ganjil,3.463,3463,Laki-laki:1.602 | Perempuan:1.861,3463,0,,cocok,3463,0,,cocok
+SMA,11.18,Kabupaten Pidie Jaya,2021,2021/2022,Genap,3.44,3440,Laki-laki:1.579 | Perempuan:1.861,3440,0,,cocok,3440,0,,cocok
+SMA,11.18,Kabupaten Pidie Jaya,2022,2022/2023,Ganjil,3.598,3598,Laki-laki:1.657 | Perempuan:1.941,3598,0,,cocok,3598,0,,cocok
+SMA,11.18,Kabupaten Pidie Jaya,2022,2022/2023,Genap,3.571,3571,Laki-laki:1.629 | Perempuan:1.942,3571,0,,cocok,3571,0,,cocok
+SMA,11.18,Kabupaten Pidie Jaya,2023,2023/2024,Ganjil,3.732,3732,Laki-laki:1.659 | Perempuan:2.073,3732,0,,cocok,3732,0,,cocok
+SMA,11.18,Kabupaten Pidie Jaya,2023,2023/2024,Genap,3.724,3724,Laki-laki:1.643 | Perempuan:2.081,3724,0,,cocok,3724,0,,cocok
+SMA,11.18,Kabupaten Pidie Jaya,2024,2024/2025,Ganjil,3.799,3799,Laki-laki:1.686 | Perempuan:2.113,3799,0,,cocok,3799,0,,cocok
+SMA,11.71,Kota Banda Aceh,2019,2019/2020,Ganjil,9.35,9350,Laki-laki:4.67 | Perempuan:4.68,9350,0,,cocok,9350,0,,cocok
+SMA,11.71,Kota Banda Aceh,2019,2019/2020,Genap,9.308,9308,Laki-laki:4.703 | Perempuan:4.605,9308,0,,cocok,9308,0,,cocok
+SMA,11.71,Kota Banda Aceh,2020,2020/2021,Ganjil,9.061,9061,Laki-laki:4.633 | Perempuan:4.428,9061,0,,cocok,9061,0,,cocok
+SMA,11.71,Kota Banda Aceh,2020,2020/2021,Genap,5.929,5929,Laki-laki:3.082 | Perempuan:2.847,5929,0,,cocok,5929,0,,cocok
+SMA,11.71,Kota Banda Aceh,2021,2021/2022,Ganjil,9.372,9372,Laki-laki:4.768 | Perempuan:4.604,9372,0,,cocok,9372,0,,cocok
+SMA,11.71,Kota Banda Aceh,2021,2021/2022,Genap,9.428,9428,Laki-laki:4.774 | Perempuan:4.654,9428,0,,cocok,9428,0,,cocok
+SMA,11.71,Kota Banda Aceh,2022,2022/2023,Ganjil,10.197,10197,Laki-laki:5.066 | Perempuan:5.131,10197,0,,cocok,10197,0,,cocok
+SMA,11.71,Kota Banda Aceh,2022,2022/2023,Genap,10.215,10215,Laki-laki:5.056 | Perempuan:5.159,10215,0,,cocok,10215,0,,cocok
+SMA,11.71,Kota Banda Aceh,2023,2023/2024,Ganjil,11.199,11199,Laki-laki:5.511 | Perempuan:5.688,11199,0,,cocok,11199,0,,cocok
+SMA,11.71,Kota Banda Aceh,2023,2023/2024,Genap,11.237,11237,Laki-laki:5.534 | Perempuan:5.703,11237,0,,cocok,11237,0,,cocok
+SMA,11.71,Kota Banda Aceh,2024,2024/2025,Ganjil,11.599,11599,Laki-laki:5.692 | Perempuan:5.907,11599,0,,cocok,11599,0,,cocok
+SMA,11.72,Kota Sabang,2019,2019/2020,Ganjil,1.053,1053,Laki-laki:476 | Perempuan:577,1053,0,,cocok,1053,0,,cocok
+SMA,11.72,Kota Sabang,2019,2019/2020,Genap,1.062,1062,Laki-laki:478 | Perempuan:584,1062,0,,cocok,1062,0,,cocok
+SMA,11.72,Kota Sabang,2020,2020/2021,Ganjil,1.151,1151,Laki-laki:560 | Perempuan:591,1151,0,,cocok,1151,0,,cocok
+SMA,11.72,Kota Sabang,2020,2020/2021,Genap,820,820,Laki-laki:397 | Perempuan:423,820,0,,cocok,820,0,,cocok
+SMA,11.72,Kota Sabang,2021,2021/2022,Ganjil,1.2,1200,Laki-laki:584 | Perempuan:616,1200,0,,cocok,1200,0,,cocok
+SMA,11.72,Kota Sabang,2021,2021/2022,Genap,1.182,1182,Laki-laki:567 | Perempuan:615,1182,0,,cocok,1182,0,,cocok
+SMA,11.72,Kota Sabang,2022,2022/2023,Ganjil,1.2,1200,Laki-laki:570 | Perempuan:630,1200,0,,cocok,1200,0,,cocok
+SMA,11.72,Kota Sabang,2022,2022/2023,Genap,1.196,1196,Laki-laki:566 | Perempuan:630,1196,0,,cocok,1196,0,,cocok
+SMA,11.72,Kota Sabang,2023,2023/2024,Ganjil,1.222,1222,Laki-laki:581 | Perempuan:641,1222,0,,cocok,1222,0,,cocok
+SMA,11.72,Kota Sabang,2023,2023/2024,Genap,1.22,1220,Laki-laki:584 | Perempuan:636,1220,0,,cocok,1220,0,,cocok
+SMA,11.72,Kota Sabang,2024,2024/2025,Ganjil,1.247,1247,Laki-laki:592 | Perempuan:655,1247,0,,cocok,1247,0,,cocok
+SMA,11.73,Kota Lhokseumawe,2019,2019/2020,Ganjil,3.874,3874,Laki-laki:1.844 | Perempuan:2.03,3874,0,,cocok,3874,0,,cocok
+SMA,11.73,Kota Lhokseumawe,2019,2019/2020,Genap,3.906,3906,Laki-laki:1.862 | Perempuan:2.044,3906,0,,cocok,3906,0,,cocok
+SMA,11.73,Kota Lhokseumawe,2020,2020/2021,Ganjil,3.708,3708,Laki-laki:1.753 | Perempuan:1.955,3708,0,,cocok,3708,0,,cocok
+SMA,11.73,Kota Lhokseumawe,2020,2020/2021,Genap,2.45,2450,Laki-laki:1.147 | Perempuan:1.303,2450,0,,cocok,2450,0,,cocok
+SMA,11.73,Kota Lhokseumawe,2021,2021/2022,Ganjil,3.538,3538,Laki-laki:1.68 | Perempuan:1.858,3538,0,,cocok,3538,0,,cocok
+SMA,11.73,Kota Lhokseumawe,2021,2021/2022,Genap,3.576,3576,Laki-laki:1.694 | Perempuan:1.882,3576,0,,cocok,3576,0,,cocok
+SMA,11.73,Kota Lhokseumawe,2022,2022/2023,Ganjil,3.762,3762,Laki-laki:1.765 | Perempuan:1.997,3762,0,,cocok,3762,0,,cocok
+SMA,11.73,Kota Lhokseumawe,2022,2022/2023,Genap,3.794,3794,Laki-laki:1.785 | Perempuan:2.009,3794,0,,cocok,3794,0,,cocok
+SMA,11.73,Kota Lhokseumawe,2023,2023/2024,Ganjil,3.998,3998,Laki-laki:1.834 | Perempuan:2.164,3998,0,,cocok,3998,0,,cocok
+SMA,11.73,Kota Lhokseumawe,2023,2023/2024,Genap,4.011,4011,Laki-laki:1.832 | Perempuan:2.179,4011,0,,cocok,4011,0,,cocok
+SMA,11.73,Kota Lhokseumawe,2024,2024/2025,Ganjil,4.127,4127,Laki-laki:1.87 | Perempuan:2.257,4127,0,,cocok,4127,0,,cocok
+SMA,11.74,Kota Langsa,2019,2019/2020,Ganjil,3.639,3639,Laki-laki:1.945 | Perempuan:1.694,3639,0,,cocok,3639,0,,cocok
+SMA,11.74,Kota Langsa,2019,2019/2020,Genap,3.663,3663,Laki-laki:1.97 | Perempuan:1.693,3663,0,,cocok,3663,0,,cocok
+SMA,11.74,Kota Langsa,2020,2020/2021,Ganjil,3.589,3589,Laki-laki:1.896 | Perempuan:1.693,3589,0,,cocok,3589,0,,cocok
+SMA,11.74,Kota Langsa,2020,2020/2021,Genap,2.369,2369,Laki-laki:1.264 | Perempuan:1.105,2369,0,,cocok,2369,0,,cocok
+SMA,11.74,Kota Langsa,2021,2021/2022,Ganjil,3.71,3710,Laki-laki:1.892 | Perempuan:1.818,3710,0,,cocok,3710,0,,cocok
+SMA,11.74,Kota Langsa,2021,2021/2022,Genap,3.75,3750,Laki-laki:1.902 | Perempuan:1.848,3750,0,,cocok,3750,0,,cocok
+SMA,11.74,Kota Langsa,2022,2022/2023,Ganjil,4.139,4139,Laki-laki:2.091 | Perempuan:2.048,4139,0,,cocok,4139,0,,cocok
+SMA,11.74,Kota Langsa,2022,2022/2023,Genap,4.141,4141,Laki-laki:2.085 | Perempuan:2.056,4141,0,,cocok,4141,0,,cocok
+SMA,11.74,Kota Langsa,2023,2023/2024,Ganjil,4.332,4332,Laki-laki:2.192 | Perempuan:2.14,4332,0,,cocok,4332,0,,cocok
+SMA,11.74,Kota Langsa,2023,2023/2024,Genap,4.341,4341,Laki-laki:2.198 | Perempuan:2.143,4341,0,,cocok,4341,0,,cocok
+SMA,11.74,Kota Langsa,2024,2024/2025,Ganjil,4.399,4399,Laki-laki:2.231 | Perempuan:2.168,4399,0,,cocok,4399,0,,cocok
+SMA,11.75,Kota Subulussalam,2019,2019/2020,Ganjil,3.179,3179,Laki-laki:1.369 | Perempuan:1.81,3179,0,,cocok,3179,0,,cocok
+SMA,11.75,Kota Subulussalam,2019,2019/2020,Genap,3.199,3199,Laki-laki:1.401 | Perempuan:1.798,3199,0,,cocok,3199,0,,cocok
+SMA,11.75,Kota Subulussalam,2020,2020/2021,Ganjil,3.103,3103,Laki-laki:1.377 | Perempuan:1.726,3103,0,,cocok,3103,0,,cocok
+SMA,11.75,Kota Subulussalam,2020,2020/2021,Genap,1.986,1986,Laki-laki:918 | Perempuan:1.068,1986,0,,cocok,1986,0,,cocok
+SMA,11.75,Kota Subulussalam,2021,2021/2022,Ganjil,2.975,2975,Laki-laki:1.341 | Perempuan:1.634,2975,0,,cocok,2975,0,,cocok
+SMA,11.75,Kota Subulussalam,2021,2021/2022,Genap,2.934,2934,Laki-laki:1.325 | Perempuan:1.609,2934,0,,cocok,2934,0,,cocok
+SMA,11.75,Kota Subulussalam,2022,2022/2023,Ganjil,3.004,3004,Laki-laki:1.357 | Perempuan:1.647,3004,0,,cocok,3004,0,,cocok
+SMA,11.75,Kota Subulussalam,2022,2022/2023,Genap,2.95,2950,Laki-laki:1.321 | Perempuan:1.629,2950,0,,cocok,2950,0,,cocok
+SMA,11.75,Kota Subulussalam,2023,2023/2024,Ganjil,3.017,3017,Laki-laki:1.289 | Perempuan:1.728,3017,0,,cocok,3017,0,,cocok
+SMA,11.75,Kota Subulussalam,2023,2023/2024,Genap,2.993,2993,Laki-laki:1.276 | Perempuan:1.717,2993,0,,cocok,2993,0,,cocok
+SMA,11.75,Kota Subulussalam,2024,2024/2025,Ganjil,3.105,3105,Laki-laki:1.317 | Perempuan:1.788,3105,0,,cocok,3105,0,,cocok

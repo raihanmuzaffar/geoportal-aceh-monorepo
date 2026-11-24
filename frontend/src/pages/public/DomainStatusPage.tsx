@@ -1,8 +1,10 @@
+import { useEffect, useState } from 'react';
 import { Link, Navigate } from 'react-router-dom';
 import ButtonLink from '../../components/ui/ButtonLink';
 import Reveal from '../../components/ui/Reveal';
 import StatusTag from '../../components/ui/StatusTag';
 import { getPublicDomain } from '../../data/publicDomains';
+import api from '../../api/axios';
 
 type DomainStatusPageProps = {
   slug: string;
@@ -10,10 +12,66 @@ type DomainStatusPageProps = {
 
 export default function DomainStatusPage({ slug }: DomainStatusPageProps) {
   const domain = getPublicDomain(slug);
+  const [catalogStatus, setCatalogStatus] = useState<{
+    sectorStatus: 'ready' | 'not_ready';
+    description: string | null;
+    limitations: string[];
+  } | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+
+    async function loadCatalogStatus() {
+      try {
+        const response = await api.get(`/v1/ml/catalog/${slug}`);
+        const sector = response.data?.data;
+
+        if (!sector || cancelled) return;
+
+        const limitations = (sector.targets ?? [])
+          .flatMap((target: { limitations?: string[] | null }) =>
+            target.limitations ?? [],
+          )
+          .filter(Boolean);
+
+        setCatalogStatus({
+          sectorStatus: sector.status === 'ready' ? 'ready' : 'not_ready',
+          description: sector.description ?? null,
+          limitations,
+        });
+      } catch {
+        if (!cancelled) setCatalogStatus(null);
+      }
+    }
+
+    void loadCatalogStatus();
+    return () => {
+      cancelled = true;
+    };
+  }, [slug]);
 
   if (!domain) {
     return <Navigate to="/analitik" replace />;
   }
+
+  const liveStatus =
+    catalogStatus?.sectorStatus === 'ready'
+      ? 'available'
+      : catalogStatus?.sectorStatus === 'not_ready'
+        ? 'unavailable'
+        : domain.status;
+  const liveStatusLabel =
+    catalogStatus?.sectorStatus === 'ready'
+      ? 'Target ML siap, status model perlu diverifikasi'
+      : catalogStatus?.sectorStatus === 'not_ready'
+        ? 'Target dan model belum tersedia'
+        : domain.statusLabel;
+  const liveSummary = catalogStatus?.description ?? domain.summary;
+  const liveLimitations = catalogStatus?.limitations?.length
+    ? catalogStatus.limitations
+    : domain.limitation
+      ? [domain.limitation]
+      : [];
 
   return (
     <article className="container-content py-12 md:py-16 lg:py-24">
@@ -47,9 +105,9 @@ export default function DomainStatusPage({ slug }: DomainStatusPageProps) {
         <p className="text-sm font-semibold text-ink-2">Status data dan model</p>
         <h1 className="mt-3 text-3xl text-ink md:text-4xl">{domain.name}</h1>
         <div className="mt-5">
-          <StatusTag status={domain.status}>{domain.statusLabel}</StatusTag>
+          <StatusTag status={liveStatus}>{liveStatusLabel}</StatusTag>
         </div>
-        <p className="mt-5 text-lg text-ink-2">{domain.summary}</p>
+        <p className="mt-5 text-lg text-ink-2">{liveSummary}</p>
       </header>
 
       <Reveal className="mt-10 grid gap-8 border-t border-line pt-8 lg:grid-cols-12 lg:gap-12">
@@ -103,9 +161,11 @@ export default function DomainStatusPage({ slug }: DomainStatusPageProps) {
             Catatan
           </h2>
           <p className="mt-4 text-sm text-ink-2">{domain.sourceNote}</p>
-          {domain.limitation && (
-            <p className="mt-4 text-sm text-ink-2">{domain.limitation}</p>
-          )}
+          {liveLimitations.map((limitation) => (
+            <p key={limitation} className="mt-4 text-sm text-ink-2">
+              {limitation}
+            </p>
+          ))}
 
           <div className="mt-6">
             <ButtonLink to="/" variant="secondary">

@@ -5,6 +5,7 @@
 
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 
 describe('HTTP Status Code Contract Handling', () => {
   // Simulator for standard Geoportal API client response interceptor
@@ -161,5 +162,17 @@ describe('Authorization Header Injection', () => {
     const token = '123|abcdefgh123456';
     const headers = prepareRequestHeaders(token, true);
     assert.equal(headers['Authorization'], undefined);
+  });
+});
+
+describe('Population ML Endpoint Contract', () => {
+  test('frontend population prediction uses Laravel v1 prediction API', () => {
+    const source = readFileSync(
+      'src/services/kependudukanService.ts',
+      'utf8',
+    );
+
+    assert.doesNotMatch(source, /\/ml\/kependudukan\/predict/);
+    assert.match(source, /\/v1\/ml\/predictions/);
   });
 });

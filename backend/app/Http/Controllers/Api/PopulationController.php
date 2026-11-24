@@ -93,11 +93,17 @@ class PopulationController extends Controller
     private function rules(bool $required = true): array
     {
         $presence = $required ? ['required'] : ['sometimes', 'required'];
+        $optional = ['sometimes', 'nullable'];
 
         return [
             'kecamatan' => [...$presence, 'string', 'max:255'],
             'jumlah_penduduk' => [...$presence, 'integer', 'min:0'],
             'tahun' => [...$presence, 'integer', 'min:1', 'max:32767'],
+            'wilayah' => [...$optional, 'string', 'max:255'],
+            'laki_laki' => [...$optional, 'integer', 'min:0'],
+            'perempuan' => [...$optional, 'integer', 'min:0'],
+            'luas_km2' => [...$optional, 'numeric', 'min:0.01'],
+            'kepadatan' => [...$optional, 'integer', 'min:0'],
             'area.type' => [...$presence, 'in:MultiPolygon'],
             'area.coordinates' => [...$presence, 'array'],
             'area' => [
@@ -135,10 +141,20 @@ class PopulationController extends Controller
 
     private function populationData(Population $population): array
     {
+        $luasKm2 = $population->luas_km2
+            ? (float) $population->luas_km2
+            : null;
+
         return [
             'id' => $population->id,
+            'wilayah' => $population->wilayah,
             'kecamatan' => $population->kecamatan,
             'jumlah_penduduk' => $population->jumlah_penduduk,
+            'total_penduduk' => $population->jumlah_penduduk,
+            'laki_laki' => $population->laki_laki,
+            'perempuan' => $population->perempuan,
+            'luas_km2' => $luasKm2,
+            'kepadatan' => $population->kepadatan,
             'tahun' => $population->tahun,
             'area' => $population->area?->toGeoJsonArray(),
             'created_at' => $population->created_at,

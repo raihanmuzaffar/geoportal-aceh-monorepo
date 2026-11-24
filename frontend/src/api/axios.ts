@@ -2,9 +2,7 @@ import axios from 'axios';
 import { IS_DEMO_MODE } from '../config/appMode';
 
 const api = axios.create({
-  baseURL:
-    import.meta.env.VITE_API_BASE_URL ||
-    'http://localhost:8000/api',
+  baseURL: import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000/api',
   headers: {
     Accept: 'application/json',
     'Content-Type': 'application/json',
@@ -27,22 +25,26 @@ api.interceptors.request.use((config) => {
 api.interceptors.response.use(
   (response) => response,
   (error) => {
-    // Tangani respons 403 Forbidden dengan pesan yang jelas
-    if (error.response?.status === 403) {
-      const serverMessage = error.response?.data?.message;
-      const formattedMessage = serverMessage || 'Anda tidak memiliki hak akses untuk melakukan tindakan ini (403 Forbidden).';
-      if (error.response?.data) {
-        error.response.data.message = formattedMessage;
-      }
-      console.warn('[RBAC 403]', formattedMessage);
-    }
+    const status = error.response?.status;
+    const message = error.response?.data?.message;
 
-    // Tangani 401 Unauthorized (Sesi kedaluwarsa)
-    if (error.response?.status === 401) {
+    if (status === 401) {
+      // Hapus token yang ditolak backend.
       if (!IS_DEMO_MODE) {
         localStorage.removeItem('token');
       }
-      console.warn('[Auth 401] Sesi login telah berakhir.');
+
+      console.warn(
+        '[Auth 401]',
+        message || 'Autentikasi diperlukan atau sesi tidak lagi valid.'
+      );
+    }
+
+    if (status === 403) {
+      console.warn(
+        '[RBAC 403]',
+        message || 'Akses ditolak: Anda tidak memiliki izin untuk tindakan ini.'
+      );
     }
 
     return Promise.reject(error);

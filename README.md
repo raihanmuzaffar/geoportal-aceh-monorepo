@@ -48,7 +48,12 @@ cp .env.example .env
 
 # Copy Laravel env
 cp backend/.env.example backend/.env
+
+# Copy FastAPI ML Service env
+cp ml-service/.env.example ml-service/.env
 ```
+
+Configure `ML_SERVICE_API_KEY` with the same strong random value in both `backend/.env` and `ml-service/.env`. Generate it once and copy the same value to both files. Never commit the actual `.env` files.
 *(Windows PowerShell users: use `copy` instead of `cp`)*
 
 ### 4. Build and Run the Containers
@@ -79,7 +84,7 @@ Once everything is running, you can access the services at:
 | :--- | :--- | :--- |
 | **Frontend** | [http://localhost:5173](http://localhost:5173) | React application |
 | **Backend API** | [http://localhost:8000](http://localhost:8000) | Laravel API |
-| **ML Service Docs** | [http://localhost:8001/docs](http://localhost:8001/docs) | FastAPI Swagger UI |
+| **ML Service** | Internal Docker network only | FastAPI is not exposed directly to the host |
 
 ---
 

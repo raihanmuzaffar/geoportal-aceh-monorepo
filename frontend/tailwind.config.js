@@ -30,6 +30,34 @@ export default {
         },
         warning: 'var(--warning)',
         danger: 'var(--danger)',
+        navy: {
+          DEFAULT: 'var(--geo-navy)',
+          deep: 'var(--geo-navy-deep)',
+        },
+        azure: {
+          DEFAULT: 'var(--geo-blue)',
+          deep: 'var(--geo-blue-deep)',
+          soft: 'var(--geo-blue-soft)',
+        },
+        geoteal: {
+          DEFAULT: 'var(--geo-teal)',
+          light: 'var(--geo-teal-light)',
+          soft: 'var(--geo-teal-soft)',
+        },
+        shell: 'var(--geo-shell)',
+        geoink: {
+          DEFAULT: 'var(--geo-ink)',
+          muted: 'var(--geo-ink-muted)',
+        },
+        geoline: {
+          DEFAULT: 'var(--geo-line)',
+          strong: 'var(--geo-line-strong)',
+        },
+        geodanger: {
+          DEFAULT: 'var(--geo-danger)',
+          soft: 'var(--geo-danger-soft)',
+        },
+        geofocus: 'var(--geo-focus)',
       },
       fontFamily: {
         display: ['Newsreader', 'Georgia', 'serif'],
@@ -67,9 +95,11 @@ export default {
         lg: '4px',
         xl: '4px',
         '2xl': '4px',
+        geo: '8px',
       },
       boxShadow: {
         overlay: '0 1px 2px rgba(24,33,28,0.08), 0 8px 24px rgba(24,33,28,0.10)',
+        geo: 'var(--geo-shadow)',
       },
       transitionDuration: {
         120: '120ms',

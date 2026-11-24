@@ -37,6 +37,7 @@ return [
 
     'ml' => [
         'url' => env('ML_SERVICE_URL', 'http://ml-service:8001'),
+        'api_key' => env('ML_SERVICE_API_KEY'),
         'timeout' => (int) env('ML_SERVICE_TIMEOUT', 30),
     ],
 

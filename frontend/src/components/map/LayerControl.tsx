@@ -1,17 +1,18 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import {
-  SlidersHorizontal,
+  AlertTriangle,
+  BrainCircuit,
+  Check,
   ChevronDown,
   ChevronUp,
   GraduationCap,
   HeartPulse,
-  AlertTriangle,
-  Users,
-  Sprout,
+  Info,
+  Layers3,
   ShieldAlert,
-  BrainCircuit,
-  Eye,
-  Info
+  Sprout,
+  Users,
+  X,
 } from 'lucide-react';
 import type { LayerVisibilityState } from './types';
 
@@ -22,340 +23,293 @@ interface LayerControlProps {
   metadata?: Record<string, { isLive: boolean; source: string; count: number }>;
 }
 
+type LayerKey = keyof LayerVisibilityState;
+
+interface LayerItem {
+  key: LayerKey;
+  label: string;
+  metaKey?: string;
+  unit?: string;
+  icon: React.ComponentType<{ className?: string }>;
+}
+
+const layerGroups: Array<{ title: string; items: LayerItem[] }> = [
+  {
+    title: 'Titik fasilitas dan kejadian',
+    items: [
+      { key: 'schools', label: 'Sekolah dan perguruan tinggi', metaKey: 'schools', unit: 'titik', icon: GraduationCap },
+      { key: 'healthFacilities', label: 'Fasilitas kesehatan', metaKey: 'health', unit: 'faskes', icon: HeartPulse },
+      { key: 'disasterPoints', label: 'Titik kejadian bencana', metaKey: 'disasterPoints', unit: 'kejadian', icon: AlertTriangle },
+    ],
+  },
+  {
+    title: 'Poligon tematik',
+    items: [
+      { key: 'populationChoropleth', label: 'Kepadatan penduduk', metaKey: 'population', unit: 'wilayah', icon: Users },
+      { key: 'agricultureLands', label: 'Lahan pertanian', metaKey: 'agriculture', unit: 'area', icon: Sprout },
+      { key: 'disasterZones', label: 'Zona kerawanan bencana', metaKey: 'disasterZones', unit: 'zona', icon: ShieldAlert },
+    ],
+  },
+];
+
+const populationLegend = [
+  { color: '#800026', label: '> 1.000 jiwa/km²' },
+  { color: '#BD0026', label: '500–1.000' },
+  { color: '#E31A1C', label: '250–500' },
+  { color: '#FC4E2A', label: '100–250' },
+  { color: '#FEB24C', label: '≤ 100' },
+];
+
+const disasterLegend = [
+  { color: '#dc2626', label: 'Sangat tinggi' },
+  { color: '#ea580c', label: 'Tinggi' },
+  { color: '#facc15', label: 'Sedang' },
+  { color: '#84cc16', label: 'Rendah' },
+  { color: '#22c55e', label: 'Sangat rendah' },
+];
+
+const agricultureLegend = [
+  { color: '#10b981', label: 'Padi' },
+  { color: '#047857', label: 'Kelapa sawit' },
+  { color: '#854d0e', label: 'Kopi gayo' },
+  { color: '#a16207', label: 'Kakao' },
+  { color: '#eab308', label: 'Jagung' },
+  { color: '#065f46', label: 'Karet' },
+];
+
+function LegendGroup({ title, items }: { title: string; items: Array<{ color: string; label: string }> }) {
+  return (
+    <div className="border-t border-geoline py-3 first:border-0 first:pt-0">
+      <p className="text-xs font-semibold text-navy">{title}</p>
+      <ul className="mt-2 grid grid-cols-2 gap-x-3 gap-y-2">
+        {items.map((item) => (
+          <li key={item.label} className="flex items-center gap-2 text-xs text-geoink-muted">
+            <span
+              aria-hidden="true"
+              className="h-3 w-3 shrink-0 rounded-sm border border-geoline-strong"
+              style={{ backgroundColor: item.color }}
+            />
+            {item.label}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export const LayerControl: React.FC<LayerControlProps> = ({
   visibility,
   onToggleLayer,
   isLoading = false,
   metadata = {},
 }) => {
-  const [isExpanded, setIsExpanded] = useState(false);
-  const [showLegend, setShowLegend] = useState(false);
+  const [activePanel, setActivePanel] = useState<'layers' | 'legend' | null>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
+  const layersButtonRef = useRef<HTMLButtonElement>(null);
+  const legendButtonRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!activePanel) return;
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setActivePanel(null);
+        if (activePanel === 'layers') layersButtonRef.current?.focus();
+        else legendButtonRef.current?.focus();
+      }
+    };
+
+    const handlePointerDown = (event: MouseEvent) => {
+      if (!containerRef.current?.contains(event.target as Node)) {
+        setActivePanel(null);
+      }
+    };
+
+    document.addEventListener('keydown', handleKeyDown);
+    document.addEventListener('mousedown', handlePointerDown);
+    return () => {
+      document.removeEventListener('keydown', handleKeyDown);
+      document.removeEventListener('mousedown', handlePointerDown);
+    };
+  }, [activePanel]);
+
+  const close = (focus: 'layers' | 'legend') => {
+    setActivePanel(null);
+    if (focus === 'layers') layersButtonRef.current?.focus();
+    else legendButtonRef.current?.focus();
+  };
 
   return (
-    <div className="relative z-[1000] text-left">
-      {/* Trigger Button */}
-      <div className="flex items-center gap-1.5">
+    <div ref={containerRef} className="relative z-[1000]">
+      <div className="flex items-center gap-2">
         <button
+          ref={layersButtonRef}
           type="button"
-          onClick={() => setIsExpanded((prev) => !prev)}
-          className={`flex items-center gap-2 px-3 py-2 rounded-lg shadow-md border text-xs sm:text-sm font-medium transition-all ${
-            isExpanded
-              ? 'bg-emerald-600 text-white border-emerald-700'
-              : 'bg-white/95 backdrop-blur-sm text-slate-700 hover:text-slate-900 border-slate-200 hover:bg-slate-50'
+          onClick={() => setActivePanel((previous) => (previous === 'layers' ? null : 'layers'))}
+          aria-expanded={activePanel === 'layers'}
+          aria-controls="layer-panel"
+          title="Atur lapisan spasial"
+          className={`flex min-h-11 items-center gap-2 rounded-geo border px-3 text-xs font-medium shadow-sm sm:text-sm ${
+            activePanel === 'layers'
+              ? 'border-azure bg-azure text-white'
+              : 'border-geoline bg-white text-navy hover:bg-shell'
           }`}
-          title="Atur Layer & Tampilan Peta"
         >
-          <SlidersHorizontal className="w-4 h-4" />
-          <span>Layer Spasial</span>
-          {isExpanded ? (
-            <ChevronUp className="w-3.5 h-3.5 ml-1" />
+          <Layers3 className="h-4 w-4" aria-hidden="true" />
+          <span>Lapisan</span>
+          {activePanel === 'layers' ? (
+            <ChevronUp className="h-4 w-4" aria-hidden="true" />
           ) : (
-            <ChevronDown className="w-3.5 h-3.5 ml-1" />
+            <ChevronDown className="h-4 w-4" aria-hidden="true" />
           )}
         </button>
 
         <button
+          ref={legendButtonRef}
           type="button"
-          onClick={() => setShowLegend((prev) => !prev)}
-          className={`flex items-center gap-1.5 px-2.5 py-2 rounded-lg shadow-md border text-xs font-medium transition-all ${
-            showLegend
-              ? 'bg-blue-600 text-white border-blue-700'
-              : 'bg-white/95 backdrop-blur-sm text-slate-700 hover:text-slate-900 border-slate-200 hover:bg-slate-50'
+          onClick={() => setActivePanel((previous) => (previous === 'legend' ? null : 'legend'))}
+          aria-expanded={activePanel === 'legend'}
+          aria-controls="legend-panel"
+          title="Lihat legenda peta"
+          className={`flex min-h-11 items-center gap-2 rounded-geo border px-3 text-xs font-medium shadow-sm sm:text-sm ${
+            activePanel === 'legend'
+              ? 'border-azure bg-azure text-white'
+              : 'border-geoline bg-white text-navy hover:bg-shell'
           }`}
-          title="Lihat Legenda Peta"
         >
-          <Info className="w-3.5 h-3.5" />
+          <Info className="h-4 w-4" aria-hidden="true" />
           <span className="hidden sm:inline">Legenda</span>
         </button>
       </div>
 
-      {/* Main Panel Filter Layer */}
-      {isExpanded && (
-        <div className="absolute right-0 sm:left-0 sm:right-auto mt-2 w-72 sm:w-80 bg-white/95 backdrop-blur-md rounded-xl shadow-2xl border border-slate-200 p-4 z-[1010] animate-in fade-in slide-in-from-top-2 duration-150 max-h-[75vh] overflow-y-auto">
-          <div className="flex items-center justify-between pb-2 mb-3 border-b border-slate-200">
-            <h4 className="font-semibold text-slate-800 text-sm flex items-center gap-2">
-              <Eye className="w-4 h-4 text-emerald-600" /> Kontrol Layer Spasial
-            </h4>
-            {isLoading && (
-              <span className="text-[11px] text-amber-600 animate-pulse font-medium">
-                Memuat data...
-              </span>
-            )}
-          </div>
-
-          {/* Group 1: Marker Titik Fasilitas */}
-          <div className="mb-3">
-            <span className="text-[10px] font-bold text-slate-400 tracking-wider uppercase block mb-1.5">
-              Titik Fasilitas & Kejadian
-            </span>
-            <div className="space-y-1.5 pl-1">
-              <label className="flex items-center justify-between p-1.5 hover:bg-slate-100/70 rounded-lg cursor-pointer transition-colors text-xs text-slate-700">
-                <span className="flex items-center gap-2">
-                  <GraduationCap className="w-4 h-4 text-blue-600 shrink-0" />
-                  <span className="flex flex-col">
-                    <span>Pendidikan (Sekolah/PT)</span>
-                    {metadata['schools'] && (
-                      <span className="text-[10px] text-slate-400 font-normal flex items-center gap-1">
-                        <span className={`w-1.5 h-1.5 rounded-full ${metadata['schools'].isLive ? 'bg-emerald-500' : 'bg-slate-400'}`} />
-                        {metadata['schools'].count} titik &bull; {metadata['schools'].isLive ? 'API' : 'Katalog'}
-                      </span>
-                    )}
-                  </span>
-                </span>
-                <input
-                  type="checkbox"
-                  checked={visibility.schools}
-                  onChange={() => onToggleLayer('schools')}
-                  className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500 cursor-pointer"
-                />
-              </label>
-
-              <label className="flex items-center justify-between p-1.5 hover:bg-slate-100/70 rounded-lg cursor-pointer transition-colors text-xs text-slate-700">
-                <span className="flex items-center gap-2">
-                  <HeartPulse className="w-4 h-4 text-rose-600 shrink-0" />
-                  <span className="flex flex-col">
-                    <span>Kesehatan (RS/Puskesmas)</span>
-                    {metadata['health'] && (
-                      <span className="text-[10px] text-slate-400 font-normal flex items-center gap-1">
-                        <span className={`w-1.5 h-1.5 rounded-full ${metadata['health'].isLive ? 'bg-emerald-500' : 'bg-slate-400'}`} />
-                        {metadata['health'].count} faskes &bull; {metadata['health'].isLive ? 'API' : 'Katalog'}
-                      </span>
-                    )}
-                  </span>
-                </span>
-                <input
-                  type="checkbox"
-                  checked={visibility.healthFacilities}
-                  onChange={() => onToggleLayer('healthFacilities')}
-                  className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500 cursor-pointer"
-                />
-              </label>
-
-              <label className="flex items-center justify-between p-1.5 hover:bg-slate-100/70 rounded-lg cursor-pointer transition-colors text-xs text-slate-700">
-                <span className="flex items-center gap-2">
-                  <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
-                  <span className="flex flex-col">
-                    <span>Kejadian Bencana (Titik)</span>
-                    {metadata['disasterPoints'] && (
-                      <span className="text-[10px] text-slate-400 font-normal flex items-center gap-1">
-                        <span className={`w-1.5 h-1.5 rounded-full ${metadata['disasterPoints'].isLive ? 'bg-emerald-500' : 'bg-slate-400'}`} />
-                        {metadata['disasterPoints'].count} kejadian &bull; {metadata['disasterPoints'].isLive ? 'API' : 'Katalog'}
-                      </span>
-                    )}
-                  </span>
-                </span>
-                <input
-                  type="checkbox"
-                  checked={visibility.disasterPoints}
-                  onChange={() => onToggleLayer('disasterPoints')}
-                  className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500 cursor-pointer"
-                />
-              </label>
+      {activePanel === 'layers' ? (
+        <div
+          id="layer-panel"
+          className="absolute right-0 top-[calc(100%+8px)] max-h-[min(440px,62vh)] w-[min(340px,calc(100vw-32px))] overflow-y-auto rounded-geo border border-geoline bg-white shadow-geo"
+        >
+          <div className="sticky top-0 z-10 flex items-start justify-between gap-3 border-b border-geoline bg-white px-4 py-3">
+            <div>
+              <p className="text-sm font-semibold text-navy">Kontrol lapisan spasial</p>
+              <p className="mt-0.5 text-xs text-geoink-muted">
+                {isLoading ? 'Memuat data dari layanan.' : 'Pilih data yang ditampilkan.'}
+              </p>
             </div>
-          </div>
-
-          {/* Group 2: Poligon & Choropleth Wilayah */}
-          <div className="mb-3 pt-2 border-t border-slate-100">
-            <span className="text-[10px] font-bold text-slate-400 tracking-wider uppercase block mb-1.5">
-              Poligon Wilayah & Tematik
-            </span>
-            <div className="space-y-1.5 pl-1">
-              <label className="flex items-center justify-between p-1.5 hover:bg-slate-100/70 rounded-lg cursor-pointer transition-colors text-xs text-slate-700">
-                <span className="flex items-center gap-2">
-                  <Users className="w-4 h-4 text-indigo-600 shrink-0" />
-                  <span className="flex flex-col">
-                    <span>Kependudukan (Choropleth)</span>
-                    {metadata['population'] && (
-                      <span className="text-[10px] text-slate-400 font-normal flex items-center gap-1">
-                        <span className={`w-1.5 h-1.5 rounded-full ${metadata['population'].isLive ? 'bg-emerald-500' : 'bg-slate-400'}`} />
-                        {metadata['population'].count} wilayah &bull; {metadata['population'].isLive ? 'API' : 'Katalog'}
-                      </span>
-                    )}
-                  </span>
-                </span>
-                <input
-                  type="checkbox"
-                  checked={visibility.populationChoropleth}
-                  onChange={() => onToggleLayer('populationChoropleth')}
-                  className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500 cursor-pointer"
-                />
-              </label>
-
-              <label className="flex items-center justify-between p-1.5 hover:bg-slate-100/70 rounded-lg cursor-pointer transition-colors text-xs text-slate-700">
-                <span className="flex items-center gap-2">
-                  <Sprout className="w-4 h-4 text-emerald-600 shrink-0" />
-                  <span className="flex flex-col">
-                    <span>Lahan Pertanian</span>
-                    {metadata['agriculture'] && (
-                      <span className="text-[10px] text-slate-400 font-normal flex items-center gap-1">
-                        <span className={`w-1.5 h-1.5 rounded-full ${metadata['agriculture'].isLive ? 'bg-emerald-500' : 'bg-slate-400'}`} />
-                        {metadata['agriculture'].count} area &bull; {metadata['agriculture'].isLive ? 'API' : 'Katalog'}
-                      </span>
-                    )}
-                  </span>
-                </span>
-                <input
-                  type="checkbox"
-                  checked={visibility.agricultureLands}
-                  onChange={() => onToggleLayer('agricultureLands')}
-                  className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500 cursor-pointer"
-                />
-              </label>
-
-              <label className="flex items-center justify-between p-1.5 hover:bg-slate-100/70 rounded-lg cursor-pointer transition-colors text-xs text-slate-700">
-                <span className="flex items-center gap-2">
-                  <ShieldAlert className="w-4 h-4 text-red-600 shrink-0" />
-                  <span className="flex flex-col">
-                    <span>Zona Rawan Bencana</span>
-                    {metadata['disasterZones'] && (
-                      <span className="text-[10px] text-slate-400 font-normal flex items-center gap-1">
-                        <span className={`w-1.5 h-1.5 rounded-full ${metadata['disasterZones'].isLive ? 'bg-emerald-500' : 'bg-slate-400'}`} />
-                        {metadata['disasterZones'].count} zona &bull; {metadata['disasterZones'].isLive ? 'API' : 'Katalog'}
-                      </span>
-                    )}
-                  </span>
-                </span>
-                <input
-                  type="checkbox"
-                  checked={visibility.disasterZones}
-                  onChange={() => onToggleLayer('disasterZones')}
-                  className="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500 cursor-pointer"
-                />
-              </label>
-            </div>
-          </div>
-
-          {/* Group 3: Filter Khusus Machine Learning */}
-          <div className="pt-2 border-t border-slate-100 bg-purple-50/60 -mx-4 -mb-4 p-3 rounded-b-xl">
-            <span className="text-[10px] font-bold text-purple-700 tracking-wider uppercase block mb-1">
-              Mode Analisis Machine Learning
-            </span>
-            <label className="flex items-center justify-between cursor-pointer text-xs text-purple-900 font-medium">
-              <span className="flex items-center gap-2">
-                <BrainCircuit className="w-4 h-4 text-purple-600" />
-                <span>Hanya Tampilkan Prediksi ML</span>
-              </span>
-              <input
-                type="checkbox"
-                checked={visibility.showMlPredictionsOnly}
-                onChange={() => onToggleLayer('showMlPredictionsOnly')}
-                className="w-4 h-4 text-purple-600 rounded border-purple-300 focus:ring-purple-500 cursor-pointer"
-              />
-            </label>
-            <p className="text-[10px] text-purple-600/80 mt-1 pl-6">
-              Memfilter poligon zona rawan dan proyeksi berdasarkan model AI tervalidasi.
-            </p>
-          </div>
-        </div>
-      )}
-
-      {/* Panel Legenda */}
-      {showLegend && (
-        <div className="absolute right-0 sm:left-0 sm:right-auto mt-2 w-72 bg-white/95 backdrop-blur-md rounded-xl shadow-2xl border border-slate-200 p-3 z-[1010] animate-in fade-in slide-in-from-top-2 duration-150 text-xs">
-          <div className="flex items-center justify-between pb-1.5 mb-2 border-b border-slate-200 font-semibold text-slate-800">
-            <span>Legenda Peta Spasial</span>
             <button
-              onClick={() => setShowLegend(false)}
-              className="text-slate-400 hover:text-slate-600 text-xs px-1"
+              type="button"
+              onClick={() => close('layers')}
+              aria-label="Tutup panel lapisan"
+              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-geo text-geoink-muted hover:bg-shell"
             >
-              ✕
+              <X className="h-4 w-4" aria-hidden="true" />
             </button>
           </div>
 
-          {/* Legenda Kependudukan */}
-          {visibility.populationChoropleth && (
-            <div className="mb-2.5">
-              <span className="font-semibold text-slate-700 block mb-1 text-[11px]">
-                Kepadatan Penduduk (jiwa/km²)
-              </span>
-              <div className="grid grid-cols-2 gap-1 text-[10px] text-slate-600">
-                <div className="flex items-center gap-1.5">
-                  <span className="w-3.5 h-3.5 rounded-sm bg-[#800026] inline-block border border-black/10"></span>
-                  <span>&gt; 1.000 (Sangat Padat)</span>
+          <div className="space-y-4 p-4">
+            {layerGroups.map((group) => (
+              <fieldset key={group.title}>
+                <legend className="mb-2 text-xs font-semibold uppercase tracking-wide text-geoink-muted">
+                  {group.title}
+                </legend>
+                <div className="space-y-1">
+                  {group.items.map((item) => {
+                    const Icon = item.icon;
+                    const info = item.metaKey ? metadata[item.metaKey] : undefined;
+                    return (
+                      <label
+                        key={item.key}
+                        className="flex min-h-11 cursor-pointer items-center justify-between gap-3 rounded-geo px-2 py-2 hover:bg-shell"
+                      >
+                        <span className="flex min-w-0 items-start gap-2.5">
+                          <Icon className="mt-0.5 h-4 w-4 shrink-0 text-azure" aria-hidden="true" />
+                          <span className="min-w-0">
+                            <span className="block text-sm text-geoink">{item.label}</span>
+                            {info ? (
+                              <span className="mt-0.5 flex items-center gap-1.5 text-xs text-geoink-muted">
+                                <span
+                                  aria-hidden="true"
+                                  className={`h-1.5 w-1.5 rounded-full ${info.isLive ? 'bg-geoteal' : 'bg-geoline-strong'}`}
+                                />
+                                {info.count} {item.unit ?? 'objek'} · {info.isLive ? 'layanan API' : 'katalog lokal'}
+                              </span>
+                            ) : null}
+                          </span>
+                        </span>
+                        <input
+                          type="checkbox"
+                          checked={visibility[item.key]}
+                          onChange={() => onToggleLayer(item.key)}
+                          className="h-4 w-4 shrink-0 cursor-pointer rounded border-geoline-strong accent-azure"
+                        />
+                      </label>
+                    );
+                  })}
                 </div>
-                <div className="flex items-center gap-1.5">
-                  <span className="w-3.5 h-3.5 rounded-sm bg-[#BD0026] inline-block border border-black/10"></span>
-                  <span>500 - 1.000</span>
-                </div>
-                <div className="flex items-center gap-1.5">
-                  <span className="w-3.5 h-3.5 rounded-sm bg-[#E31A1C] inline-block border border-black/10"></span>
-                  <span>250 - 500</span>
-                </div>
-                <div className="flex items-center gap-1.5">
-                  <span className="w-3.5 h-3.5 rounded-sm bg-[#FC4E2A] inline-block border border-black/10"></span>
-                  <span>100 - 250</span>
-                </div>
-                <div className="flex items-center gap-1.5">
-                  <span className="w-3.5 h-3.5 rounded-sm bg-[#FEB24C] inline-block border border-black/10"></span>
-                  <span>&le; 100 (Jarang)</span>
-                </div>
-              </div>
-            </div>
-          )}
+              </fieldset>
+            ))}
 
-          {/* Legenda Kerawanan Bencana */}
-          {visibility.disasterZones && (
-            <div className="mb-2.5 pt-2 border-t border-slate-100">
-              <span className="font-semibold text-slate-700 block mb-1 text-[11px]">
-                Tingkat Kerawanan Bencana
-              </span>
-              <div className="flex flex-wrap gap-2 text-[10px] text-slate-600">
-                <div className="flex items-center gap-1">
-                  <span className="w-3 h-3 rounded-sm bg-red-600 inline-block"></span>
-                  <span>Tinggi</span>
-                </div>
-                <div className="flex items-center gap-1">
-                  <span className="w-3 h-3 rounded-sm bg-orange-500 inline-block"></span>
-                  <span>Sedang</span>
-                </div>
-                <div className="flex items-center gap-1">
-                  <span className="w-3 h-3 rounded-sm bg-lime-500 inline-block"></span>
-                  <span>Rendah</span>
-                </div>
-              </div>
+            <div className="rounded-geo border border-geoline bg-shell p-3">
+              <label className="flex cursor-pointer items-start justify-between gap-3">
+                <span className="flex items-start gap-2.5">
+                  <BrainCircuit className="mt-0.5 h-4 w-4 shrink-0 text-geofocus" aria-hidden="true" />
+                  <span>
+                    <span className="block text-sm font-medium text-navy">Hanya zona hasil model</span>
+                    <span className="mt-1 block text-xs leading-relaxed text-geoink-muted">
+                      Menyaring zona bertanda prediksi model. Nilai keyakinan tidak selalu tersedia.
+                    </span>
+                  </span>
+                </span>
+                <input
+                  type="checkbox"
+                  checked={visibility.showMlPredictionsOnly}
+                  onChange={() => onToggleLayer('showMlPredictionsOnly')}
+                  className="mt-0.5 h-4 w-4 shrink-0 cursor-pointer rounded border-geoline-strong accent-azure"
+                />
+              </label>
+              {visibility.showMlPredictionsOnly ? (
+                <p className="mt-2 flex items-center gap-1.5 border-t border-geoline pt-2 text-xs font-medium text-geofocus">
+                  <Check className="h-3.5 w-3.5" aria-hidden="true" />
+                  Filter prediksi aktif
+                </p>
+              ) : null}
             </div>
-          )}
-
-          {/* Legenda Komoditas Pertanian */}
-          {visibility.agricultureLands && (
-            <div className="pt-2 border-t border-slate-100">
-              <span className="font-semibold text-slate-700 block mb-1 text-[11px]">
-                Komoditas Pertanian
-              </span>
-              <div className="grid grid-cols-2 gap-1 text-[10px] text-slate-600">
-                <div className="flex items-center gap-1">
-                  <span className="w-3 h-3 rounded-sm bg-emerald-500 inline-block"></span>
-                  <span>Padi Sawah</span>
-                </div>
-                <div className="flex items-center gap-1">
-                  <span className="w-3 h-3 rounded-sm bg-amber-800 inline-block"></span>
-                  <span>Kopi Gayo</span>
-                </div>
-                <div className="flex items-center gap-1">
-                  <span className="w-3 h-3 rounded-sm bg-emerald-800 inline-block"></span>
-                  <span>Kelapa Sawit</span>
-                </div>
-                <div className="flex items-center gap-1">
-                  <span className="w-3 h-3 rounded-sm bg-yellow-500 inline-block"></span>
-                  <span>Jagung</span>
-                </div>
-              </div>
-            </div>
-          )}
-
-          {/* Jika tidak ada layer polygon yang aktif */}
-          {!visibility.populationChoropleth &&
-            !visibility.disasterZones &&
-            !visibility.agricultureLands && (
-              <p className="text-slate-400 italic text-[11px] py-1 text-center">
-                Aktifkan layer poligon untuk melihat legenda warna.
-              </p>
-            )}
+          </div>
         </div>
-      )}
+      ) : null}
+
+      {activePanel === 'legend' ? (
+        <div
+          id="legend-panel"
+          className="absolute right-0 top-[calc(100%+8px)] w-[min(320px,calc(100vw-32px))] rounded-geo border border-geoline bg-white p-4 shadow-geo"
+        >
+          <div className="flex items-start justify-between gap-3">
+            <div>
+              <p className="text-sm font-semibold text-navy">Legenda peta</p>
+              <p className="mt-0.5 text-xs text-geoink-muted">Warna mengikuti lapisan yang aktif.</p>
+            </div>
+            <button
+              type="button"
+              onClick={() => close('legend')}
+              aria-label="Tutup legenda"
+              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-geo text-geoink-muted hover:bg-shell"
+            >
+              <X className="h-4 w-4" aria-hidden="true" />
+            </button>
+          </div>
+
+          <div className="mt-3">
+            {visibility.populationChoropleth ? <LegendGroup title="Kepadatan penduduk" items={populationLegend} /> : null}
+            {visibility.disasterZones ? <LegendGroup title="Tingkat kerawanan bencana" items={disasterLegend} /> : null}
+            {visibility.agricultureLands ? <LegendGroup title="Komoditas pertanian" items={agricultureLegend} /> : null}
+            {!visibility.populationChoropleth && !visibility.disasterZones && !visibility.agricultureLands ? (
+              <p className="rounded-geo bg-shell px-3 py-2 text-xs text-geoink-muted">
+                Aktifkan lapisan poligon untuk melihat legenda warna.
+              </p>
+            ) : null}
+          </div>
+        </div>
+      ) : null}
     </div>
   );
 };
 
 export default LayerControl;
-

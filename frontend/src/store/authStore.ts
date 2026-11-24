@@ -131,7 +131,7 @@ export const useAuthStore = create<AuthState>((set, get) => ({
       // Login lokal hanya untuk demonstrasi UI.
       const normalizedEmail = email.toLowerCase().trim();
       const demoRole = normalizedEmail.includes('admin')
-        ? 'admin'
+        ? (normalizedEmail.includes('admin_ml') || normalizedEmail.includes('admin-ml') ? 'admin_ml' : 'admin')
         : normalizedEmail.includes('operator')
           ? 'operator'
           : normalizedEmail.includes('analis')

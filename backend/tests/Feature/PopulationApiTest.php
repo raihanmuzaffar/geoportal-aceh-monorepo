@@ -29,11 +29,17 @@ class PopulationApiTest extends TestCase
         parent::tearDown();
     }
 
-    public function test_authenticated_user_can_create_read_update_and_delete_population_geojson(): void
+    private function adminToken(string $name): string
     {
-        $token = User::factory()->create()
-            ->createToken('population-test')
-            ->plainTextToken;
+        $user = User::factory()->create();
+        $user->forceFill(['role' => 'admin'])->save();
+
+        return $user->createToken($name)->plainTextToken;
+    }
+
+    public function test_admin_can_create_read_update_and_delete_population_geojson(): void
+    {
+        $token = $this->adminToken('population-test');
 
         $area = $this->validMultiPolygon();
         $payload = [
@@ -80,9 +86,7 @@ class PopulationApiTest extends TestCase
 
     public function test_invalid_polygon_is_rejected(): void
     {
-        $token = User::factory()->create()
-            ->createToken('population-invalid-geometry-test')
-            ->plainTextToken;
+        $token = $this->adminToken('population-invalid-geometry-test');
 
         $invalidMultiPolygon = [
             'type' => 'MultiPolygon',

@@ -29,6 +29,7 @@ import KesehatanPage from './pages/domain/KesehatanPage';
 import PendidikanPage from './pages/domain/PendidikanPage';
 import PertanianPage from './pages/domain/PertanianPage';
 import KebencanaanPage from './pages/domain/KebencanaanPage';
+import MlManagementPage from './pages/MlManagementPage';
 
 function AuthLoading() {
   return (
@@ -151,6 +152,15 @@ export default function App() {
           <Route path="pendidikan" element={<PendidikanPage />} />
           <Route path="pertanian" element={<PertanianPage />} />
           <Route path="kebencanaan" element={<KebencanaanPage />} />
+          <Route
+            path="admin/ml"
+            element={
+              <ProtectedRoute allowedRoles={['admin_ml']}>
+                <MlManagementPage />
+              </ProtectedRoute>
+            }
+          />
+          <Route path="ml" element={<Navigate to="/admin/ml" replace />} />
           <Route path="403" element={<Forbidden403Page />} />
         </Route>
 
