@@ -1,6 +1,6 @@
 /**
- * Standard API and Domain Service Types
- * Geoportal Aceh Frontend Architecture
+- Standard API and Domain Service Types
+- Geoportal Aceh Frontend Architecture
  */
 
 export interface ApiResponse<T> {
@@ -99,14 +99,82 @@ export type CreatePertanianInput = Omit<PertanianItem, 'id' | 'produktivitas'> &
 // 5. Kebencanaan Domain
 // ==========================================
 export interface BencanaItem {
-  id: number;
-  jenis_bencana: 'Banjir Luapan' | 'Tanah Longsor' | 'Gempa Bumi' | 'Angin Puting Beliung' | 'Kebakaran Hutan';
+  id: number | string;
+
+  jenis_bencana:
+    | 'Banjir'
+    | 'Gempa'
+    | 'Longsor'
+    | 'Banjir Luapan'
+    | 'Tanah Longsor'
+    | 'Gempa Bumi'
+    | 'Angin Puting Beliung'
+    | 'Kebakaran Hutan';
+
   wilayah: string;
   lokasi_detail: string;
   tanggal_kejadian: string;
+
   tingkat_dampak: 'Tinggi' | 'Sedang' | 'Rendah';
-  warga_terdampak: number;
+
+  warga_terdampak: number; // Jumlah warga terdampak
+
+  korban_jiwa?: number; // Longsor: korban jiwa
+  kerugian_harta?: string; // Longsor: kerugian harta benda
+  jumlah_posko?: number; // Banjir & Longsor: posko pengungsian
+  jalur_evakuasi?: string; // Gempa & Longsor: jalur evakuasi
+
   status_penanganan: 'Tanggap Darurat' | 'Pemulihan' | 'Selesai';
 }
 
 export type CreateBencanaInput = Omit<BencanaItem, 'id'>;
+
+export interface BmkgWeatherSlot {
+  waktu_lokal: string;
+  suhu_c: number | null;
+  kelembapan_persen: number | null;
+  kondisi: string;
+  ikon_cuaca?: string | null;
+  kecepatan_angin_kmh?: number | null;
+  arah_angin?: string | null;
+}
+
+export interface BmkgForecastData {
+  lokasi: {
+    adm4: string;
+    provinsi?: string;
+    kotkab?: string;
+    kecamatan?: string;
+    desa?: string;
+    lat?: number;
+    lon?: number;
+  };
+  cuaca_saat_ini: BmkgWeatherSlot | null;
+  prakiraan_berikutnya: BmkgWeatherSlot[];
+}
+
+export interface BmkgEarlyWarningItem {
+  cap_code: string;
+  judul: string;
+  deskripsi: string;
+  wilayah_terdampak?: string;
+  berlaku_mulai?: string | null;
+  berakhir_pada?: string | null;
+  tautan_detail?: string | null;
+}
+
+export interface EvacuationFeatureItem {
+  id: number | string;
+  name: string;
+  disaster_type: 'Banjir' | 'Gempa' | 'Longsor';
+  feature_type: 'posko_pengungsian' | 'jalur_evakuasi';
+  capacity?: number | null;
+  status: string;
+  geometry: {
+    type: 'Point' | 'LineString';
+    coordinates: number[] | number[][];
+  } | null;
+  created_at?: string;
+}
+
+export type CreateEvacuationFeatureInput = Omit<EvacuationFeatureItem, 'id' | 'created_at'>;
