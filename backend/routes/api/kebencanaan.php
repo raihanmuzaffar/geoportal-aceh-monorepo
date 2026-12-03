@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Api\DisasterEvacuationController;
 use App\Http\Controllers\Api\DisasterIncidentController;
 use App\Http\Controllers\Api\DisasterRiskController;
 use App\Http\Controllers\Api\DisasterStatisticsController;
@@ -101,6 +102,36 @@ Route::prefix('zones')->name('zones.')->middleware('role:admin')->group(function
 
 /*
 |--------------------------------------------------------------------------
+| Disaster Evacuation Features (Posko Pengungsian & Jalur Evakuasi)
+|--------------------------------------------------------------------------
+*/
+
+Route::prefix('evacuation-features')->name('evacuation-features.')->group(function () {
+    Route::get('/', [DisasterEvacuationController::class, 'index'])->name('index');
+    Route::get('/geojson', [DisasterEvacuationController::class, 'geojson'])->name('geojson');
+    Route::get('/{feature}', [DisasterEvacuationController::class, 'show'])
+        ->whereNumber('feature')
+        ->name('show');
+});
+
+Route::prefix('evacuation-features')->name('evacuation-features.')->middleware('role:admin,operator')->group(function () {
+    Route::post('/', [DisasterEvacuationController::class, 'store'])->name('store');
+
+    Route::put('/{feature}', [DisasterEvacuationController::class, 'update'])
+        ->whereNumber('feature')
+        ->name('update');
+
+    Route::patch('/{feature}', [DisasterEvacuationController::class, 'update'])
+        ->whereNumber('feature')
+        ->name('patch');
+
+    Route::delete('/{feature}', [DisasterEvacuationController::class, 'destroy'])
+        ->whereNumber('feature')
+        ->name('destroy');
+});
+
+/*
+|--------------------------------------------------------------------------
 | Disaster Statistics
 |--------------------------------------------------------------------------
 */
@@ -113,6 +144,7 @@ Route::get('/statistics', [DisasterStatisticsController::class, 'index'])
 | Legacy Disaster Risks
 |--------------------------------------------------------------------------
 | Dipertahankan sementara. Controller mengembalikan HTTP 410.
+|--------------------------------------------------------------------------
 */
 
 Route::get('risks', [DisasterRiskController::class, 'index']);
@@ -127,10 +159,19 @@ Route::middleware('auth:sanctum')->group(function () {
 
 /*
 |--------------------------------------------------------------------------
-| Disaster Prediction
+| Disaster Prediction & BMKG Real-Time Integration
 |--------------------------------------------------------------------------
-| Hanya admin/operator. Model belum tersedia, sehingga tetap HTTP 501.
 */
 
+Route::prefix('bmkg')->name('bmkg.')->group(function () {
+    Route::get('/prakiraan-cuaca', [MlIntegrationController::class, 'bmkgForecast'])
+        ->name('forecast');
+    Route::get('/peringatan-dini', [MlIntegrationController::class, 'bmkgEarlyWarning'])
+        ->name('early-warning');
+    Route::get('/peringatan-dini/{capCode}', [MlIntegrationController::class, 'bmkgCapDetail'])
+        ->name('cap-detail');
+});
+
 Route::post('predict', [MlIntegrationController::class, 'predictDisaster'])
-    ->middleware('role:admin,operator');
+    ->middleware('role:admin,operator')
+    ->name('predict');

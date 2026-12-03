@@ -15,6 +15,12 @@ class DisasterPredictionApiTest extends TestCase
     {
         parent::setUp();
 
+        config([
+            'services.ml.url' => 'http://ml-service:8001',
+            'services.ml.api_key' => 'test-ml-api-key',
+            'services.ml.timeout' => 30,
+        ]);
+
         Schema::create('users', function (Blueprint $table) {
             $table->id();
             $table->string('name');
@@ -165,5 +171,49 @@ class DisasterPredictionApiTest extends TestCase
             ->assertJsonPath('status', 'error')
             ->assertJsonPath('code', 'ML_SERVICE_ERROR')
             ->assertJsonPath('data', null);
+    }
+
+    public function test_bmkg_forecast_endpoint_proxies_ml_service_response(): void
+    {
+        Http::fake([
+            'http://ml-service:8001/api/ml/kebencanaan/bmkg/prakiraan-cuaca*' => Http::response([
+                'status' => 'success',
+                'source' => 'BMKG Public Weather API',
+                'data' => [
+                    'lokasi' => [
+                        'adm4' => '11.71.01.2001',
+                        'desa' => 'Kampung Baru',
+                    ],
+                    'cuaca_saat_ini' => [
+                        'kondisi' => 'Cerah Berawan',
+                        'suhu_c' => 30,
+                    ],
+                ],
+            ], 200),
+        ]);
+
+        $this->withToken($this->authenticatedToken('user'))
+            ->getJson('/api/kebencanaan/bmkg/prakiraan-cuaca?adm4=11.71.01.2001')
+            ->assertOk()
+            ->assertJsonPath('status', 'success')
+            ->assertJsonPath('data.lokasi.adm4', '11.71.01.2001');
+    }
+
+    public function test_bmkg_early_warning_endpoint_proxies_ml_service_response(): void
+    {
+        Http::fake([
+            'http://ml-service:8001/api/ml/kebencanaan/bmkg/peringatan-dini*' => Http::response([
+                'status' => 'success',
+                'source' => 'BMKG Nowcast RSS (id)',
+                'total' => 0,
+                'data' => [],
+            ], 200),
+        ]);
+
+        $this->withToken($this->authenticatedToken('user'))
+            ->getJson('/api/kebencanaan/bmkg/peringatan-dini?wilayah=Aceh')
+            ->assertOk()
+            ->assertJsonPath('status', 'success')
+            ->assertJsonPath('total', 0);
     }
 }
