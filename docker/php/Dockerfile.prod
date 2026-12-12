@@ -1,0 +1,54 @@
+FROM php:8.4-fpm-bookworm
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    libpng-dev \
+    libonig-dev \
+    libxml2-dev \
+    libzip-dev \
+    libpq-dev \
+    zip \
+    unzip \
+    && docker-php-ext-install -j"$(nproc)" pdo pdo_pgsql pgsql mbstring exif pcntl bcmath gd zip opcache \
+    && printf "\n" | pecl install redis \
+    && docker-php-ext-enable redis \
+    && rm -rf /tmp/pear \
+    && apt-get clean && rm -rf /var/lib/apt/lists/*
+
+COPY --from=composer:2.8 /usr/bin/composer /usr/bin/composer
+
+WORKDIR /var/www/html
+
+COPY backend/composer.json backend/composer.lock ./
+RUN composer install \
+    --no-dev \
+    --no-interaction \
+    --no-progress \
+    --prefer-dist \
+    --no-scripts \
+    --optimize-autoloader
+
+COPY backend/ ./
+COPY docker/php/php.prod.ini /usr/local/etc/php/conf.d/zz-prod.ini
+COPY docker/php/healthcheck.php /usr/local/bin/php-fpm-healthcheck.php
+COPY docker/php/queue-healthcheck.php /usr/local/bin/queue-healthcheck.php
+COPY docker/php/entrypoint.sh /usr/local/bin/entrypoint.sh
+
+RUN mkdir -p \
+        storage/app/private \
+        storage/app/public \
+        storage/framework/cache/data \
+        storage/framework/sessions \
+        storage/framework/views \
+        storage/logs \
+        bootstrap/cache \
+    && ln -sfn ../storage/app/public public/storage \
+    && chmod +x /usr/local/bin/entrypoint.sh \
+    && chown -R www-data:www-data storage bootstrap/cache
+
+EXPOSE 9000
+
+HEALTHCHECK --interval=15s --timeout=5s --retries=5 --start-period=60s \
+    CMD ["php", "/usr/local/bin/php-fpm-healthcheck.php"]
+
+ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]
+CMD ["php-fpm"]

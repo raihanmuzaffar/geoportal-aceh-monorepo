@@ -1,0 +1,56 @@
+name: Staging images (GHCR)
+
+on:
+  push:
+    branches: [staging-deploy]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_OWNER: raihanmuzaffar
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - image: geoportal-php
+            context: .
+            file: docker/php/Dockerfile.prod
+            build_args: ""
+          - image: geoportal-nginx
+            context: .
+            file: docker/nginx/Dockerfile.prod
+            build_args: |
+              VITE_API_BASE_URL=/api
+              VITE_APP_MODE=production
+          - image: geoportal-ml
+            context: ./ml-service
+            file: Dockerfile
+            build_args: ""
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: docker/setup-buildx-action@v3
+
+      - uses: docker/login-action@v3
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: docker/build-push-action@v6
+        with:
+          context: ${{ matrix.context }}
+          file: ${{ matrix.file }}
+          build-args: ${{ matrix.build_args }}
+          push: true
+          tags: ${{ env.REGISTRY }}/${{ env.IMAGE_OWNER }}/${{ matrix.image }}:${{ github.sha }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max

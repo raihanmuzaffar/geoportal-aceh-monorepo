@@ -12,11 +12,13 @@ docs
 !frontend/.env.example
 !ml-service/.env.example
 frontend/dist
-backend/storage/logs
-backend/storage/framework/cache
-backend/storage/framework/sessions
-backend/storage/framework/views
+backend/storage
 backend/vendor
+backend/tests
+backend/AGENTS.md
+backend/phpunit.xml
+backend/database/*.sqlite
+backend/.phpunit.result.cache
 ml-service/data
 ml-service/artifacts
 **/.runtime_jobs
