@@ -1,0 +1,13 @@
+{
+    email {$ACME_EMAIL}
+}
+
+{$APP_DOMAIN} {
+    encode zstd gzip
+
+    log {
+        output stdout
+    }
+
+    reverse_proxy nginx:80
+}

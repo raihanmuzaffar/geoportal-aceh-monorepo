@@ -32,6 +32,7 @@ COPY docker/php/php.prod.ini /usr/local/etc/php/conf.d/zz-prod.ini
 COPY docker/php/healthcheck.php /usr/local/bin/php-fpm-healthcheck.php
 COPY docker/php/queue-healthcheck.php /usr/local/bin/queue-healthcheck.php
 COPY docker/php/entrypoint.sh /usr/local/bin/entrypoint.sh
+COPY docker/php/queue-entrypoint.sh /usr/local/bin/queue-entrypoint.sh
 
 RUN mkdir -p \
         storage/app/private \
@@ -42,7 +43,7 @@ RUN mkdir -p \
         storage/logs \
         bootstrap/cache \
     && ln -sfn ../storage/app/public public/storage \
-    && chmod +x /usr/local/bin/entrypoint.sh \
+    && chmod +x /usr/local/bin/entrypoint.sh /usr/local/bin/queue-entrypoint.sh \
     && chown -R www-data:www-data storage bootstrap/cache
 
 EXPOSE 9000

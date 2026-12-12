@@ -26,7 +26,7 @@ jobs:
             build_args: ""
           - image: geoportal-nginx
             context: .
-            file: docker/nginx/Dockerfile.prod
+            file: docker/nginx/Dockerfile.staging
             build_args: |
               VITE_API_BASE_URL=/api
               VITE_APP_MODE=production
