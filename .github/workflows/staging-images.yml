@@ -32,7 +32,7 @@ jobs:
               VITE_APP_MODE=production
           - image: geoportal-ml
             context: ./ml-service
-            file: Dockerfile
+            file: ./ml-service/Dockerfile
             build_args: ""
     steps:
       - uses: actions/checkout@v4
