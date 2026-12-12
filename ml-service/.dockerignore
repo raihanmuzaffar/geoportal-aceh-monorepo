@@ -1,0 +1,85 @@
+# Geoportal Aceh ml-service Docker build context exclusions
+# Tailored to ml-service/Dockerfile (COPY requirements.txt . and COPY . .)
+# and docker-compose.yml (build context ./ml-service, runtime mount ./ml-service:/app).
+
+# Secrets and local environment files (retain safe example template only)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+
+# Local virtual environments and Python/linter/test caches
+.venv
+.venv/**
+**/.venv
+venv
+venv/**
+**/venv
+env
+env/**
+__pycache__
+**/__pycache__
+**/__pycache__/**
+*.py[cod]
+**/*.py[cod]
+.pytest_cache
+.pytest_cache/**
+**/.pytest_cache
+.mypy_cache
+.mypy_cache/**
+**/.mypy_cache
+.ruff_cache
+.ruff_cache/**
+**/.ruff_cache
+.coverage
+.coverage.*
+htmlcov
+htmlcov/**
+*.egg-info
+**/*.egg-info
+
+# Version control, OS metadata, and editor temporary files
+.git
+.git/**
+.gitignore
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs, temporary files, and historical backup files
+*.log
+**/*.log
+*.tmp
+**/*.tmp
+*.temp
+**/*.temp
+*.bak
+**/*.bak
+*.backup-*
+**/*.backup-*
+
+# Local datasets, model artifacts, backups, runtime job files, and audit outputs
+# (supplied at runtime via ./ml-service:/app volume mount)
+artifacts
+artifacts/**
+data
+data/**
+reports
+reports/**
+
+# Non-runtime test suites, dev dependencies, offline scripts, and docs
+tests
+tests/**
+requirements-dev.txt
+training
+training/**
+consolidation
+consolidation/**
+*.md

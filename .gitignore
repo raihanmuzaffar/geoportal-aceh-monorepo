@@ -1,0 +1,80 @@
+# Environment
+.env
+.env.*
+!.env.example
+*.env
+**/.env
+**/.env.*
+!**/.env.example
+!.env.qa.example
+
+# Secrets / credentials
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+
+# Local data and backups
+backups/
+*.dump
+*.dump.*
+*.sql.gz
+*.bak
+*.backup*
+
+# Laravel
+backend/vendor/
+backend/storage/*.key
+backend/storage/logs/*.log
+backend/bootstrap/cache/*
+backend/node_modules/
+backend/public/hot
+backend/public/storage
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Python
+ml-service/__pycache__/
+ml-service/*.pyc
+ml-service/venv/
+ml-service/.venv/
+ml-service/*.joblib
+ml-service/**/*.joblib
+ml-service/**/*.pkl
+ml-service/**/*.h5
+ml-service/**/*.onnx
+ml-service/**/*.pt
+ml-service/**/*.pth
+ml-service/**/*.log
+ml-service/.pytest_cache/
+ml-service/artifacts/
+ml-service/data/raw/
+ml-service/data/processed/
+ml-service/data/consolidated/
+ml-service/data/artifacts/
+ml-service/reports/
+
+# Agent and evidence artifacts
+.agents/tasks/
+.devin/
+.freebuff/
+.opencode/node_modules/
+docs/evidence/
+
+# Docker
+postgres_data/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Python cache and test artifacts
+**/__pycache__/
+*.py[cod]
+.pytest_cache/

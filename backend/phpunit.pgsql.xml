@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true"
+>
+    <testsuites>
+        <testsuite name="Unit">
+            <directory>tests/Unit</directory>
+        </testsuite>
+        <testsuite name="PostGIS">
+            <file>tests/Feature/DatasetAndMlGovernanceSchemaTest.php</file>
+            <file>tests/Feature/HealthFacilityApiTest.php</file>
+            <file>tests/Feature/MlSectorCatalogTest.php</file>
+            <file>tests/Feature/PopulationApiTest.php</file>
+            <file>tests/Feature/PostgresPostgisIntegrationTest.php</file>
+            <file>tests/Feature/PublicHomeSummaryTest.php</file>
+            <file>tests/Feature/CriticalMlPipelineRemediationTest.php</file>
+            <file>tests/Feature/RemediationContractsTest.php</file>
+            <file>tests/Feature/StabilizationSecurityHardeningTest.php</file>
+            <file>tests/Feature/MasterRegionIntegrationTest.php</file>
+            <file>tests/Feature/SectorSupportingModulesTest.php</file>
+            <file>tests/Feature/SocialProtectionModulesTest.php</file>
+            <file>tests/Feature/ReconstructedMlWorkflowTest.php</file>
+            <file>tests/Feature/DatasetGovernanceWorkflowTest.php</file>
+            <file>tests/Feature/MlTrainingCenterWorkflowTest.php</file>
+            <file>tests/Feature/MlUnifiedModelGovernanceTest.php</file>
+            <file>tests/Feature/AdminDashboardMlMonitoringTest.php</file>
+            <file>tests/Feature/PublicationGovernancePublicWebGisTest.php</file>
+            <file>tests/Feature/AcademicPresentationE2EReadinessTest.php</file>
+            <file>tests/Feature/MlTrainingCenterFullstackTest.php</file>
+            <file>tests/Feature/OfficialDatasetProvenanceQualityTest.php</file>
+            <file>tests/Feature/SchemaReadinessTest.php</file>
+            <file>tests/Feature/AnnualMetricMlReadinessTest.php</file>
+            <file>tests/Feature/DatasetHeaderNormalizationTest.php</file>
+            <file>tests/Feature/SectorDatasetConsolidationTest.php</file>
+            <file>tests/Feature/OfficialDatasetAcquisitionPersistenceTest.php</file>
+            <file>tests/Feature/ReadinessContractTest.php</file>
+            <file>tests/Feature/AnnualMetricIngestionTest.php</file>
+            <file>tests/Feature/Stage7oMlCoreIntegrationTest.php</file>
+            <file>tests/Feature/Stage7pFullStackIntegrationTest.php</file>
+            <file>tests/Feature/SeederSafetyRemediationTest.php</file>
+            <file>tests/Feature/ReadOnlyDemoSideEffectAuditTest.php</file>
+            <file>tests/Feature/PreActivationSafetyGateTest.php</file>
+            <file>tests/Feature/Stage7r3AcceptanceVerificationTest.php</file>
+            <file>tests/Feature/Stage7r4TrainFromScratchE2ETest.php</file>
+        </testsuite>
+    </testsuites>
+    <source>
+        <include>
+            <directory>app</directory>
+        </include>
+    </source>
+    <php>
+        <env name="APP_ENV" value="testing" force="true"/>
+        <env name="APP_MAINTENANCE_DRIVER" value="file" force="true"/>
+        <env name="BCRYPT_ROUNDS" value="4" force="true"/>
+        <env name="BROADCAST_CONNECTION" value="null" force="true"/>
+        <env name="CACHE_STORE" value="array" force="true"/>
+        <env name="DB_CONNECTION" value="pgsql" force="true"/>
+        <env name="DB_HOST" value="db" force="true"/>
+        <env name="DB_PORT" value="5432" force="true"/>
+        <env name="DB_DATABASE" value="geoportal_test" force="true"/>
+        <env name="DB_URL" value="" force="true"/>
+        <env name="DB_READ_ONLY" value="false" force="true"/>
+        <env name="MAIL_MAILER" value="array" force="true"/>
+        <env name="QUEUE_CONNECTION" value="sync" force="true"/>
+        <env name="SESSION_DRIVER" value="array" force="true"/>
+        <env name="PULSE_ENABLED" value="false" force="true"/>
+        <env name="TELESCOPE_ENABLED" value="false" force="true"/>
+        <env name="NIGHTWATCH_ENABLED" value="false" force="true"/>
+    </php>
+</phpunit>
