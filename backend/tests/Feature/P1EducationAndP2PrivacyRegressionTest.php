@@ -37,6 +37,7 @@ class P1EducationAndP2PrivacyRegressionTest extends TestCase
 
         $dataset = Dataset::query()->create([
             'name' => 'Dataset Pendidikan Resmi',
+            'category' => 'pendidikan',
             'sector' => 'pendidikan',
             'sector_id' => $sector->id,
             'target_id' => $target->id,
@@ -84,6 +85,7 @@ class P1EducationAndP2PrivacyRegressionTest extends TestCase
 
         $dataset = Dataset::query()->create([
             'name' => 'Dataset Kependudukan',
+            'category' => 'kependudukan',
             'sector' => 'kependudukan',
             'sector_id' => $sector->id,
             'target_id' => $target->id,

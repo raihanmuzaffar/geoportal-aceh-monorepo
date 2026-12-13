@@ -74,6 +74,7 @@ class P0SecurityAndGovernanceRegressionTest extends TestCase
         );
         $dataset = Dataset::query()->create([
             'name' => 'BPS Kependudukan',
+            'category' => 'kependudukan',
             'sector' => 'kependudukan',
             'sector_id' => $sector->id,
             'target_id' => $target->id,
@@ -163,7 +164,7 @@ class P0SecurityAndGovernanceRegressionTest extends TestCase
             'nama_kantor' => 'Dinas Pertanian Aceh Selatan',
             'domain_sistem' => 'pertanian',
             'regency_id' => $this->regencyA->id,
-            'status_aktif' => 'aktif',
+            'status_aktif' => true,
         ]);
         AgencyMember::query()->create([
             'id_kantor' => $agencyA->id,
