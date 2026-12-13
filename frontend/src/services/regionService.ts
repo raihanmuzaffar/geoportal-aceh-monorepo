@@ -142,4 +142,43 @@ export const regionService = {
     });
     return Array.isArray(response.data?.data) ? response.data.data : [];
   },
+
+  async getRegenciesGeoJSON(
+    provinceCode = '11',
+    signal?: AbortSignal,
+  ): Promise<{
+    type: 'FeatureCollection';
+    features: Array<{
+      type: 'Feature';
+      geometry: { type: string; coordinates: unknown } | null;
+      properties: {
+        id?: number;
+        kode_kabupaten_kota?: string;
+        nama_kabupaten_kota?: string;
+        tipe_wilayah?: string;
+        kode_provinsi?: string;
+      };
+    }>;
+  }> {
+    if (IS_DEMO_MODE) {
+      return { type: 'FeatureCollection', features: [] };
+    }
+
+    const response = await api.get('/v1/regions/geojson', {
+      params: {
+        level: 'regencies',
+        province_code: provinceCode,
+        limit: 100,
+      },
+      signal,
+    });
+    const raw = response.data;
+    if (raw?.type !== 'FeatureCollection' || !Array.isArray(raw.features)) {
+      throw new Error('Format response GeoJSON batas kabupaten/kota dari API tidak valid.');
+    }
+    return {
+      type: 'FeatureCollection',
+      features: raw.features,
+    };
+  },
 };

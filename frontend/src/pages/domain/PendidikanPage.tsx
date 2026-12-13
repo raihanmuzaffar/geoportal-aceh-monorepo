@@ -4,6 +4,7 @@ import Modal from '../../components/ui/Modal';
 import CascadingRegionFilter from '../../components/ui/CascadingRegionFilter';
 import SectorMlPanel from '../../components/analytics/SectorMlPanel';
 import SectorReadinessPanel from '../../components/analytics/SectorReadinessPanel';
+import EducationAnalyticsDashboard from '../../components/analytics/education/EducationAnalyticsDashboard';
 import EducationLevelPanel from '../../components/domain/EducationLevelPanel';
 import {
   pendidikanService,
@@ -266,8 +267,20 @@ export default function PendidikanPage() {
     });
 
   return (
-    <div className="pd space-y-3">
+    <div className="pd space-y-4">
       <DashboardStyles />
+      <EducationAnalyticsDashboard
+        area="admin"
+        breadcrumbItems={[
+          { label: 'Dashboard', to: '/dashboard' },
+          { label: 'Pendidikan' },
+        ]}
+        schools={dataList}
+        regionFilter={regionFilter}
+        onRegionFilterChange={setRegionFilter}
+        onExportCsv={exportCsv}
+      />
+
       <PageHeader title="Data Satuan Pendidikan" onRefresh={loadData} isLoading={isLoading} onExport={can('export', 'pendidikan') ? exportCsv : undefined} />
 
       {fetchError && <ErrorState error={fetchError} onRetry={loadData} isRetrying={isLoading} />}

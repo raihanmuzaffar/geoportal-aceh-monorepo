@@ -11,6 +11,7 @@ import type {
 } from '../../../services/mlAdminService';
 import StatusBadge from './StatusBadge';
 import { WorkspaceEmptyState } from './WorkspaceStateNotice';
+import EducationAnalyticsDashboard from '../../analytics/education/EducationAnalyticsDashboard';
 import {
   CANONICAL_SECTORS,
   CANONICAL_TARGETS,
@@ -351,6 +352,17 @@ export default function SectorsModelsSection({
           )}
         </div>
       </section>
+
+      {sectorMeta.slug === 'pendidikan' ? (
+        <EducationAnalyticsDashboard
+          area="admin_ml"
+          breadcrumbItems={[
+            { label: 'Admin ML', to: '/admin/ml' },
+            { label: 'Sektor & Model', to: '/admin/ml/sectors' },
+            { label: 'Pendidikan' },
+          ]}
+        />
+      ) : null}
     </div>
   );
 }
