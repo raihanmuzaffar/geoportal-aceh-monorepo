@@ -18,6 +18,7 @@ use App\Models\Regency;
 use App\Models\User;
 use App\Services\MlPublicationGovernanceService;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 use Laravel\Sanctum\Sanctum;
@@ -74,6 +75,7 @@ class P0SecurityAndGovernanceRegressionTest extends TestCase
         );
         $dataset = Dataset::query()->create([
             'title' => 'BPS Kependudukan',
+            'original_name' => 'bps_kependudukan.csv',
             'category' => 'kependudukan',
             'sector' => 'kependudukan',
             'sector_id' => $sector->id,
@@ -190,6 +192,7 @@ class P0SecurityAndGovernanceRegressionTest extends TestCase
             'commodity' => 'Padi',
             'area_size' => 2.5,
             'regency_id' => $this->regencyB->id,
+            'location' => DB::raw("ST_GeomFromText('MULTIPOLYGON(((95.30 5.50, 95.32 5.50, 95.32 5.52, 95.30 5.52, 95.30 5.50)))', 4326)"),
         ]);
 
         // 1. Operator tanpa instansi aktif ditolak (403)
