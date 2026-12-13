@@ -40,6 +40,7 @@ import AsetKeluargaPage from './pages/domain/AsetKeluargaPage';
 import BantuanSosialPage from './pages/domain/BantuanSosialPage';
 import StatistikSosialPage from './pages/domain/StatistikSosialPage';
 import MlManagementPage from './pages/MlManagementPage';
+import AccountPage from './pages/AccountPage';
 
 function AuthLoading() {
   return (
@@ -262,6 +263,7 @@ export default function App() {
             }
           />
           <Route path="ml" element={<Navigate to="/admin/ml" replace />} />
+          <Route path="akun" element={<AccountPage />} />
           <Route path="403" element={<Forbidden403Page />} />
         </Route>
 

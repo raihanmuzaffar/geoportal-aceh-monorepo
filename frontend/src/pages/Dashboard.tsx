@@ -14,6 +14,7 @@ import { useDashboardStore, type DashboardStats } from '../store/dashboardStore'
 import { useRBAC } from '../utils/rbac';
 import { formatNullableNumber, sanitizeErrorMessage } from '../utils/formatters';
 import AdminMlMonitoringSection from '../components/dashboard/AdminMlMonitoringSection';
+import LatestPublishedMl from '../components/analytics/LatestPublishedMl';
 
 type Region = DashboardStats['distribusiWilayah'][number];
 
@@ -462,6 +463,8 @@ export default function Dashboard() {
       ) : null}
 
       <StatCards stats={stats} />
+
+      <LatestPublishedMl />
 
       <AdminMlMonitoringSection />
 

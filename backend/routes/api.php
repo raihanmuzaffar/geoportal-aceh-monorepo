@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Api\AccountController;
 use App\Http\Controllers\Api\AgriculturalLandController;
 use App\Http\Controllers\Api\AuditLogController;
 use App\Http\Controllers\Api\AuthController;
@@ -114,6 +115,12 @@ Route::middleware('auth:sanctum')->group(function () {
         Route::prefix('auth')->group(function () {
             Route::post('/logout', [AuthController::class, 'logout']);
             Route::get('/user', [AuthController::class, 'user']);
+        });
+
+        Route::prefix('account')->middleware('throttle:60,1')->group(function () {
+            Route::patch('/profile', [AccountController::class, 'updateProfile']);
+            Route::put('/password', [AccountController::class, 'updatePassword']);
+            Route::get('/activity', [AccountController::class, 'activity']);
         });
 
         Route::prefix('datasets')

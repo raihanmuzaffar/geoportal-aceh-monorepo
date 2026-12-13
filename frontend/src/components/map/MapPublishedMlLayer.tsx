@@ -11,9 +11,16 @@ import {
 } from './utils/geoHelpers';
 import type { PublicGisLayerItem } from '../../services/publicIntelligenceService';
 
+export interface PublishedMlFeatureDetail {
+  category: string;
+  title: string;
+  rows: Array<{ label: string; value: string }>;
+}
+
 interface MapPublishedMlLayerProps {
   layerMeta: PublicGisLayerItem;
   data: GeoJSONFeatureCollection;
+  onSelect?: (detail: PublishedMlFeatureDetail) => void;
 }
 
 const SECTOR_FILL_COLOR: Record<string, string> = {
@@ -35,6 +42,7 @@ function resolveClusterColor(clusterId: unknown): string {
 export const MapPublishedMlLayer: React.FC<MapPublishedMlLayerProps> = ({
   layerMeta,
   data,
+  onSelect,
 }) => {
   const map = useMap();
 
@@ -96,16 +104,16 @@ export const MapPublishedMlLayer: React.FC<MapPublishedMlLayerProps> = ({
       );
 
       const rows = [
-        { label: 'Sektor:', value: String(layerMeta.sector_name ?? layerMeta.sector) },
-        { label: 'Periode Data:', value: period },
-        { label: 'Hasil / Kategori:', value: valueDisplay },
-        { label: 'Algoritma:', value: algorithm },
-        { label: 'Sumber Data:', value: source },
+        { label: 'Sektor', value: String(layerMeta.sector_name ?? layerMeta.sector) },
+        { label: 'Periode Data', value: period },
+        { label: 'Hasil / Kategori', value: valueDisplay },
+        { label: 'Algoritma', value: algorithm },
+        { label: 'Sumber Data', value: source },
       ];
 
       if (props.cluster_interpretation || props.methodology_note || layerMeta.methodology) {
         rows.push({
-          label: 'Interpretasi:',
+          label: 'Interpretasi',
           value: String(props.cluster_interpretation || props.methodology_note || layerMeta.methodology),
         });
       }
@@ -135,6 +143,11 @@ export const MapPublishedMlLayer: React.FC<MapPublishedMlLayerProps> = ({
 
       layer.on({
         click: (event) => {
+          onSelect?.({
+            category: `ML · ${layerMeta.sector_name ?? layerMeta.sector}`,
+            title: regionName,
+            rows,
+          });
           const target = event.target as L.Polygon;
           if (target.getBounds) {
             map.fitBounds(target.getBounds(), { padding: [24, 24], maxZoom: 12 });
@@ -142,7 +155,7 @@ export const MapPublishedMlLayer: React.FC<MapPublishedMlLayerProps> = ({
         },
       });
     },
-    [layerMeta, map],
+    [layerMeta, map, onSelect],
   );
 
   const pointToLayer = useCallback(

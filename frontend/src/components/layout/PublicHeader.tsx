@@ -22,7 +22,7 @@ export default function PublicHeader() {
   const userRole = user?.role;
   const authDest = isAuthenticated
     ? normalizeRole(userRole) === 'user'
-      ? '/kependudukan'
+      ? '/akun'
       : '/dashboard'
     : '/login';
   const authLabel = isAuthenticated

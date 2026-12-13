@@ -25,6 +25,12 @@ interface LayerControlProps {
   publishedMlLayers?: PublicGisLayerItem[];
   activePublishedLayerIds?: string[];
   onTogglePublishedLayer?: (layerId: string) => void;
+  mlTargetFilter?: string;
+  mlPeriodFilter?: string;
+  mlTargetOptions?: string[];
+  mlPeriodOptions?: string[];
+  onMlTargetFilterChange?: (value: string) => void;
+  onMlPeriodFilterChange?: (value: string) => void;
 }
 
 type LayerKey = keyof LayerVisibilityState;
@@ -110,11 +116,21 @@ export const LayerControl: React.FC<LayerControlProps> = ({
   publishedMlLayers = [],
   activePublishedLayerIds = [],
   onTogglePublishedLayer,
+  mlTargetFilter = '',
+  mlPeriodFilter = '',
+  mlTargetOptions = [],
+  mlPeriodOptions = [],
+  onMlTargetFilterChange,
+  onMlPeriodFilterChange,
 }) => {
   const [activePanel, setActivePanel] = useState<'layers' | 'legend' | null>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const layersButtonRef = useRef<HTMLButtonElement>(null);
   const legendButtonRef = useRef<HTMLButtonElement>(null);
+  const mlFilterActive = Boolean(mlTargetFilter || mlPeriodFilter);
+  const hiddenActiveCount = activePublishedLayerIds.filter(
+    (id) => !publishedMlLayers.some((layer) => layer.id === id),
+  ).length;
 
   useEffect(() => {
     if (!activePanel) return;
@@ -259,9 +275,43 @@ export const LayerControl: React.FC<LayerControlProps> = ({
               <legend className="mb-2 text-xs font-semibold uppercase tracking-wide text-geoink-muted">
                 Layer analisis ML (PUBLISHED)
               </legend>
+              {mlTargetOptions.length > 0 || mlPeriodOptions.length > 1 ? (
+                <div className="mb-2 grid grid-cols-2 gap-2">
+                  <label className="block">
+                    <span className="mb-1 block text-[11px] font-medium text-geoink-muted">Target ML</span>
+                    <select
+                      aria-label="Filter target ML"
+                      value={mlTargetFilter}
+                      onChange={(event) => onMlTargetFilterChange?.(event.target.value)}
+                      className="min-h-9 w-full rounded-geo border border-geoline-strong bg-white px-2 text-xs text-geoink"
+                    >
+                      <option value="">Semua target</option>
+                      {mlTargetOptions.map((target) => (
+                        <option key={target} value={target}>{target}</option>
+                      ))}
+                    </select>
+                  </label>
+                  <label className="block">
+                    <span className="mb-1 block text-[11px] font-medium text-geoink-muted">Periode</span>
+                    <select
+                      aria-label="Filter periode ML"
+                      value={mlPeriodFilter}
+                      onChange={(event) => onMlPeriodFilterChange?.(event.target.value)}
+                      className="min-h-9 w-full rounded-geo border border-geoline-strong bg-white px-2 text-xs text-geoink"
+                    >
+                      <option value="">Semua periode</option>
+                      {mlPeriodOptions.map((period) => (
+                        <option key={period} value={period}>{period}</option>
+                      ))}
+                    </select>
+                  </label>
+                </div>
+              ) : null}
               {publishedMlLayers.length === 0 ? (
                 <p className="rounded-geo border border-geoline bg-shell px-3 py-2 text-xs text-geoink-muted">
-                  Belum ada layer analisis yang dipublikasikan.
+                  {mlFilterActive
+                    ? 'Tidak ada layer yang cocok dengan filter target/periode.'
+                    : 'Belum ada layer analisis yang dipublikasikan.'}
                 </p>
               ) : (
                 <div className="space-y-1">
@@ -292,6 +342,11 @@ export const LayerControl: React.FC<LayerControlProps> = ({
                   })}
                 </div>
               )}
+              {hiddenActiveCount > 0 ? (
+                <p role="status" className="mt-2 text-[11px] text-geoink-muted">
+                  {hiddenActiveCount} layer aktif sedang disembunyikan oleh filter.
+                </p>
+              ) : null}
             </fieldset>
 
             <div className="rounded-geo border border-geoline bg-shell p-3">

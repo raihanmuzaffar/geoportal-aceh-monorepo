@@ -18,10 +18,10 @@ Route::middleware('auth:sanctum')->group(function () {
 
     Route::prefix('services')->group(function () {
         Route::get('/', [HealthServiceController::class, 'index'])
-            ->middleware('role:admin,operator,analis,user');
+            ->middleware('role:admin,admin_ml,operator,analis,user');
         Route::get('/{service}', [HealthServiceController::class, 'show'])
             ->whereNumber('service')
-            ->middleware('role:admin,operator,analis,user');
+            ->middleware('role:admin,admin_ml,operator,analis,user');
 
         Route::middleware('role:admin,operator')->group(function () {
             Route::post('/', [HealthServiceController::class, 'store']);

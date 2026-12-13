@@ -49,6 +49,12 @@ services:
     image: ${REGISTRY}/geoportal-php:${IMAGE_TAG}
     environment:
       <<: *laravel-env
+      ADMIN_NAME: ${ADMIN_NAME}
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      ADMIN_ML_NAME: ${ADMIN_ML_NAME}
+      ADMIN_ML_EMAIL: ${ADMIN_ML_EMAIL}
+      ADMIN_ML_PASSWORD: ${ADMIN_ML_PASSWORD}
     volumes:
       - gpa_stg_storage:/var/www/html/storage
     networks:
@@ -82,7 +88,7 @@ services:
   queue:
     image: ${REGISTRY}/geoportal-php:${IMAGE_TAG}
     user: "33:33"
-    command: ["php", "artisan", "queue:work", "database", "--queue=predictions,training,default", "--sleep=3", "--tries=3", "--timeout=600"]
+    command: ["/usr/local/bin/queue-entrypoint.sh"]
     environment:
       <<: *laravel-env
     volumes:

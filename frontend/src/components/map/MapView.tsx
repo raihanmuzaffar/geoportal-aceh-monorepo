@@ -186,6 +186,8 @@ export const MapView: React.FC<MapViewProps> = ({
   const [viewportBbox, setViewportBbox] = useState<string | undefined>(undefined);
   const [publishedMlLayers, setPublishedMlLayers] = useState<PublicGisLayerItem[]>([]);
   const [activePublishedLayerIds, setActivePublishedLayerIds] = useState<string[]>([]);
+  const [mlTargetFilter, setMlTargetFilter] = useState('');
+  const [mlPeriodFilter, setMlPeriodFilter] = useState('');
   const [publishedGeoByLayerId, setPublishedGeoByLayerId] = useState<Record<string, GeoJSONFeatureCollection>>({});
   const [publishedLayerNotice, setPublishedLayerNotice] = useState<string | null>(null);
   const [selectedFeatureDetail, setSelectedFeatureDetail] = useState<{
@@ -285,6 +287,35 @@ export const MapView: React.FC<MapViewProps> = ({
 
     return () => controller.abort();
   }, [activePublishedLayerIds, publishedGeoByLayerId]);
+
+  const mlTargetOptions = useMemo(
+    () =>
+      Array.from(new Set(publishedMlLayers.map((layer) => layer.target).filter((target): target is string => Boolean(target))))
+        .sort((a, b) => a.localeCompare(b)),
+    [publishedMlLayers],
+  );
+
+  const mlPeriodOptions = useMemo(
+    () =>
+      Array.from(
+        new Set(
+          publishedMlLayers
+            .map((layer) => layer.data_period)
+            .filter((period): period is string => Boolean(period)),
+        ),
+      ).sort((a, b) => b.localeCompare(a)),
+    [publishedMlLayers],
+  );
+
+  const filteredPublishedMlLayers = useMemo(
+    () =>
+      publishedMlLayers.filter(
+        (layer) =>
+          (!mlTargetFilter || layer.target === mlTargetFilter) &&
+          (!mlPeriodFilter || layer.data_period === mlPeriodFilter),
+      ),
+    [publishedMlLayers, mlTargetFilter, mlPeriodFilter],
+  );
 
   const togglePublishedLayer = (layerId: string) => {
     setActivePublishedLayerIds((prev) =>
@@ -536,9 +567,15 @@ export const MapView: React.FC<MapViewProps> = ({
               onToggleLayer={toggleLayer}
               isLoading={isAnyLoading}
               metadata={metadata}
-              publishedMlLayers={publishedMlLayers}
+              publishedMlLayers={filteredPublishedMlLayers}
               activePublishedLayerIds={activePublishedLayerIds}
               onTogglePublishedLayer={togglePublishedLayer}
+              mlTargetFilter={mlTargetFilter}
+              mlPeriodFilter={mlPeriodFilter}
+              mlTargetOptions={mlTargetOptions}
+              mlPeriodOptions={mlPeriodOptions}
+              onMlTargetFilterChange={setMlTargetFilter}
+              onMlPeriodFilterChange={setMlPeriodFilter}
             />
             <button
               type="button"
@@ -739,13 +776,14 @@ export const MapView: React.FC<MapViewProps> = ({
               }}
             />
           ) : null}
-          {publishedMlLayers
+          {filteredPublishedMlLayers
             .filter((layerMeta) => activePublishedLayerIds.includes(layerMeta.id) && publishedGeoByLayerId[layerMeta.id])
             .map((layerMeta) => (
               <MapPublishedMlLayer
                 key={layerMeta.id}
                 layerMeta={layerMeta}
                 data={publishedGeoByLayerId[layerMeta.id]}
+                onSelect={setSelectedFeatureDetail}
               />
             ))}
         </MapContainer>

@@ -21,10 +21,10 @@ Route::middleware('auth:sanctum')->group(function () {
 
     Route::prefix('jenjang')->group(function () {
         Route::get('/', [EducationLevelController::class, 'index'])
-            ->middleware('role:admin,operator,analis,user');
+            ->middleware('role:admin,admin_ml,operator,analis,user');
         Route::get('/{level}', [EducationLevelController::class, 'show'])
             ->whereNumber('level')
-            ->middleware('role:admin,operator,analis,user');
+            ->middleware('role:admin,admin_ml,operator,analis,user');
 
         Route::middleware('role:admin')->group(function () {
             Route::post('/', [EducationLevelController::class, 'store']);

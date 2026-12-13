@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use App\Models\Dataset;
+use App\Models\DatasetValidationResult;
 use App\Models\DatasetVersion;
 use App\Models\MlModel;
 use App\Models\MlModelApproval;
@@ -15,6 +16,7 @@ use App\Services\DatasetValidationService;
 use App\Services\MlModelGovernanceService;
 use App\Services\MlService;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\Storage;
 use Laravel\Sanctum\Sanctum;
 use Mockery;
 use Tests\TestCase;
@@ -37,6 +39,8 @@ class P1EducationAndP2PrivacyRegressionTest extends TestCase
 
         $dataset = Dataset::query()->create([
             'title' => 'Dataset Pendidikan Resmi',
+            'source' => 'Kemendikbud / BPS',
+            'status' => 'approved',
             'original_name' => 'pendidikan_resmi.csv',
             'format' => 'csv',
             'disk' => 'local',
@@ -50,6 +54,9 @@ class P1EducationAndP2PrivacyRegressionTest extends TestCase
         ]);
         $version = DatasetVersion::query()->create([
             'dataset_id' => $dataset->id,
+            'sector_id' => $sector->id,
+            'target_id' => $target->id,
+            'task_type' => 'classification_or_regression',
             'version_number' => 1,
             'original_name' => 'pendidikan_resmi.csv',
             'format' => 'csv',
@@ -60,6 +67,16 @@ class P1EducationAndP2PrivacyRegressionTest extends TestCase
             'status' => 'approved',
             'dataset_classification' => 'OFFICIAL',
             'uploaded_by' => $actor->id,
+        ]);
+        DatasetValidationResult::query()->create([
+            'dataset_version_id' => $version->id,
+            'validator' => 'unified-ml-contract-validator',
+            'status' => 'passed',
+            'checked_rows' => 1,
+            'valid_rows' => 1,
+            'invalid_rows' => 0,
+            'started_at' => now()->subSeconds(2),
+            'finished_at' => now(),
         ]);
 
         $validationMock = Mockery::mock(DatasetValidationService::class);
@@ -79,6 +96,8 @@ class P1EducationAndP2PrivacyRegressionTest extends TestCase
 
     public function test_dataset_show_and_governance_mutations_do_not_expose_user_email(): void
     {
+        Storage::fake('local');
+
         $uploader = User::factory()->create(['role' => 'admin_ml', 'email' => 'uploader@example.test']);
         $approver = User::factory()->create(['role' => 'admin_ml', 'email' => 'approver@example.test']);
 
@@ -131,18 +150,38 @@ class P1EducationAndP2PrivacyRegressionTest extends TestCase
             'sector_id' => $sector->id,
             'target' => 'population_cluster',
             'target_id' => $target->id,
+            'task_type' => 'clustering',
             'name' => 'KMeans Kependudukan',
-            'algorithm' => 'KMeans',
+            'status' => 'active',
         ]);
+        $artifactPath = 'artifacts/kependudukan/v1.0.0.joblib';
+        Storage::disk('local')->put($artifactPath, 'fake-joblib-artifact');
+        $v1Checksum = hash('sha256', 'mv-1');
         $v1 = MlModelVersion::query()->create([
             'ml_model_id' => $model->id,
             'dataset_version_id' => $datasetVersion->id,
             'sector_id' => $sector->id,
             'target_id' => $target->id,
+            'task_type' => 'clustering',
             'version' => 'v1.0.0',
-            'status' => 'superseded',
+            'disk' => 'local',
+            'artifact_path' => $artifactPath,
+            'checksum' => $v1Checksum,
+            'framework' => 'scikit-learn',
+            'pipeline_version' => '2.1.0',
+            'algorithm' => 'K-Means',
+            'parameters' => ['n_clusters' => 3],
+            'metrics' => [
+                'silhouette_score' => 0.44,
+                'davies_bouldin_index' => 0.81,
+            ],
+            'evaluation_status' => 'passed',
+            'provenance' => [
+                'artifact_checksum' => $v1Checksum,
+                'dataset_checksum' => $datasetVersion->checksum,
+            ],
+            'status' => MlModelVersion::STATUS_SUPERSEDED,
             'is_active' => false,
-            'checksum' => hash('sha256', 'mv-1'),
             'created_by' => $uploader->id,
             'approved_by' => $approver->id,
         ]);

@@ -36,6 +36,7 @@ const navGroups: { label: string; items: NavItem[] }[] = [
     label: 'Menu utama',
     items: [
       { to: '/dashboard', label: 'Ringkasan', icon: LayoutDashboard, resource: 'dashboard' },
+      { to: '/akun', label: 'Akun Saya', icon: UserCheck },
       { to: '/', label: 'Portal publik', icon: Globe },
     ],
   },
@@ -78,6 +79,7 @@ const navGroups: { label: string; items: NavItem[] }[] = [
 
 const pageTitles: Record<string, string> = {
   '/dashboard': 'Ringkasan',
+  '/akun': 'Akun Saya',
   '/kependudukan': 'Kependudukan',
   '/kesehatan': 'Kesehatan',
   '/pendidikan': 'Pendidikan',
@@ -222,6 +224,7 @@ function ProfileMenu({ variant, onLogout }: { variant: 'sidebar' | 'topbar'; onL
           <p className="app-menu-role">
             Peran {badge.label}. {can('create') ? 'Dapat mengelola data.' : 'Akses hanya baca.'}
           </p>
+          <Link to="/akun" className="app-menu-action">Akun saya</Link>
           <Link to="/" className="app-menu-action">Kembali ke portal publik</Link>
           <button type="button" onClick={onLogout} className="app-menu-action" data-tone="danger">
             <LogOut aria-hidden="true" />
