@@ -76,6 +76,7 @@ class P0SecurityAndGovernanceRegressionTest extends TestCase
         $dataset = Dataset::query()->create([
             'title' => 'BPS Kependudukan',
             'original_name' => 'bps_kependudukan.csv',
+            'format' => 'csv',
             'category' => 'kependudukan',
             'sector' => 'kependudukan',
             'sector_id' => $sector->id,
