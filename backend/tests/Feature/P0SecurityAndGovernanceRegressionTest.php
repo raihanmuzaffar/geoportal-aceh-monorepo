@@ -73,7 +73,7 @@ class P0SecurityAndGovernanceRegressionTest extends TestCase
             ['name' => 'Klaster Kependudukan', 'task_type' => 'clustering', 'status' => 'ready']
         );
         $dataset = Dataset::query()->create([
-            'name' => 'BPS Kependudukan',
+            'title' => 'BPS Kependudukan',
             'category' => 'kependudukan',
             'sector' => 'kependudukan',
             'sector_id' => $sector->id,
@@ -169,6 +169,7 @@ class P0SecurityAndGovernanceRegressionTest extends TestCase
         AgencyMember::query()->create([
             'id_kantor' => $agencyA->id,
             'id_user' => $operatorA->id,
+            'jabatan' => 'Operator Data Pertanian',
             'status_keanggotaan' => 'aktif',
         ]);
 
