@@ -12,50 +12,57 @@ permissions:
 jobs:
   backend-tests:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgis/postgis:16-3.4
+        env:
+          POSTGRES_DB: geoportal_test
+          POSTGRES_USER: geoportal_test
+          POSTGRES_PASSWORD: geoportal_test_password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U geoportal_test -d geoportal_test"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=5
+
     steps:
       - uses: actions/checkout@v4
 
       - uses: shivammathur/setup-php@v2
         with:
           php-version: '8.4'
-          extensions: mbstring, openssl, pdo_sqlite, sqlite3, xml, ctype, json, tokenizer
+          extensions: mbstring, openssl, pdo_pgsql, pgsql, pdo_sqlite, sqlite3, xml, ctype, json, tokenizer
 
       - name: Install Composer dependencies
         working-directory: backend
         run: composer install --no-interaction --prefer-dist
 
+      - name: Verify PostgreSQL & PostGIS extension
+        env:
+          PGPASSWORD: geoportal_test_password
+        run: |
+          psql -h 127.0.0.1 -p 5432 -U geoportal_test -d geoportal_test -c "CREATE EXTENSION IF NOT EXISTS postgis;"
+          psql -h 127.0.0.1 -p 5432 -U geoportal_test -d geoportal_test -c "SELECT PostGIS_Version();"
+
       - name: Run P0 Regression Tests
         working-directory: backend
         env:
-          APP_ENV: testing
-          DB_CONNECTION: sqlite
-          DB_DATABASE: ':memory:'
-          CACHE_STORE: array
-          QUEUE_CONNECTION: sync
           APP_KEY: base64:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
-        run: php artisan test --filter=P0SecurityAndGovernanceRegressionTest
+        run: php artisan test -c phpunit.ci.xml --filter=P0SecurityAndGovernanceRegressionTest
 
       - name: Run P1/P2 Regression Tests
         working-directory: backend
         env:
-          APP_ENV: testing
-          DB_CONNECTION: sqlite
-          DB_DATABASE: ':memory:'
-          CACHE_STORE: array
-          QUEUE_CONNECTION: sync
           APP_KEY: base64:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
-        run: php artisan test --filter=P1EducationAndP2PrivacyRegressionTest
+        run: php artisan test -c phpunit.ci.xml --filter=P1EducationAndP2PrivacyRegressionTest
 
       - name: Run Full Backend Test Suite
         working-directory: backend
         env:
-          APP_ENV: testing
-          DB_CONNECTION: sqlite
-          DB_DATABASE: ':memory:'
-          CACHE_STORE: array
-          QUEUE_CONNECTION: sync
           APP_KEY: base64:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
-        run: php artisan test
+        run: php artisan test -c phpunit.ci.xml
 
   frontend-checks:
     runs-on: ubuntu-latest
