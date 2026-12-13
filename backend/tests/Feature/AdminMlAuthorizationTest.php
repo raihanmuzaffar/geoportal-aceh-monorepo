@@ -5,6 +5,7 @@ namespace Tests\Feature;
 use App\Models\User;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;
 use Tests\TestCase;
 
@@ -13,6 +14,11 @@ class AdminMlAuthorizationTest extends TestCase
     protected function setUp(): void
     {
         parent::setUp();
+
+        if (DB::connection()->getDriverName() === 'pgsql') {
+            DB::beginTransaction();
+            return;
+        }
 
         Schema::create('users', function (Blueprint $table) {
             $table->id();
@@ -128,6 +134,15 @@ class AdminMlAuthorizationTest extends TestCase
             $table->text('user_agent')->nullable();
             $table->timestamps();
         });
+    }
+
+    protected function tearDown(): void
+    {
+        if (DB::connection()->getDriverName() === 'pgsql' && DB::transactionLevel() > 0) {
+            DB::rollBack();
+        }
+
+        parent::tearDown();
     }
 
     private function tokenFor(string $role): string

@@ -18,6 +18,7 @@ use App\Services\MlPipelineRegistry;
 use App\Services\MlService;
 use Database\Seeders\MlSectorSeeder;
 use Illuminate\Contracts\Bus\Dispatcher;
+use Illuminate\Foundation\Testing\RefreshDatabaseState;
 use Illuminate\Http\Client\Request as ClientRequest;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Queue\MaxAttemptsExceededException;
@@ -695,6 +696,11 @@ PHP;
         $this->assertSame(1, MlTrainingRequest::query()->where('dataset_version_id', $versionId)->where('target_id', $target->id)->count());
         $this->assertSame(0, MlTrainingJob::query()->whereHas('trainingRequest', fn ($query) => $query->where('dataset_version_id', $versionId))->count());
         Http::assertNothingSent();
+
+        // Reset committed rows from concurrent child-process test cleanly without mutating audit_logs
+        Artisan::call('migrate:fresh', ['--force' => true]);
+        RefreshDatabaseState::$migrated = true;
+        DB::beginTransaction();
     }
 
     public function test_worker_rejects_deprecated_agriculture_target_before_fastapi_and_finalizes_timeout_failure(): void

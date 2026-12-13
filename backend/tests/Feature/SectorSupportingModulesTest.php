@@ -2,6 +2,7 @@
 
 namespace Tests\Feature;
 
+use App\Models\Agency;
 use App\Models\AgencyMember;
 use App\Models\AgriculturalLand;
 use App\Models\AuditLog;
@@ -388,6 +389,19 @@ class SectorSupportingModulesTest extends TestCase
 
         $admin = $this->authAs('admin');
         $operator = $this->authAs('operator');
+        $agency = Agency::query()->create([
+            'kode_kantor' => 'INST-PTN-' . $regency->id,
+            'nama_kantor' => 'Dinas Pertanian ' . $regency->nama_kabupaten_kota,
+            'regency_id' => $regency->id,
+            'status_aktif' => true,
+        ]);
+        AgencyMember::query()->create([
+            'id_kantor' => $agency->id,
+            'id_user' => $operator['user']->id,
+            'jabatan' => 'Operator Pertanian',
+            'status_keanggotaan' => 'aktif',
+            'is_primary' => true,
+        ]);
         $analis = $this->authAs('analis');
         $user = $this->authAs('user');
         $adminMl = $this->authAs('admin_ml');

@@ -4,6 +4,7 @@ namespace Tests\Feature;
 
 use App\Models\User;
 use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;
 use Tests\TestCase;
 
@@ -12,6 +13,11 @@ class DisasterApiContractTest extends TestCase
     protected function setUp(): void
     {
         parent::setUp();
+
+        if (DB::connection()->getDriverName() === 'pgsql') {
+            DB::beginTransaction();
+            return;
+        }
 
         Schema::create('users', function (Blueprint $table) {
             $table->id();
@@ -34,6 +40,15 @@ class DisasterApiContractTest extends TestCase
             $table->timestamp('expires_at')->nullable()->index();
             $table->timestamps();
         });
+    }
+
+    protected function tearDown(): void
+    {
+        if (DB::connection()->getDriverName() === 'pgsql' && DB::transactionLevel() > 0) {
+            DB::rollBack();
+        }
+
+        parent::tearDown();
     }
 
     private function authenticatedHeaders(string $role = 'user'): array

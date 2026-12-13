@@ -14,6 +14,7 @@ use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Http\Client\Request as ClientRequest;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Config;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Facades\Storage;
@@ -31,8 +32,21 @@ class AdminMlWorkflowTest extends TestCase
         Config::set('services.ml.timeout', 30);
         Http::preventStrayRequests();
 
-        $this->createGovernanceTables();
+        if (DB::connection()->getDriverName() === 'pgsql') {
+            DB::beginTransaction();
+        } else {
+            $this->createGovernanceTables();
+        }
         (new MlSectorSeeder)->run();
+    }
+
+    protected function tearDown(): void
+    {
+        if (DB::connection()->getDriverName() === 'pgsql' && DB::transactionLevel() > 0) {
+            DB::rollBack();
+        }
+
+        parent::tearDown();
     }
 
     private function createGovernanceTables(): void

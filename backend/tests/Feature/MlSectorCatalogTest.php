@@ -18,7 +18,17 @@ class MlSectorCatalogTest extends TestCase
             );
         }
 
+        DB::beginTransaction();
         $this->seed(MlSectorSeeder::class);
+    }
+
+    protected function tearDown(): void
+    {
+        if (DB::connection()->getDriverName() === 'pgsql' && DB::transactionLevel() > 0) {
+            DB::rollBack();
+        }
+
+        parent::tearDown();
     }
 
     public function test_catalog_lists_all_supported_sector_statuses(): void

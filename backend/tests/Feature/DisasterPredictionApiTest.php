@@ -5,6 +5,8 @@ namespace Tests\Feature;
 use App\Models\User;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Http\Client\Request as ClientRequest;
+use Illuminate\Support\Facades\Config;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Schema;
 use Tests\TestCase;
@@ -14,6 +16,14 @@ class DisasterPredictionApiTest extends TestCase
     protected function setUp(): void
     {
         parent::setUp();
+
+        Config::set('services.ml.url', 'http://ml-service:8001');
+        Config::set('services.ml.api_key', 'test-ml-secret');
+
+        if (DB::connection()->getDriverName() === 'pgsql') {
+            DB::beginTransaction();
+            return;
+        }
 
         Schema::create('users', function (Blueprint $table) {
             $table->id();
@@ -36,6 +46,15 @@ class DisasterPredictionApiTest extends TestCase
             $table->timestamp('expires_at')->nullable()->index();
             $table->timestamps();
         });
+    }
+
+    protected function tearDown(): void
+    {
+        if (DB::connection()->getDriverName() === 'pgsql' && DB::transactionLevel() > 0) {
+            DB::rollBack();
+        }
+
+        parent::tearDown();
     }
 
     private function authenticatedToken(string $role = 'operator'): string

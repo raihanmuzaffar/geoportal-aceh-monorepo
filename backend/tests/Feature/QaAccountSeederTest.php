@@ -6,6 +6,7 @@ use App\Models\User;
 use App\Support\QaEnvironmentGuard;
 use Database\Seeders\QaAccountSeeder;
 use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Schema;
 use RuntimeException;
@@ -22,9 +23,16 @@ class QaAccountSeederTest extends TestCase
         'user' => ['QA User', 'qa-user@example.invalid', 'UserPass123!', 'user'],
     ];
 
+    private string $originalDefaultConnection = 'sqlite';
+
     protected function setUp(): void
     {
         parent::setUp();
+
+        $this->originalDefaultConnection = (string) config('database.default', 'sqlite');
+        config()->set('database.default', 'sqlite');
+        config()->set('database.connections.sqlite.database', ':memory:');
+        DB::purge('sqlite');
 
         $this->app->detectEnvironment(static fn (): string => 'qa');
 
@@ -41,6 +49,14 @@ class QaAccountSeederTest extends TestCase
 
         config()->set('services.ml.enforce_maker_checker', true);
         $this->configureAccounts();
+    }
+
+    protected function tearDown(): void
+    {
+        DB::disconnect('sqlite');
+        config()->set('database.default', $this->originalDefaultConnection);
+
+        parent::tearDown();
     }
 
     private function configureAccounts(): void

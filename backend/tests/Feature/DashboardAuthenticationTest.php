@@ -14,6 +14,11 @@ class DashboardAuthenticationTest extends TestCase
     {
         parent::setUp();
 
+        if (DB::connection()->getDriverName() === 'pgsql') {
+            DB::beginTransaction();
+            return;
+        }
+
         Schema::create('users', function (Blueprint $table) {
             $table->id();
             $table->string('name');
@@ -49,6 +54,15 @@ class DashboardAuthenticationTest extends TestCase
             $table->string('name');
             $table->timestamps();
         });
+    }
+
+    protected function tearDown(): void
+    {
+        if (DB::connection()->getDriverName() === 'pgsql' && DB::transactionLevel() > 0) {
+            DB::rollBack();
+        }
+
+        parent::tearDown();
     }
 
     public function test_registration_creates_a_regular_user_by_default(): void
@@ -127,22 +141,29 @@ class DashboardAuthenticationTest extends TestCase
     {
         $user = User::factory()->create();
 
+        $isPgsql = DB::connection()->getDriverName() === 'pgsql';
         foreach (['Kecamatan A', 'Kecamatan B'] as $kecamatan) {
-            DB::table('populations')->insert([
+            DB::table('populations')->insert(array_merge([
                 'kecamatan' => $kecamatan,
                 'jumlah_penduduk' => 1000,
                 'tahun' => 2026,
                 'created_at' => now(),
                 'updated_at' => now(),
-            ]);
+            ], $isPgsql ? [
+                'area' => DB::raw("ST_GeomFromText('MULTIPOLYGON(((95.31 5.54,95.33 5.54,95.33 5.56,95.31 5.56,95.31 5.54)))', 4326)"),
+            ] : []));
         }
 
         foreach (['RS', 'Puskesmas', 'Klinik'] as $name) {
-            DB::table('health_facilities')->insert([
+            DB::table('health_facilities')->insert(array_merge([
                 'name' => $name,
                 'created_at' => now(),
                 'updated_at' => now(),
-            ]);
+            ], $isPgsql ? [
+                'type' => $name,
+                'address' => 'Jl. Teuku Nyak Arief, Banda Aceh',
+                'location' => DB::raw("ST_GeomFromText('POINT(95.3238 5.5483)', 4326)"),
+            ] : []));
         }
 
         $token = $user->createToken('dashboard-test')->plainTextToken;
@@ -155,17 +176,26 @@ class DashboardAuthenticationTest extends TestCase
             ->assertJsonPath('data.total_pengguna', 1)
             ->assertJsonPath('data.total_penduduk', 2000)
             ->assertJsonPath('data.total_faskes', 3)
-            ->assertJsonPath('data.total_sekolah', null)
-            ->assertJsonPath('data.total_pertanian_ha', null)
-            ->assertJsonPath('data.total_bencana', null)
+            ->assertJsonPath('data.total_sekolah', $isPgsql ? 0 : null)
+            ->assertJsonPath('data.total_pertanian_ha', $isPgsql ? 0 : null)
+            ->assertJsonPath('data.total_bencana', $isPgsql ? 0 : null)
             ->assertJsonPath('data.total_layer_spasial', null)
             ->assertJsonPath('data.distribusi_wilayah', [])
-            ->assertJsonPath('meta.available_fields', [
+            ->assertJsonPath('meta.available_fields', $isPgsql ? [
+                'total_pengguna',
+                'total_penduduk',
+                'total_faskes',
+                'total_sekolah',
+                'total_pertanian_ha',
+                'total_bencana',
+            ] : [
                 'total_pengguna',
                 'total_penduduk',
                 'total_faskes',
             ])
-            ->assertJsonPath('meta.unavailable_fields', [
+            ->assertJsonPath('meta.unavailable_fields', $isPgsql ? [
+                'total_layer_spasial',
+            ] : [
                 'total_sekolah',
                 'total_pertanian_ha',
                 'total_bencana',

@@ -9,6 +9,7 @@ use Database\Seeders\MlSectorSeeder;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Config;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Facades\Storage;
@@ -25,7 +26,11 @@ class MultiSectorMlWorkflowTest extends TestCase
         Config::set('services.ml.api_key', 'test-ml-secret');
         Config::set('services.ml.timeout', 30);
 
-        $this->createSchema();
+        if (DB::connection()->getDriverName() === 'pgsql') {
+            DB::beginTransaction();
+        } else {
+            $this->createSchema();
+        }
         (new MlSectorSeeder)->run();
 
         $kesehatan = MlSector::query()->where('slug', 'kesehatan')->firstOrFail();
@@ -50,6 +55,15 @@ class MultiSectorMlWorkflowTest extends TestCase
                 'metadata' => ['legacy' => true],
             ],
         );
+    }
+
+    protected function tearDown(): void
+    {
+        if (DB::connection()->getDriverName() === 'pgsql' && DB::transactionLevel() > 0) {
+            DB::rollBack();
+        }
+
+        parent::tearDown();
     }
 
     private function createSchema(): void
