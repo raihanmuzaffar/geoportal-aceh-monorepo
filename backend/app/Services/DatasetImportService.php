@@ -274,7 +274,7 @@ class DatasetImportService
         try {
             $readResult = $this->validationService->normalizeRowsForVersion(
                 $version,
-                'student_distribution_cluster',
+                'education_indicator_rf',
             );
             $rows = $readResult['rows'];
             if ($rows === []) {
@@ -325,7 +325,7 @@ class DatasetImportService
             $target = $sector
                 ? MlTarget::query()
                     ->where('sector_id', $sector->id)
-                    ->where('slug', 'student_distribution_cluster')
+                    ->where('slug', 'education_indicator_rf')
                     ->first()
                 : null;
             $activeModel = $sector && $target

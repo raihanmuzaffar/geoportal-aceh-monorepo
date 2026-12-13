@@ -457,7 +457,7 @@ class MlPublicationGovernanceService
                     'publication_id' => $locked->id,
                     'action' => MlPublicationApproval::ACTION_APPROVE,
                     'status' => 'approved',
-                    'requested_by' => $origin ?? $actor->id,
+                    'requested_by' => $locked->submitted_by ?? $locked->created_by ?? $actor->id,
                     'decided_by' => $actor->id,
                     'reason' => $reason ?: 'Disetujui untuk antrean publikasi resmi.',
                     'eligibility_snapshot' => [

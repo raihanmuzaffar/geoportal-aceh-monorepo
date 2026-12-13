@@ -32,7 +32,8 @@ class FarmerController extends Controller
     private function applyScopedOperatorFilter(Builder $query, Request $request): void
     {
         $user = $request->user();
-        if ($user && $user->role === 'operator' && $this->scopeService->activeOperatorRegionScopes($user)->isNotEmpty()) {
+        if ($user && $user->role === 'operator') {
+            $this->scopeService->assertHasActiveOperatorScope($user);
             $this->scopeService->applyQueryRegionScope($query, $user);
         }
     }
@@ -40,8 +41,29 @@ class FarmerController extends Controller
     private function assertScopedOperatorRegion(Request $request, ?int $regencyId, ?int $districtId = null, ?int $villageId = null): void
     {
         $user = $request->user();
-        if ($user && $user->role === 'operator' && $this->scopeService->activeOperatorRegionScopes($user)->isNotEmpty()) {
+        if ($user && $user->role === 'operator') {
+            $this->scopeService->assertHasActiveOperatorScope($user);
             $this->scopeService->assertRegionInScope($user, $regencyId, $districtId, $villageId);
+        }
+    }
+
+    /**
+     * @param  array<int, int>  $landIds
+     */
+    private function assertScopedOperatorLands(Request $request, array $landIds): void
+    {
+        $user = $request->user();
+        if (! $user || $user->role !== 'operator' || $landIds === []) {
+            return;
+        }
+
+        $this->scopeService->assertHasActiveOperatorScope($user);
+        $lands = AgriculturalLand::query()
+            ->whereIn('id', $landIds)
+            ->get(['id', 'regency_id', 'district_id', 'village_id']);
+
+        foreach ($lands as $land) {
+            $this->scopeService->assertRegionInScope($user, $land->regency_id, $land->district_id, $land->village_id);
         }
     }
 
@@ -221,6 +243,9 @@ class FarmerController extends Controller
 
         $validated = $this->mergeResolvedRegionColumns($validated);
         $this->assertScopedOperatorRegion($request, $validated['regency_id'] ?? null, $validated['district_id'] ?? null, $validated['village_id'] ?? null);
+        if ($landIds !== null && $landIds !== []) {
+            $this->assertScopedOperatorLands($request, $landIds);
+        }
         $validated['status'] = $validated['status'] ?? 'aktif';
 
         $farmer = DB::transaction(function () use ($request, $validated, $landIds): Farmer {
@@ -266,6 +291,9 @@ class FarmerController extends Controller
 
         $validated = $this->mergeResolvedRegionColumns($validated, $farmer);
         $this->assertScopedOperatorRegion($request, $validated['regency_id'] ?? $farmer->regency_id, $validated['district_id'] ?? $farmer->district_id, $validated['village_id'] ?? $farmer->village_id);
+        if ($landIds !== null && $landIds !== []) {
+            $this->assertScopedOperatorLands($request, $landIds);
+        }
 
         $updated = DB::transaction(function () use ($request, $farmer, $validated, $landIds): Farmer {
             $before = $this->snapshotSectorAttributes($farmer);

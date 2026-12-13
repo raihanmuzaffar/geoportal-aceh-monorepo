@@ -659,7 +659,7 @@ class MlModelGovernanceService
                     request: $request,
                 );
 
-                return $lockedApproval->refresh()->load(['modelVersion.datasetVersion.dataset', 'requester', 'decider']);
+                return $lockedApproval->refresh()->load(['modelVersion.datasetVersion.dataset', 'requester:id,name,role', 'decider:id,name,role']);
             });
         } catch (GovernanceException $exception) {
             throw $exception;
@@ -786,7 +786,7 @@ class MlModelGovernanceService
                 request: $request,
             );
 
-            return $lockedApproval->refresh()->load(['modelVersion', 'requester', 'decider']);
+            return $lockedApproval->refresh()->load(['modelVersion', 'requester:id,name,role', 'decider:id,name,role']);
         });
     }
 
@@ -908,7 +908,7 @@ class MlModelGovernanceService
                 request: $request,
             );
 
-            return $approval->load(['modelVersion', 'requester']);
+            return $approval->load(['modelVersion', 'requester:id,name,role']);
         });
     }
 

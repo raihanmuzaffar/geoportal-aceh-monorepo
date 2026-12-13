@@ -780,7 +780,7 @@ class DatasetController extends Controller
             'status' => 'success',
             'message' => 'Detail dataset berhasil diambil.',
             'data' => $dataset->load([
-                'uploader',
+                'uploader:id,name,role',
                 'versions.validations',
                 'versions.imports',
             ]),

@@ -605,7 +605,7 @@ export type Dataset = {
     [key: string]: unknown;
   } | null;
   created_at?: string;
-  uploader?: { id: number; name: string; email: string } | null;
+  uploader?: { id: number; name: string; role?: string } | null;
   versions?: DatasetVersion[];
 };
 
@@ -903,8 +903,8 @@ export type ModelApproval = {
   requested_at: string;
   decided_at?: string | null;
   model_version?: ModelVersion & { model?: MlModel };
-  requester?: { id: number; name: string; email: string; role: string } | null;
-  decider?: { id: number; name: string; email: string; role: string } | null;
+  requester?: { id: number; name: string; role: string } | null;
+  decider?: { id: number; name: string; role: string } | null;
 };
 
 export type PredictionRow = {
